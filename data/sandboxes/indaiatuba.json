@@ -16,19 +16,33 @@
     "mobilidade"
   ],
   "resumo": "Lei de 2026 institui o Programa Indaiatuba Sandbox, com autorização temporária para testes urbanos de soluções inovadoras.",
-  "descricao": "A Lei nº 8.576/2026, sancionada em 10 de setembro de 2026, instituiu o Programa Indaiatuba Sandbox, ambiente regulatório experimental para testar, de forma temporária e monitorada, soluções inovadoras que possam melhorar serviços e políticas públicas do município. A prefeitura divulgou a sanção em 14 de setembro de 2026.\n\nCada experimento exige um Termo de Autorização Temporária, que define escopo, prazo, critérios de avaliação, métricas de desempenho, possibilidade de suspensão ou cancelamento e regras de governança. Os responsáveis pelos testes arcam com os custos, incluindo obras, reparos, reversão do espaço urbano e seguros, e a lei exige governança e segurança de dados conforme a LGPD. Entre as áreas prioritárias estão Internet das Coisas, Big Data, inteligência artificial, governo digital, redes elétricas inteligentes, eficiência energética, mobilidade urbana, eletromobilidade e monitoramento ambiental.\n\nPodem participar startups, empresas, instituições de pesquisa, ICTs, organizações da sociedade civil e órgãos da Administração Pública. A Secretaria de Ciência, Tecnologia e Inovação lista o sandbox entre seus programas; o edital ainda não foi localizado. O texto integral da lei não foi lido em fonte sem bloqueio: a prefeitura o indica numa cópia em agregador privado.",
-  "desde": "2026",
+  "descricao": "A Lei nº 8.576/2026, sancionada em 10 de setembro de 2026, instituiu o Programa Indaiatuba Sandbox, ambiente regulatório experimental para testar, de forma temporária e monitorada, soluções inovadoras que possam melhorar serviços e políticas públicas do município. A prefeitura divulgou a sanção em 14 de setembro de 2026.\n\nCada experimento exige um Termo de Autorização Temporária, que define escopo, prazo, critérios de avaliação, métricas de desempenho, possibilidade de suspensão ou cancelamento e regras de governança. Os responsáveis pelos testes arcam com os custos, incluindo obras, reparos, reversão do espaço urbano e seguros, e a lei exige governança e segurança de dados conforme a LGPD. Entre as áreas prioritárias estão Internet das Coisas, Big Data, inteligência artificial, governo digital, redes elétricas inteligentes, eficiência energética, mobilidade urbana, eletromobilidade e monitoramento ambiental.\n\nPodem participar startups, empresas, instituições de pesquisa, ICTs, organizações da sociedade civil e órgãos da Administração Pública. A Secretaria de Ciência, Tecnologia e Inovação lista o sandbox entre seus programas; o edital ainda não foi localizado. O texto integral da lei não foi lido em fonte sem bloqueio: a prefeitura o indica numa cópia em agregador privado.\n\nEm 26 de outubro de 2026, o Decreto nº 15.827 regulamentou o programa: a coordenação executiva fica com a Secretaria Municipal de Ciência, Tecnologia e Inovação e um Comitê Gestor (Ciência e Tecnologia, Negócios Jurídicos, Administração e os órgãos afetados por cada projeto) delibera sobre a admissão e emite o Termo de Autorização Temporária. A admissão ocorre por chamamento público ou por recebimento contínuo de propostas; o ciclo inicial de testes dura até 12 meses, renovável até o limite de 24 meses. As flexibilizações alcançam só exigências administrativas do Executivo municipal.",
+  "desde": "2026-09-10",
   "gestor": "Secretaria Municipal de Ciência, Tecnologia e Inovação",
   "ingresso": "nao_informado",
   "elegibilidade": "Startups, empresas, instituições de pesquisa, ICTs, organizações da sociedade civil e órgãos da Administração Pública.",
   "documentos": [
     {
       "tipo": "lei",
-      "titulo": "Notícia oficial da Prefeitura de Indaiatuba sobre a sanção da Lei nº 8.576/2026 (Programa Indaiatuba Sandbox)",
+      "titulo": "Lei nº 8.576/2026 — institui o Programa Indaiatuba Sandbox (portal oficial de legislação do município)",
       "numero": "8.576/2026",
       "data": "2026-09-10",
-      "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36013/",
+      "url": "https://leis.org/prefeitura/sp/indaiatuba/lei/lei-ordinaria/2026/8576/lei-ordinaria-n-8576-2026-institui-o-programa-indaiatuba-sandbox-regulamenta-a-criacao-de-ambientes-regulatorios-experimentais-para-a-realizacao-de-testes-urbanos-de-solucoes-inovadoras-no-municipio-de-indaiatuba-e-da-outras",
       "principal": true
+    },
+    {
+      "tipo": "decreto",
+      "titulo": "Decreto nº 15.827/2026 — regulamenta a Lei nº 8.576/2026 (governança, admissão, Termo de Autorização Temporária e acompanhamento dos testes)",
+      "numero": "15.827/2026",
+      "data": "2026-10-26",
+      "url": "https://leis.org/prefeitura/sp/indaiatuba/lei/decreto/2026/15827/decreto-n-15827-2026-regulamenta-a-lei-n-8576-de-10-de-setembro-de-2026-que-institui-o-programa-indaiatuba-sandbox-e-disciplina-sua-governanca-o-procedimento-administrativo-de-admissao-as-autorizacoes-temporarias-e-o-acompanhamento-dos-testes-urbanos-de-solucoes-inovadoras-no-municipio-de"
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Notícia oficial da Prefeitura de Indaiatuba sobre a sanção da Lei nº 8.576/2026",
+      "data": "2026-09-10",
+      "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36013/",
+      "principal": false
     }
   ],
   "imagem": {
@@ -52,6 +66,16 @@
       "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36029/",
       "titulo": "Prefeitura de Indaiatuba — Indaiatuba integra articulação para criação do RMC Deep Tech Valley (17/09/2026)",
       "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://leis.org/prefeitura/sp/indaiatuba/lei/lei-ordinaria/2026/8576/lei-ordinaria-n-8576-2026-institui-o-programa-indaiatuba-sandbox-regulamenta-a-criacao-de-ambientes-regulatorios-experimentais-para-a-realizacao-de-testes-urbanos-de-solucoes-inovadoras-no-municipio-de-indaiatuba-e-da-outras",
+      "titulo": "Lei nº 8.576/2026 — Legislação Municipal de Indaiatuba",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://leis.org/prefeitura/sp/indaiatuba/lei/decreto/2026/15827/decreto-n-15827-2026-regulamenta-a-lei-n-8576-de-10-de-setembro-de-2026-que-institui-o-programa-indaiatuba-sandbox-e-disciplina-sua-governanca-o-procedimento-administrativo-de-admissao-as-autorizacoes-temporarias-e-o-acompanhamento-dos-testes-urbanos-de-solucoes-inovadoras-no-municipio-de",
+      "titulo": "Decreto nº 15.827/2026 — Legislação Municipal de Indaiatuba",
+      "acessado_em": "2026-11-29"
     }
   ],
   "verificado_em": "2026-11-29",
@@ -61,10 +85,16 @@
       "descricao": "Incluído na base."
     },
     {
+      "data": "2026-10-26",
+      "descricao": "Decreto nº 15.827/2026 regulamenta a Lei nº 8.576/2026 e o funcionamento do Programa Indaiatuba Sandbox.",
+      "fonte": "https://leis.org/prefeitura/sp/indaiatuba/lei/decreto/2026/15827/decreto-n-15827-2026-regulamenta-a-lei-n-8576-de-10-de-setembro-de-2026-que-institui-o-programa-indaiatuba-sandbox-e-disciplina-sua-governanca-o-procedimento-administrativo-de-admissao-as-autorizacoes-temporarias-e-o-acompanhamento-dos-testes-urbanos-de-solucoes-inovadoras-no-municipio-de"
+    },
+    {
       "data": "2026-09-10",
       "descricao": "Prefeito sanciona a Lei nº 8.576/2026, que institui o Programa Indaiatuba Sandbox.",
       "fonte": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36013/"
     }
   ],
-  "recem_adicionado": true
+  "recem_adicionado": true,
+  "prazo_teste_meses": 12
 }
