@@ -47,27 +47,27 @@
       "nome": "Estações de hidratação inteligentes",
       "proponente": "Icehot",
       "descricao": "Estações públicas que fornecem água quente e fria no bairro Vila A.",
-      "status": "concluida",
+      "status": "em_teste",
       "fonte": "https://dplnews.com/brasil-bairro-sandbox-ja-e-uma-realidade-no-sul-do-pais/"
     },
     {
       "nome": "Coleta de óleo de cozinha usado",
       "proponente": "Óleoponto",
       "descricao": "Equipamento para facilitar o descarte e a coleta de óleo de cozinha pelos moradores.",
-      "status": "concluida",
+      "status": "em_teste",
       "fonte": "https://dplnews.com/brasil-bairro-sandbox-ja-e-uma-realidade-no-sul-do-pais/"
     },
     {
       "nome": "Monitoramento de consumo de energia",
       "proponente": "Bohnen+Messtek",
       "descricao": "Equipamentos de medição e monitoramento do consumo de energia em residências e comércios.",
-      "status": "concluida",
+      "status": "em_teste",
       "fonte": "https://dplnews.com/brasil-bairro-sandbox-ja-e-uma-realidade-no-sul-do-pais/"
     },
     {
       "nome": "Totens inteligentes",
       "descricao": "Totens com internet sem fio e recarga de celular, entre outros serviços.",
-      "status": "concluida",
+      "status": "em_teste",
       "fonte": "https://dplnews.com/brasil-bairro-sandbox-ja-e-uma-realidade-no-sul-do-pais/"
     }
   ],
@@ -113,6 +113,11 @@
     {
       "url": "https://100fronteiras.com/inovacao/noticia/vila-a-inteligente-conheca-as-seis-empresas-selecionadas/",
       "titulo": "100 Fronteiras — empresas selecionadas para o Vila A Inteligente",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.itaipuparquetec.org.br/cidades-inteligentes-comite-gestor-fiscaliza-tecnologias-do-vila-a-inteligente/",
+      "titulo": "Itaipu Parquetec — Comitê Gestor fiscaliza tecnologias do Vila A Inteligente",
       "acessado_em": "2026-11-29"
     }
   ],

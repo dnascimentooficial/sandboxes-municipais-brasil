@@ -259,9 +259,9 @@
     },
     "foz-do-iguacu": {
       "verificado_em": "2026-11-29",
-      "mudou": false,
+      "mudou": true,
       "avisos": [
-        "Decreto 33.389/2025 conferido em vigor (via navegador). Soluções da Vila A marcadas concluida têm só fonte de imprensa — decidir se mantém."
+        "Soluções da Vila A: nenhuma fonte (oficial ou não) afirma o fim dos testes; passam de concluida para em_teste pela regra de evidência. Itaipu Parquetec confirma a instalação e a fiscalização pelo Comitê Gestor."
       ]
     },
     "go-agr-transporte": {
@@ -589,11 +589,7 @@
       "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Confirmado em fonte oficial: notícia da Prefeitura de Indaiatuba (14/09/2026) e página da Secretaria de Ciência, Tecnologia e Inovação (tecnologia.php). O texto integral da lei não foi lido: o botão 'Saiba Mais' da prefeitura leva a leis.org (anti-bot, não aberto) e as buscas não acharam a lei no SAPL da Câmara nem no portal da prefeitura. Por isso a ficha usa a notícia oficial como documento principal (padrão de Limeira).",
-        "As URLs da pista (indaiatuba.sp.gov.br/download/72040 e /72042) NÃO são do sandbox: 72040 é a Lei nº 8.445/2025 (Programa Municipal de Incentivo ao Ensino Técnico e Superior) e 72042 é o Decreto nº 15.630/2026 que a regulamenta. Não foram usadas.",
-        "Gestor: a notícia oficial não diz qual secretaria a lei designa; a Secretaria de Ciência, Tecnologia e Inovação lista o sandbox entre seus programas e prepara o edital (imprensa local, 08/10/2026). Edital não publicado até agora.",
-        "verificação manual necessária: https://leis.org/prefeitura/sp/indaiatuba/lei/lei-ordinaria/2026/8576/ (texto da lei; anti-bot, link não incluído nas fontes).",
-        "Verificação manual necessária: trocar a URL da notícia oficial pelo texto da Lei 8.576/2026 (SAPL da Câmara ou Imprensa Oficial de Indaiatuba) quando localizado."
+        "Lei 8.576/2026 e Decreto 15.827/2026 conferidos no portal oficial de legislação da prefeitura (o menu Legislação do site da prefeitura aponta para leis.org/prefeitura/sp/indaiatuba)."
       ]
     },
     "campinas": {
@@ -627,12 +623,7 @@
       "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Confirmado em fonte oficial: Agência Estadual de Notícias do Paraná (28/05/2026 e 22/07/2026) e minuta do Edital nº 001/2026 no portal do governo (lida). O texto do decreto NÃO foi lido (legislacao.pr.gov.br e DIOE não consultados); data do decreto não consta na notícia, por isso o documento não tem 'data'.",
-        "DIVERGÊNCIA de número: a AEN diz Decreto nº 13.723/2026; a minuta do edital cita 'Decreto Estadual nº 13.728/2026'. Mantive 13.723 (número da pista e da AEN) e registrei a divergência na descrição. Conferir no Diário Oficial/legislacao.pr.gov.br.",
-        "A minuta do edital (até 10 soluções, faixa de fronteira, audiência pública em 28/07/2026) não é edital aberto: entrou só como documento, sem editais[].",
-        "Imagem: bandeiras do Brasil e do Paraná (Commons, CC BY-SA 3.0); a foto do Palácio Iguaçu mostrava marca comercial (descartada).",
-        "Verificação manual necessária: conferir no DIOE/legislacao.pr.gov.br o número do decreto (13.728/2026 na minuta do edital; 13.723/2026 na AEN) e a data (provável 19/05/2026).",
-        "Decreto parece regulamentar a Lei estadual 20.744/2021 (ficha pr-estadual); decisão: Sandbox/Sesp segue como ficha própria."
+        "Número confirmado no Sistema Estadual de Legislação da Casa Civil: Decreto 13.728/2026, DOE nº 12.147 de 19/05/2026 (a AEN grafou 13.723)."
       ]
     }
   }
