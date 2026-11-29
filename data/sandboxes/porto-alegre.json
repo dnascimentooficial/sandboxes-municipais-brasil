@@ -50,12 +50,12 @@
     {
       "url": "https://prefeitura.poa.br/carta-de-servicos/sandbox-regulatorio",
       "titulo": "Prefeitura de Porto Alegre — Carta de Serviços: Sandbox Regulatório",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.camarapoa.rs.gov.br/draco/processos/136852/Lei_13001.pdf",
       "titulo": "Câmara Municipal de Porto Alegre — Lei nº 13.001/2022",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://portal.tcu.gov.br/data/files/4B/C2/6D/DB/56ABB810F80985A8E18818A8/231108_Sandbox.pdf",
@@ -63,7 +63,7 @@
       "acessado_em": "2026-10-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2022-07-18",
@@ -74,6 +74,11 @@
       "data": "2022-06-27",
       "descricao": "Publicado o Decreto nº 21.543/2022.",
       "fonte": "https://prefeitura.poa.br/carta-de-servicos/sandbox-regulatorio"
+    },
+    {
+      "data": "2022-01-27",
+      "descricao": "Sancionada a Lei nº 13.001/2022, que regulamenta o ambiente regulatório experimental (Sandbox Regulatório) em Porto Alegre.",
+      "fonte": "https://www.camarapoa.rs.gov.br/draco/processos/136852/Lei_13001.pdf"
     }
   ],
   "recem_adicionado": false

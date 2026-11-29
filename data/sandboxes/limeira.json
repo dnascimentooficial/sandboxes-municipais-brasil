@@ -7,25 +7,125 @@
     "uf": "SP",
     "regiao": "Sudeste"
   },
-  "status": "regulamentado",
+  "status": "ativo",
   "temas": [
     "startups",
     "cidades",
     "gestao-publica"
   ],
-  "resumo": "Lei de 2025 e decreto regulamentador criam o Limeira SandBox, coordenado pela Secretaria de Tecnologia e Eficiência.",
-  "descricao": "Limeira criou seu sandbox pela Lei Municipal nº 7.219/2025, regulamentada por decreto que instituiu o Limeira SandBox, anunciado pela prefeitura em 23 de janeiro de 2026.\n\nO programa é coordenado pela Secretaria Municipal de Tecnologia e Eficiência, com um Comitê Gestor nomeado por portaria que avalia, monitora e fiscaliza as iniciativas. Os testes ocorrem por período determinado e cada proposta passa por análise técnica e autorização formal, em áreas como serviços urbanos, mobilidade, sustentabilidade e gestão pública.\n\nNão foram localizados o número do decreto, editais ou projetos autorizados.",
-  "desde": "2025",
+  "resumo": "Lei de 2025 e Decreto nº 12/2026 criam o Limeira SandBox; comitê aprovou dez projetos e um teste de campo foi concluído.",
+  "descricao": "Limeira criou seu sandbox pela Lei Municipal nº 7.219, de 25 de novembro de 2025, regulamentada pelo Decreto Municipal nº 12, de 13 de janeiro de 2026, que institui o programa Limeira SandBox; a prefeitura o anunciou em 23 de janeiro de 2026.\n\nO programa é coordenado pela Secretaria Municipal de Tecnologia e Eficiência, com um Comitê Gestor constituído pela Portaria nº 739/2026, formado por técnicos das secretarias de Tecnologia e Eficiência, Assuntos Jurídicos, Fazenda, Planejamento e Urbanismo e Transportes e Mobilidade Urbana. Os testes ocorrem por prazo determinado, com autorização formal para cada proposta e custos a cargo das empresas.\n\nNa 1ª reunião do Comitê Gestor (22 de maio de 2026), cinco manifestações de interesse foram aprovadas. Segundo a ata da 2ª reunião (10 de setembro de 2026), o teste de campo do Projeto NOAT foi concluído, com relatório final aprovado; o projeto FNC Cloud foi arquivado; o Mowrator teve testes iniciais considerados incompletos; e outros cinco projetos foram aprovados. Não foram localizados editais.",
+  "desde": "2025-11-25",
   "gestor": "Secretaria Municipal de Tecnologia e Eficiência, com Comitê Gestor",
   "ingresso": "nao_informado",
   "elegibilidade": "Pessoas jurídicas regularmente constituídas, incluindo startups do Marco Legal das Startups, e ICTs públicas ou privadas.",
   "documentos": [
     {
-      "tipo": "lei",
-      "titulo": "Notícia oficial sobre a Lei nº 7.219/2025 e o decreto que institui o Limeira SandBox",
-      "numero": "7.219/2025",
-      "url": "https://limeira.sp.gov.br/imprensa/noticias/tecnologia-e-eficiencia/sandbox-prefeitura-abre-laboratorio-vivo-para-atrair-startups-e-empresas-para-limeira",
+      "tipo": "decreto",
+      "titulo": "Decreto que regulamenta a Lei nº 7.219/2025 e institui o programa Limeira SandBox",
+      "numero": "12/2026",
+      "data": "2026-01-13",
+      "url": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_19052026150641.pdf",
       "principal": true
+    },
+    {
+      "tipo": "lei",
+      "titulo": "Lei que dispõe sobre testes urbanos para projetos-piloto de inovação tecnológica e institui o Sandbox Regulatório no Município de Limeira",
+      "numero": "7.219/2025",
+      "data": "2025-11-25",
+      "url": "https://legislacao.limeira.sp.leg.br/Limeira-SP/LeisOrdinarias/7219-2025"
+    },
+    {
+      "tipo": "portaria",
+      "titulo": "Portaria que constitui o Comitê Gestor do Limeira SandBox",
+      "numero": "739/2026",
+      "data": "2026-04-27",
+      "url": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_19052026150713.pdf"
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Ata da 1ª reunião do Comitê Gestor do Limeira SandBox (aprovação de cinco projetos)",
+      "data": "2026-05-22",
+      "url": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_31072026153420.pdf"
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Ata da 2ª reunião do Comitê Gestor do Limeira SandBox (acompanhamento dos projetos e cinco novas aprovações)",
+      "data": "2026-09-10",
+      "url": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Notícia oficial (23/01/2026) sobre a Lei nº 7.219/2025 e o decreto que institui o Limeira SandBox",
+      "data": "2026-01-23",
+      "url": "https://limeira.sp.gov.br/imprensa/noticias/tecnologia-e-eficiencia/sandbox-prefeitura-abre-laboratorio-vivo-para-atrair-startups-e-empresas-para-limeira"
+    }
+  ],
+  "solucoes": [
+    {
+      "nome": "Projeto NOAT (Nave de Operações Avançadas e Táticas)",
+      "proponente": "City Noa Comércio, Importação e Exportação Ltda.",
+      "descricao": "Sistema de câmeras veiculares usado pela Guarda Civil Municipal; teste de campo concluído, com mais de 6.500 placas e 90 mil imagens faciais processadas, e relatório final aprovado pelo Comitê Gestor.",
+      "status": "concluida",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "nome": "Mowrator",
+      "proponente": "Wuai Globalhub Importação e Exportação Ltda.",
+      "descricao": "Testes iniciais realizados e considerados incompletos; o equipamento retorna ao município para avaliação mais aprofundada pela Secretaria de Meio Ambiente.",
+      "status": "em_teste",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "nome": "FNC Cloud — infraestrutura soberana em nuvem para a administração municipal",
+      "proponente": "FNC IT Consultoria e Assessoria em Tecnologia da Informação Ltda.",
+      "descricao": "Projeto arquivado: após análise prática, o Comitê Gestor não identificou ineditismo tecnológico que justificasse a manutenção do teste.",
+      "status": "encerrada",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "nome": "Plataforma OCA — inteligência territorial e viabilidade urbana",
+      "proponente": "Beevolt Mkt Media Digital Ltda.",
+      "descricao": "Aprovada na 1ª reunião; em desenvolvimento interno pela empresa, que deve entregar uma ferramenta funcional para o cruzamento de dados com a prefeitura.",
+      "status": "selecionada",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "nome": "SMC Logística Aérea Inteligente",
+      "proponente": "SMC Soluções em Engenharia Ltda.",
+      "descricao": "Logística com drones; testes práticos pré-agendados, após reuniões com as secretarias de Saúde e de Tecnologia e Eficiência.",
+      "status": "selecionada",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "nome": "Bus Station",
+      "descricao": "Comunicação geolocalizada embarcada no transporte coletivo, com mensagens sonoras automáticas de utilidade pública e acessibilidade; aprovada em 10/09/2026.",
+      "status": "selecionada",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "nome": "AI Patology",
+      "descricao": "Inteligência artificial para triagem e diagnóstico precoce de lesões de pele por imagem, para reduzir a fila de dermatologia na rede SUS municipal; aprovada em 10/09/2026.",
+      "status": "selecionada",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "nome": "Decode",
+      "descricao": "Plataforma que transforma dados de faturas de energia, água, gás e telecom em auditoria inteligente, para detectar distorções tarifárias e oportunidades de redução de custos; aprovada em 10/09/2026.",
+      "status": "selecionada",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "nome": "Vital Nexxus",
+      "descricao": "Pulseiras inteligentes (NFC) para identificação e monitoramento de dados vitais de pacientes com doenças neurodegenerativas, com voluntários definidos pela rede de saúde; aprovada em 10/09/2026.",
+      "status": "selecionada",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "nome": "Tutor Mundi",
+      "descricao": "Plataforma educacional de recomposição de aprendizagem, com professores particulares online; aprovada em 10/09/2026, com o teste condicionado ao alinhamento de escopo e à autorização da Secretaria Municipal de Educação.",
+      "status": "selecionada",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
     }
   ],
   "imagem": {
@@ -36,21 +136,71 @@
   },
   "fontes": [
     {
+      "url": "https://www.limeira.sp.gov.br/secretarias/tecnologia-e-eficiencia/sandbox",
+      "titulo": "Prefeitura de Limeira — página do Limeira Sandbox",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_19052026150641.pdf",
+      "titulo": "Prefeitura de Limeira — Decreto nº 12, de 13/01/2026",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_31072026153420.pdf",
+      "titulo": "Prefeitura de Limeira — Ata da 1ª reunião do Comitê Gestor (22/05/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf",
+      "titulo": "Prefeitura de Limeira — Ata da 2ª reunião do Comitê Gestor (10/09/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.limeira.sp.gov.br/imprensa/noticias/geral/limeira-aprova-primeiros-projetos-de-teste-para-tecnologias-inovadoras-na-cidade",
+      "titulo": "Prefeitura de Limeira — Limeira aprova primeiros projetos de teste (22/05/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
       "url": "https://limeira.sp.gov.br/imprensa/noticias/tecnologia-e-eficiencia/sandbox-prefeitura-abre-laboratorio-vivo-para-atrair-startups-e-empresas-para-limeira",
       "titulo": "Prefeitura de Limeira — Sandbox: Prefeitura abre laboratório vivo (23/01/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
     },
     {
+      "data": "2026-09-10",
+      "descricao": "2ª reunião do Comitê Gestor: teste do Projeto NOAT concluído e cinco novos projetos aprovados (Bus Station, AI Patology, Decode, Vital Nexxus e Tutor Mundi).",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_26102026104406.pdf"
+    },
+    {
+      "data": "2026-05-22",
+      "descricao": "1ª reunião do Comitê Gestor aprova cinco projetos (Mowrator, FNC Cloud, Projeto NOAT, Plataforma OCA e SMC Logística Aérea Inteligente).",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_31072026153420.pdf"
+    },
+    {
+      "data": "2026-04-27",
+      "descricao": "Portaria nº 739/2026 constitui o Comitê Gestor do Limeira SandBox.",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_31072026153420.pdf"
+    },
+    {
       "data": "2026-01-23",
       "descricao": "Prefeitura anuncia o Limeira SandBox, regulamentado por decreto.",
       "fonte": "https://limeira.sp.gov.br/imprensa/noticias/tecnologia-e-eficiencia/sandbox-prefeitura-abre-laboratorio-vivo-para-atrair-startups-e-empresas-para-limeira"
+    },
+    {
+      "data": "2026-01-13",
+      "descricao": "Decreto nº 12/2026 regulamenta a Lei nº 7.219/2025 e institui o Limeira SandBox.",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_19052026150641.pdf"
+    },
+    {
+      "data": "2025-11-25",
+      "descricao": "Lei nº 7.219/2025 institui o Sandbox Regulatório no Município de Limeira.",
+      "fonte": "https://ecrie.com.br/sistema/conteudos/arquivo/a_137_0_1_19052026150641.pdf"
     }
   ],
   "recem_adicionado": true

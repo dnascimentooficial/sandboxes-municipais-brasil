@@ -26,7 +26,7 @@
       "titulo": "Lei que institui o ambiente regulatório experimental no Estado do Paraná",
       "numero": "20.744/2021",
       "data": "2021-10-06",
-      "url": "https://www.legisweb.com.br/legislacao/?id=421594",
+      "url": "https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=253933",
       "principal": true
     }
   ],
@@ -38,12 +38,17 @@
   },
   "fontes": [
     {
+      "url": "https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=253933",
+      "titulo": "Governo do Paraná (Sistema Legislação) — Lei estadual nº 20.744/2021 (DOE nº 11.033 de 06/10/2021)",
+      "acessado_em": "2026-11-29"
+    },
+    {
       "url": "https://www.legisweb.com.br/legislacao/?id=421594",
       "titulo": "LegisWeb — Lei estadual nº 20.744/2021 do Paraná",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
@@ -52,7 +57,7 @@
     {
       "data": "2021-10-06",
       "descricao": "Sancionada a Lei nº 20.744/2021.",
-      "fonte": "https://www.legisweb.com.br/legislacao/?id=421594"
+      "fonte": "https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=253933"
     }
   ],
   "recem_adicionado": true

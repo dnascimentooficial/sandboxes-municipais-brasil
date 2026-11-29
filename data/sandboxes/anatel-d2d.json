@@ -10,7 +10,7 @@
     "telecom"
   ],
   "resumo": "Piloto permite uso temporário de faixas do serviço móvel para testes de satélite direto ao celular até abril de 2029.",
-  "descricao": "O piloto Direct-to-Device (D2D) permite o uso temporário de radiofrequências das faixas do Serviço Móvel Pessoal para testes de comunicação por satélite diretamente com aparelhos celulares, por prazo maior que o admitido nas regras gerais.\n\nFoi autorizado pelo Ato nº 5.322/2024, alterado pelo Ato nº 10.902/2026 (processo 53500.064601/2023-71), com vigência de 22 de abril de 2024 a 22 de abril de 2029. A autorização temporária deve estar vinculada a uma outorga do Serviço Limitado Privado.\n\nO piloto termina no fim do prazo, quando entrar em vigor a regulamentação definitiva do D2D ou a qualquer momento, se a Anatel não vir interesse em continuar. A página oficial não identifica as empresas participantes.",
+  "descricao": "O piloto Direct-to-Device (D2D) permite o uso temporário de radiofrequências das faixas do Serviço Móvel Pessoal para testes de comunicação por satélite diretamente com aparelhos celulares, por prazo maior que o admitido nas regras gerais.\n\nFoi autorizado pelo Ato nº 5.322/2024, alterado pelo Ato nº 10.902, de 24 de agosto de 2026, publicado no Diário Oficial da União em 25 de agosto (processo 53500.064601/2023-71), com vigência de 22 de abril de 2024 a 22 de abril de 2029. A autorização temporária deve estar vinculada a uma outorga do Serviço Limitado Privado.\n\nO piloto termina no fim do prazo, quando entrar em vigor a regulamentação definitiva do D2D ou a qualquer momento, se a Anatel não vir interesse em continuar. A página oficial não identifica as empresas participantes.",
   "desde": "2024-04-22",
   "gestor": "Agência Nacional de Telecomunicações (Anatel)",
   "ingresso": "nao_informado",
@@ -26,6 +26,13 @@
       "numero": "5.322/2024",
       "url": "https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-regulatorio",
       "principal": true
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Anatel — Sandbox: autorização para sistemas satelitais em aplicações direct-to-device (página oficial; Ato nº 10.902/2026)",
+      "numero": "10.902/2026",
+      "data": "2026-08-24",
+      "url": "https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-autorizacao-para-sistemas-satelitais-em-aplicacoes-direct-to-device"
     }
   ],
   "solucoes": [
@@ -47,14 +54,24 @@
     {
       "url": "https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-regulatorio",
       "titulo": "Anatel — Sandbox Regulatório: projetos-piloto (página oficial, atualizada em 24/09/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-autorizacao-para-sistemas-satelitais-em-aplicacoes-direct-to-device",
+      "titulo": "Anatel — Sandbox D2D (página oficial, atualizada em 24/09/2026)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
+    },
+    {
+      "data": "2026-08-24",
+      "descricao": "Ato nº 10.902/2026 (DOU de 25/08/2026) fixa as regras do piloto D2D, com vigência até 22/04/2029.",
+      "fonte": "https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-autorizacao-para-sistemas-satelitais-em-aplicacoes-direct-to-device"
     },
     {
       "data": "2024-04-22",

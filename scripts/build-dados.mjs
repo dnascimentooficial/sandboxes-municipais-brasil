@@ -28,17 +28,6 @@ export function dataIsoValida(v) {
   return dt.toISOString().slice(0, 10) === v ? v : null;
 }
 
-// ultima_execucao de data/verificacao.json (rotina de verificação). Ausente, ilegível ou inválida -> null.
-export function lerUltimaExecucao(dir) {
-  const arq = join(dir, 'verificacao.json');
-  if (!existsSync(arq)) return null;
-  try {
-    return dataIsoValida(lerJson(arq)?.ultima_execucao);
-  } catch {
-    return null;
-  }
-}
-
 export function carregarBase(dir) {
   const nomes = readdirSync(join(dir, 'sandboxes')).filter((f) => f.endsWith('.json')).sort();
   // arquivos: [{arquivo, sandbox}] para as checagens que dependem do disco (checarArquivos).
@@ -50,7 +39,6 @@ export function carregarBase(dir) {
     orgaos: lerJson(join(dir, 'orgaos.json')),
     sandboxes,
     arquivos,
-    ultimaExecucao: lerUltimaExecucao(dir),
   };
 }
 
@@ -72,18 +60,18 @@ export function checarArquivos(dir, base) {
   return erros;
 }
 
-// R18: a maior data entre os verificado_em e a última execução da rotina de verificação.
-export function atualizacaoBase(sandboxes, ultimaExecucao = null) {
-  const datas = sandboxes.map((s) => dataIsoValida(s.verificado_em)).filter(Boolean);
-  const ultima = dataIsoValida(ultimaExecucao);
-  if (ultima) datas.push(ultima);
+// R18: selo "Base verificada em" = o maior verificado_em das fichas. Só uma ficha de fato
+// reverificada avança o selo; data/verificacao.json (ultima_execucao) não entra na conta,
+// para uma execução que não verificou nada não fazer o site dizer que a base foi verificada.
+export function atualizacaoBase(sandboxes) {
+  const datas = sandboxes.map((s) => dataIsoValida(s?.verificado_em)).filter(Boolean);
   return datas.sort().at(-1) ?? null;
 }
 
-export function gerarJs({ temas, orgaos, sandboxes, ultimaExecucao = null }) {
+export function gerarJs({ temas, orgaos, sandboxes }) {
   const meta = {
     titulo: 'Sandboxes regulatórios no Brasil',
-    atualizacaoBase: atualizacaoBase(sandboxes, ultimaExecucao),
+    atualizacaoBase: atualizacaoBase(sandboxes),
     total: sandboxes.length,
   };
   return (
@@ -146,7 +134,7 @@ function main(args) {
   const htmlAtual = existsSync(indexHtml) ? readFileSync(indexHtml, 'utf8') : null;
   const htmlNovo = htmlAtual === null ? null : carimbarIndex(htmlAtual, versoes);
   const sitemapAtual = existsSync(sitemapXml) ? readFileSync(sitemapXml, 'utf8') : null;
-  const sitemapNovo = sitemapAtual === null ? null : carimbarSitemap(sitemapAtual, atualizacaoBase(base.sandboxes, base.ultimaExecucao));
+  const sitemapNovo = sitemapAtual === null ? null : carimbarSitemap(sitemapAtual, atualizacaoBase(base.sandboxes));
   const jsAtual = existsSync(saidaJs) ? readFileSync(saidaJs, 'utf8') : null;
 
   if (check) {

@@ -35,16 +35,26 @@
     {
       "url": "https://www.legisweb.com.br/legislacao/?id=400432",
       "titulo": "LegisWeb — Lei distrital nº 6.653/2020",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://portal.tcu.gov.br/data/files/4B/C2/6D/DB/56ABB810F80985A8E18818A8/231108_Sandbox.pdf",
       "titulo": "TCU — estudo \"Sandbox regulatório no Marco Legal das Startups\" (2023), tabela de atos estaduais e municipais",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.cl.df.gov.br/-/distritais-rejeitam-vetos-e-reiteram-autonomia-do-legislativo",
+      "titulo": "Câmara Legislativa do DF — Distritais rejeitam vetos e reiteram autonomia do Legislativo (PL 399/2019)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
+    {
+      "data": "2020-08-04",
+      "descricao": "Câmara Legislativa derruba, por 15 votos, o veto do governador ao PL 399/2019, que originou a Lei nº 6.653/2020.",
+      "fonte": "https://www.cl.df.gov.br/-/distritais-rejeitam-vetos-e-reiteram-autonomia-do-legislativo"
+    },
     {
       "data": "2026-10-29",
       "descricao": "Registro anterior (\"Decreto s/n\", municipal, sem fonte) substituído pela Lei distrital nº 6.653/2020, identificada no estudo do TCU; esfera ajustada para estadual/distrital.",

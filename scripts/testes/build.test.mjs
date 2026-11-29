@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
-import { carregarBase, checarArquivos, gerarJs, versao, carimbarIndex, carimbarSitemap, atualizacaoBase, dataIsoValida, lerUltimaExecucao } from '../build-dados.mjs';
+import { carregarBase, checarArquivos, gerarJs, versao, carimbarIndex, carimbarSitemap, atualizacaoBase, dataIsoValida } from '../build-dados.mjs';
 
 const aqui = dirname(fileURLToPath(import.meta.url));
 const fixture = join(aqui, 'fixtures', 'valido');
@@ -93,56 +93,54 @@ test('dataIsoValida aceita só AAAA-MM-DD que existe', () => {
   }
 });
 
-test('R18: atualizacaoBase usa ultima_execucao quando é posterior a todos os verificado_em', () => {
-  const sb = [{ verificado_em: '2026-01-10' }, { verificado_em: '2026-03-05' }];
-  assert.equal(atualizacaoBase(sb, '2026-10-29'), '2026-10-29');
-  assert.equal(atualizacaoBase(sb, '2025-12-31'), '2026-03-05');
-  assert.equal(atualizacaoBase(sb, null), '2026-03-05');
-  assert.equal(atualizacaoBase(sb, '2026-99-99'), '2026-03-05');
-  assert.equal(atualizacaoBase(sb, 'ontem'), '2026-03-05');
-  assert.equal(atualizacaoBase([], '2026-10-29'), '2026-10-29');
-  assert.equal(atualizacaoBase([], null), null);
+test('R18: atualizacaoBase é o maior verificado_em válido das fichas', () => {
+  const sb = [{ verificado_em: '2026-01-10' }, { verificado_em: '2026-03-05' }, { verificado_em: '2026-02-20' }];
+  assert.equal(atualizacaoBase(sb), '2026-03-05');
+  assert.equal(atualizacaoBase([...sb, { verificado_em: '2026-99-99' }, { verificado_em: 'ontem' }, {}]), '2026-03-05');
+  // um segundo argumento (antiga ultima_execucao) é ignorado
+  assert.equal(atualizacaoBase(sb, '2099-12-31'), '2026-03-05');
+  assert.equal(atualizacaoBase([]), null);
 });
 
-test('R18: carregarBase lê data/verificacao.json; ausente, inválido ou ilegível cai para o maior verificado_em', () => {
+test('R18: ultima_execucao de data/verificacao.json mais nova não altera o selo; o maior verificado_em vence', () => {
   const tmp = mkdtempSync(join(tmpdir(), 'build-'));
   try {
     const dir = join(tmp, 'data');
     cpSync(fixture, dir, { recursive: true });
     const maior = carregarBase(dir).sandboxes.map((s) => s.verificado_em).sort().at(-1);
-    const arq = join(dir, 'verificacao.json');
-
-    assert.equal(lerUltimaExecucao(dir), null);
     assert.equal(metaDe(gerarJs(carregarBase(dir))).atualizacaoBase, maior);
 
-    writeFileSync(arq, JSON.stringify({ ultima_execucao: '2099-12-31', resultado_por_id: {} }));
-    const base = carregarBase(dir);
-    assert.equal(base.ultimaExecucao, '2099-12-31');
-    assert.equal(metaDe(gerarJs(base)).atualizacaoBase, '2099-12-31');
-    assert.equal(gerarJs(base), gerarJs(carregarBase(dir)));
-
-    for (const ruim of [JSON.stringify({ ultima_execucao: '31/12/2099' }), JSON.stringify({ ultima_execucao: '2099-02-30' }), JSON.stringify({}), '{ isto não é json']) {
-      writeFileSync(arq, ruim);
-      assert.equal(lerUltimaExecucao(dir), null, ruim);
-      assert.equal(metaDe(gerarJs(carregarBase(dir))).atualizacaoBase, maior, ruim);
+    const arq = join(dir, 'verificacao.json');
+    for (const conteudo of [JSON.stringify({ ultima_execucao: '2099-12-31', resultado_por_id: {} }), JSON.stringify({}), '{ isto não é json']) {
+      writeFileSync(arq, conteudo);
+      assert.equal(metaDe(gerarJs(carregarBase(dir))).atualizacaoBase, maior, conteudo);
     }
+
+    // uma ficha reverificada com data mais nova passa a ser o selo
+    const ficha = join(dir, 'sandboxes', 'gramado-turismo.json');
+    const s = JSON.parse(readFileSync(ficha, 'utf8'));
+    s.verificado_em = '2098-01-02';
+    writeFileSync(ficha, JSON.stringify(s, null, 2) + '\n');
+    assert.equal(metaDe(gerarJs(carregarBase(dir))).atualizacaoBase, '2098-01-02');
   } finally {
     rmSync(tmp, { recursive: true, force: true });
   }
 });
 
-test('R18: o lastmod do sitemap segue ultima_execucao', () => {
+test('R18: o lastmod do sitemap segue o maior verificado_em, não ultima_execucao', () => {
   const tmp = mkdtempSync(join(tmpdir(), 'build-'));
   try {
     cpSync(fixture, join(tmp, 'data'), { recursive: true });
+    const maior = carregarBase(join(tmp, 'data')).sandboxes.map((s) => s.verificado_em).sort().at(-1);
     writeFileSync(join(tmp, 'data', 'verificacao.json'), JSON.stringify({ ultima_execucao: '2099-12-31' }));
     writeFileSync(join(tmp, 'index.html'), '<html></html>');
     const sm = join(tmp, 'sitemap.xml');
     writeFileSync(sm, '<urlset><url><loc>https://x/</loc><lastmod>2020-01-01</lastmod></url></urlset>');
     const rodar = (...args) => spawnSync(process.execPath, [cli, ...args], { cwd: tmp, encoding: 'utf8' });
     assert.equal(rodar().status, 0);
-    assert.match(readFileSync(sm, 'utf8'), /<lastmod>2099-12-31<\/lastmod>/);
-    assert.equal(metaDe(readFileSync(join(tmp, 'data', 'sandboxes.js'), 'utf8')).atualizacaoBase, '2099-12-31');
+    assert.match(readFileSync(sm, 'utf8'), new RegExp(`<lastmod>${maior}</lastmod>`));
+    assert.doesNotMatch(readFileSync(sm, 'utf8'), /2099-12-31/);
+    assert.equal(metaDe(readFileSync(join(tmp, 'data', 'sandboxes.js'), 'utf8')).atualizacaoBase, maior);
     assert.equal(rodar('--check').status, 0);
   } finally {
     rmSync(tmp, { recursive: true, force: true });

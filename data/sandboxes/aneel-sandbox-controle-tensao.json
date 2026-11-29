@@ -10,7 +10,7 @@
     "energia"
   ],
   "resumo": "ONS contrata, em caráter experimental, suporte de potência reativa para controle de tensão; serviço desde jan/2026 em MG.",
-  "descricao": "A REN ANEEL nº 1.030/2022, alterada em 2023, passou a permitir que a ANEEL autorize o ONS a testar produtos alternativos de serviços ancilares em ambiente regulatório experimental. O serviço escolhido como prioritário foi o suporte de potência reativa para controle de tensão.\n\nA Resolução Autorizativa nº 16.539/2025, aprovada em 21 de outubro de 2025, autorizou o ONS a contratar esse serviço por mecanismo competitivo, com posterior assinatura de contratos de prestação de serviços ancilares. A CCEE publicou procedimentos provisórios de comercialização com vigência a partir de 1º de janeiro de 2026.\n\nO primeiro mecanismo competitivo, entre novembro e dezembro de 2025, focou geradores em áreas de Minas Gerais e teve deságio médio de 21%. Os vencedores não foram identificados nas fontes consultadas.",
+  "descricao": "A REN ANEEL nº 1.030/2022, alterada em 2023, passou a permitir que a ANEEL autorize o ONS a testar produtos alternativos de serviços ancilares em ambiente regulatório experimental. O serviço escolhido como prioritário foi o suporte de potência reativa para controle de tensão.\n\nA Resolução Autorizativa nº 16.539/2025, aprovada em 21 de outubro de 2025, autorizou o ONS a contratar esse serviço por mecanismo competitivo, com posterior assinatura de contratos de prestação de serviços ancilares. A CCEE publicou procedimentos provisórios de comercialização com vigência a partir de 1º de janeiro de 2026.\n\nO primeiro mecanismo competitivo, entre novembro e dezembro de 2025, focou geradores em áreas de Minas Gerais e teve deságio médio de 21%. Os vencedores não foram identificados nas fontes consultadas.\n\nSegundo a imprensa setorial, o ONS abriu em 5 de novembro de 2026 consulta externa sobre o 2º mecanismo competitivo, para contratar absorção de potência reativa em subestações de Minas Gerais, São Paulo e Paraná, com contribuições até 18 de novembro e workshop com a CCEE em 24 de novembro. O edital final e o resultado não foram localizados.",
   "desde": "2025-10-21",
   "gestor": "ANEEL, com contratação pelo ONS e apuração financeira pela CCEE",
   "ingresso": "edital",
@@ -39,7 +39,7 @@
     {
       "url": "https://www.ccee.org.br/documents/80415/30951235/Sandbox_Suporte%20de%20Reativos_v1.0.pdf/de36ec76-e3d8-ae75-e310-d1376ff2b5e7",
       "titulo": "CCEE — Procedimentos Provisórios: Sandbox de Serviço Ancilar de Suporte de Reativos",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://cenarioenergia.com.br/2025/10/22/aneel-autoriza-primeiro-sandbox-regulatorio-para-testar-servico-de-controle-de-tensao-no-sistema-eletrico-brasileiro/",
@@ -50,10 +50,20 @@
       "url": "https://cenarioenergia.com.br/2025/12/23/ons-alcanca-desagio-medio-de-21-em-primeiro-mecanismo-competitivo-para-contratacao-de-suporte-de-potencia-reativa/",
       "titulo": "Cenário Energia — ONS alcança deságio médio de 21% no primeiro mecanismo competitivo (23/12/2025)",
       "acessado_em": "2026-10-29"
+    },
+    {
+      "url": "https://agenciainfra.com/blog/?p=50417",
+      "titulo": "Agência iNFRA — ONS abre consulta sobre 2º mecanismo do sandbox de reativos (nov/2026)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
+    {
+      "data": "2026-11-05",
+      "descricao": "ONS abre consulta externa sobre o 2º mecanismo competitivo do sandbox (absorção de potência reativa em MG, SP e PR). Fonte: imprensa setorial.",
+      "fonte": "https://agenciainfra.com/blog/?p=50417"
+    },
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."

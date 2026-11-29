@@ -16,8 +16,8 @@
     "energia",
     "seguranca"
   ],
-  "resumo": "Lei de 2023 cria bancos de testes geridos pelo Parque de Inovação Tecnológica; dois ciclos de seleção já realizados.",
-  "descricao": "São José dos Campos instituiu o Programa Sandbox pela Lei nº 10.675, de 3 de abril de 2023, como bancos de testes regulatórios e tecnológicos baseados no Marco Legal das Startups. A gestão cabe ao Parque de Inovação Tecnológica (PIT), com um Comitê Gestor que pode solicitar a suspensão temporária de normas municipais de natureza fiscal, econômica ou urbanística.\n\nO primeiro ciclo recebeu mais de 30 propostas e pré-selecionou seis projetos, com ciclos experimentais de 6 a 12 meses e sem custo para a prefeitura. Um deles, uma plataforma de inteligência artificial para monitoramento por câmeras, foi testado em piloto no Centro em 2025.\n\nO segundo ciclo teve inscrições em outubro de 2025, com seleção final prevista para dezembro daquele ano e implantação a partir de 2026.",
+  "resumo": "Lei de 2023 cria bancos de testes geridos pelo PIT; o 1º ciclo pré-selecionou seis projetos e o 2º teve inscrições em out/2025.",
+  "descricao": "São José dos Campos instituiu o Programa Sandbox pela Lei nº 10.675, de 3 de abril de 2023, como bancos de testes regulatórios e tecnológicos baseados no Marco Legal das Startups. A gestão cabe ao Parque de Inovação Tecnológica (PIT), com um Comitê Gestor que pode solicitar a suspensão temporária de normas municipais de natureza fiscal, econômica ou urbanística.\n\nO primeiro ciclo recebeu mais de 30 propostas e pré-selecionou seis projetos, com ciclos experimentais de 6 a 12 meses e sem custo para a prefeitura. Um deles, uma plataforma de inteligência artificial para monitoramento por câmeras, foi testado em piloto no Centro em 2025.\n\nO segundo ciclo teve inscrições de 6 a 24 de outubro de 2025, com resultado final previsto para 17 de dezembro de 2025; a página oficial do PIT ainda o apresenta como processo seletivo em andamento, e não foram localizados os projetos selecionados.",
   "desde": "2023-04-03",
   "gestor": "Parque de Inovação Tecnológica (PIT), com o Comitê Gestor do programa",
   "ingresso": "edital",
@@ -47,9 +47,8 @@
     {
       "nome": "IA e visão computacional no monitoramento urbano",
       "proponente": "Erione, com a startup Deepneuronic",
-      "descricao": "Análise de imagens de câmeras para detectar situações suspeitas e acionar alertas; piloto de 60 dias com seis câmeras no Centro.",
-      "status": "concluida",
-      "inicio": "2025-06-16",
+      "descricao": "Análise de imagens de câmeras para detectar situações suspeitas e acionar alertas; em fase piloto segundo notícia do PIT de 27/06/2025 (60 dias, seis câmeras no Centro). Início do piloto na rua não informado.",
+      "status": "em_teste",
       "fonte": "https://pitsjc.org.br/noticias/gerais/tecnologia-desenvolvida-no-pit-e-testada-para-reforcar-a-seguranca-urbana-de-sao-jose-dos-campos/"
     },
     {
@@ -112,22 +111,22 @@
     {
       "url": "https://pitsjc.org.br/sandbox/",
       "titulo": "PIT São José dos Campos — página do Programa Sandbox",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.sjc.sp.gov.br/noticias/2024/dezembro/10/sandbox-seleciona-projetos-inovadores-em-sao-jose/",
       "titulo": "Prefeitura de São José dos Campos — Sandbox seleciona projetos inovadores",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.sjc.sp.gov.br/noticias/2025/outubro/06/s%C3%A3o-jos%C3%A9-abre-inscri%C3%A7%C3%B5es-para-a-2%C2%AA-edi%C3%A7%C3%A3o-do-programa-sandbox/",
       "titulo": "Prefeitura de São José dos Campos — inscrições para a 2ª edição",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://pitsjc.org.br/noticias/gerais/tecnologia-desenvolvida-no-pit-e-testada-para-reforcar-a-seguranca-urbana-de-sao-jose-dos-campos/",
       "titulo": "PIT — tecnologia testada para reforçar a segurança urbana",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://servicos.sjc.sp.gov.br/Legislacao/Arquivos/Leis/2023/LE_2023_00010675.pdf",
@@ -135,7 +134,7 @@
       "acessado_em": "2026-10-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2025-10-06",

@@ -11,18 +11,40 @@
     "energia",
     "cidades"
   ],
-  "resumo": "Agência reguladora fluminense de energia e saneamento submeteu minuta de edital de sandbox a audiência pública em 2025.",
-  "descricao": "A Agência Reguladora de Energia e Saneamento Básico do Estado do Rio de Janeiro (AGENERSA) criou um grupo de trabalho sobre sandbox regulatório e submeteu a minuta de edital à consulta pública (junho de 2025) e a audiência pública virtual, realizada em 10 de julho de 2025.\n\nNa abertura, a agência citou o Guia Referencial de Sandbox Regulatório do MDIC e da AGU como base metodológica e a meta de publicar o edital ainda em 2025. Concessionárias sugeriram, entre outros pontos, ciclos de 6 a 12 meses e no máximo dois projetos por ciclo.\n\nNão foi localizada a publicação do edital final nem de resolução instituidora.",
+  "resumo": "AGENERSA publicou em 2025 edital de sandbox regulatório; inscrições encerraram em 31/03/2026 e a seleção não foi localizada.",
+  "descricao": "A Agência Reguladora de Energia e Saneamento Básico do Estado do Rio de Janeiro (AGENERSA) criou um grupo de trabalho sobre sandbox regulatório e submeteu a minuta de edital à consulta pública (junho de 2025) e a audiência pública virtual, realizada em 10 de julho de 2025.\n\nNa abertura, a agência citou o Guia Referencial de Sandbox Regulatório do MDIC e da AGU como base metodológica e a meta de publicar o edital ainda em 2025. Concessionárias sugeriram, entre outros pontos, ciclos de 6 a 12 meses e no máximo dois projetos por ciclo.\n\nO edital foi publicado no Diário Oficial do Estado em 1º de outubro de 2025 para selecionar, sem ônus, projetos com 12 meses de teste, nos temas de comercialização de gás, carga enviada a aterros sanitários, adutoras, reúso de águas de chuva e perdas e medição de uso. As inscrições, previstas até 31/01/2026, foram adiadas e encerraram em 31/03/2026.\n\nNão foram localizados o resultado da seleção, projetos selecionados em teste nem resolução instituidora.",
   "desde": "2025-07-10",
   "gestor": "Agência Reguladora de Energia e Saneamento Básico do Estado do Rio de Janeiro (AGENERSA)",
   "ingresso": "edital",
+  "prazo_teste_meses": 12,
   "documentos": [
+    {
+      "tipo": "edital",
+      "titulo": "Edital de seleção e implantação de soluções em ambiente regulatório experimental (Sandbox Regulatório) da AGENERSA — DOERJ de 01/10/2025",
+      "data": "2025-10-01",
+      "url": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/doerj01102025SANDBOX.pdf",
+      "principal": true
+    },
+    {
+      "tipo": "edital",
+      "titulo": "Aviso de adiamento das inscrições do Sandbox Regulatório da AGENERSA (até 31/03/2026) — DOERJ de 30/01/2026",
+      "data": "2026-01-30",
+      "url": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/doerjandbox_30012026_3997.pdf"
+    },
     {
       "tipo": "outro",
       "titulo": "Ata da audiência pública sobre o Edital de Sandbox Regulatório da AGENERSA (processo SEI-480002/003997/2025)",
       "data": "2025-07-10",
-      "url": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/resultados_audiencia.pdf",
-      "principal": true
+      "url": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/resultados_audiencia.pdf"
+    }
+  ],
+  "editais": [
+    {
+      "titulo": "Edital de seleção do Sandbox Regulatório da AGENERSA (inscrições de 01/11/2025 a 31/03/2026, após adiamento)",
+      "status": "encerrado",
+      "abertura": "2025-11-01",
+      "encerramento": "2026-03-31",
+      "url": "https://www.rj.gov.br/agenersa/sandbox-regulatorio"
     }
   ],
   "imagem": {
@@ -33,21 +55,51 @@
   },
   "fontes": [
     {
+      "url": "https://www.rj.gov.br/agenersa/sandbox-regulatorio",
+      "titulo": "AGENERSA — Sandbox Regulatório (página do programa, edital e documentos)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/doerj01102025SANDBOX.pdf",
+      "titulo": "DOERJ nº 180, de 01/10/2025 — Edital do Sandbox Regulatório da AGENERSA",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/doerjandbox_30012026_3997.pdf",
+      "titulo": "DOERJ nº 20, de 30/01/2026 — Adiamento das inscrições do Sandbox Regulatório",
+      "acessado_em": "2026-11-29"
+    },
+    {
       "url": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/resultados_audiencia.pdf",
       "titulo": "AGENERSA — Ata da audiência pública de 10/07/2025 sobre o edital de sandbox",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/resultados_consulta.pdf",
       "titulo": "AGENERSA — Resultados da consulta pública",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
+    },
+    {
+      "data": "2026-03-31",
+      "descricao": "Encerrado o prazo de inscrições do edital do Sandbox Regulatório (adiado de 31/01 para 31/03/2026).",
+      "fonte": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/doerjandbox_30012026_3997.pdf"
+    },
+    {
+      "data": "2026-01-30",
+      "descricao": "Adiadas por dois meses as inscrições do edital, de 31/01/2026 para 31/03/2026.",
+      "fonte": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/doerjandbox_30012026_3997.pdf"
+    },
+    {
+      "data": "2025-10-01",
+      "descricao": "Publicado no DOERJ o edital de seleção e implantação de soluções no Sandbox Regulatório da AGENERSA.",
+      "fonte": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/doerj01102025SANDBOX.pdf"
     },
     {
       "data": "2025-07-10",

@@ -5,13 +5,13 @@
   "jurisdicao": {
     "orgao": "ANPD"
   },
-  "status": "ativo",
+  "status": "encerrado",
   "temas": [
     "dados",
     "startups"
   ],
-  "resumo": "Piloto da ANPD em que três empresas testam transparência algorítmica em sistemas de IA que tratam dados pessoais.",
-  "descricao": "A ANPD abriu em 27 de junho de 2025 o Edital nº 2/2025, para um piloto de ambiente regulatório experimental em inteligência artificial e proteção de dados. O objeto principal é testar técnicas, tecnologias ou modelos de negócio que promovam a transparência algorítmica, em linha com a LGPD.\n\nO sandbox dura até 20 meses, com até três participantes, e passa por fases de nivelamento, testagem e avaliação. A participação é voluntária e gratuita, e a ANPD não oferece recursos técnicos nem financeiros.\n\nO resultado final, publicado em outubro de 2025, classificou Metatext, Synapse e IA Greenworld. Os relatórios de monitoramento de 2026 citam como participantes Metatext, Synapse AI e Prevvine Tecnologia, que atuam nos setores financeiro, de mobilidade e de saúde. As atividades começaram em março de 2026.",
+  "resumo": "Piloto da ANPD em que três empresas testaram transparência algorítmica em IA com dados pessoais; encerrado em nov/2026.",
+  "descricao": "A ANPD abriu em 27 de junho de 2025 o Edital nº 2/2025, para um piloto de ambiente regulatório experimental em inteligência artificial e proteção de dados. O objeto principal era testar técnicas, tecnologias ou modelos de negócio que promovam a transparência algorítmica, em linha com a LGPD.\n\nO piloto admitia até três participantes e passava por fases de nivelamento, testagem e avaliação. A participação era voluntária e gratuita, e a ANPD não oferecia recursos técnicos nem financeiros. O resultado final da seleção foi publicado em outubro de 2025; as atividades de testagem começaram em março de 2026, com apoio científico do CIAAM/USP.\n\nTrês soluções foram acompanhadas: o Trajetto, da Synapse (mobilidade urbana), a STAiDOC, da Prevvine (apoio à decisão clínica), e a GuardionAI, da Metatext (segurança e proteção de dados em IA generativa, aplicada ao setor financeiro). Seis ciclos de monitoramento foram publicados em relatórios parciais.\n\nEm 5 de novembro de 2026 a ANPD anunciou, em evento de balanço, a conclusão da primeira edição do sandbox; o Relatório Final está publicado no site da ANPD. O relatório registra que as conclusões refletem o estado das análises ao término do piloto e não equivalem a certificação de conformidade.",
   "desde": "2025-06-27",
   "gestor": "ANPD — Superintendência de Inovação Tecnológica (Sitec), com Comissão de Sandbox designada pelo Diretor-Presidente",
   "ingresso": "edital",
@@ -33,31 +33,61 @@
     },
     {
       "tipo": "relatorio",
+      "titulo": "1º Relatório Parcial de Monitoramento do Sandbox Regulatório",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/relatorio-1-de-monitoramento_ciclo-testagem_albert-franca-josua.pdf/@@display-file/file"
+    },
+    {
+      "tipo": "relatorio",
       "titulo": "2º Relatório Parcial de Monitoramento do Sandbox Regulatório",
       "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-2deg-relatorio-parcial-de-monitoramento-ciclo-2v0-1.pdf/@@display-file/file"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "3º Relatório Parcial de Monitoramento do Sandbox Regulatório",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-parcial-de-monitoramento-ciclo-3-v1-0.pdf/@@display-file/file"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "4º Relatório Parcial de Monitoramento do Sandbox Regulatório",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-parcial-de-monitoramento-ciclo-4-v1-0.pdf/@@display-file/file"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "5º Relatório Parcial de Monitoramento do Sandbox Regulatório",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-parcial-de-monitoramento-ciclo-5-v1-0.pdf/@@display-file/file"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "6º Relatório Parcial de Monitoramento do Sandbox Regulatório",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-parcial-de-monitoramento-ciclo-6-v1-0.pdf/@@display-file/file"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "Relatório Final — Projeto Piloto de Sandbox Regulatório de IA e Proteção de Dados",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-final-v1-0.pdf/@@display-file/file"
     }
   ],
   "solucoes": [
     {
-      "nome": "Projeto de IA com transparência algorítmica — Metatext",
-      "proponente": "Metatext Inteligência Artificial Ltda.",
-      "descricao": "1ª colocada na seleção; participa da fase de testes acompanhada pela ANPD.",
-      "status": "em_teste",
-      "fonte": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-2o-relatorio-parcial-de-monitoramento-do-sandbox-regulatorio-em-inteligencia-artificial"
-    },
-    {
-      "nome": "Projeto de IA com transparência algorítmica — Synapse AI",
+      "nome": "Trajetto — Synapse AI",
       "proponente": "Synapse Artificial Intelligence Ltda.",
-      "descricao": "2ª colocada na seleção; participa da fase de testes acompanhada pela ANPD.",
-      "status": "em_teste",
-      "fonte": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-2o-relatorio-parcial-de-monitoramento-do-sandbox-regulatorio-em-inteligencia-artificial"
+      "descricao": "Plataforma de mobilidade urbana e recomendação de rotas, avaliada quanto a identificação indireta, acessibilidade e salvaguardas ao usuário. Acompanhamento encerrado com o Relatório Final do piloto.",
+      "status": "concluida",
+      "fonte": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-final-v1-0.pdf/@@display-file/file"
     },
     {
-      "nome": "Projeto de IA com transparência algorítmica — Prevvine",
+      "nome": "STAiDOC — Prevvine",
       "proponente": "Prevvine Tecnologia",
-      "descricao": "Aprovada como reserva na seleção; citada como participante no 2º relatório de monitoramento.",
-      "status": "em_teste",
-      "fonte": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-2o-relatorio-parcial-de-monitoramento-do-sandbox-regulatorio-em-inteligencia-artificial"
+      "descricao": "Solução de apoio à decisão clínica com IA, avaliada quanto ao tratamento de dados de saúde, anonimização e supervisão clínica. Acompanhamento encerrado com o Relatório Final do piloto, com condicionantes pendentes.",
+      "status": "concluida",
+      "fonte": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-final-v1-0.pdf/@@display-file/file"
+    },
+    {
+      "nome": "GuardionAI — Metatext",
+      "proponente": "Metatext Inteligência Artificial Ltda.",
+      "descricao": "Solução de proteção de dados e segurança em interações com IA generativa, aplicada ao contexto financeiro. O Relatório Final reconhece o cumprimento das cinco condicionantes técnicas de encerramento.",
+      "status": "concluida",
+      "fonte": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-final-v1-0.pdf/@@display-file/file"
     }
   ],
   "editais": [
@@ -84,12 +114,12 @@
     {
       "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/resultado-final-selecao-de-participantes-sandbox-regulatorio-anpd-edital-2_2025.pdf",
       "titulo": "ANPD — Resultado final da seleção de participantes",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-2o-relatorio-parcial-de-monitoramento-do-sandbox-regulatorio-em-inteligencia-artificial",
       "titulo": "ANPD — Publicado o 2º relatório parcial de monitoramento do sandbox de IA (09/10/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://dplnews.com/apos-recursos-anpd-divulga-resultado-final-do-projeto-sandbox-regulatorio/",
@@ -100,10 +130,30 @@
       "url": "https://www2.camara.leg.br/legin/fed/medpro/2025/medidaprovisoria-1317-17-setembro-2025-797987-anexo-pe.pdf",
       "titulo": "Câmara dos Deputados — Medida Provisória nº 1.317/2025",
       "acessado_em": "2026-10-29"
+    },
+    {
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-final-v1-0.pdf/@@display-file/file",
+      "titulo": "ANPD — Relatório Final do piloto de sandbox de IA",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/solenidade-de-balanco-de-seis-anos-da-anpd-e-marcada-por-encerramento-do-mandato-do-1o-diretor-presidente-da-instituicao",
+      "titulo": "ANPD — Solenidade de balanço de seis anos (conclusão da 1ª edição do sandbox, 05/11/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/participantes-selecionados",
+      "titulo": "ANPD — Participantes selecionados do sandbox",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
+    {
+      "data": "2026-11-05",
+      "descricao": "Em evento de balanço (notícia gov.br de 06/11/2026), a ANPD anuncia a conclusão da 1ª edição do sandbox de IA e proteção de dados.",
+      "fonte": "https://www.gov.br/anpd/pt-br/assuntos/noticias/solenidade-de-balanco-de-seis-anos-da-anpd-e-marcada-por-encerramento-do-mandato-do-1o-diretor-presidente-da-instituicao"
+    },
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."

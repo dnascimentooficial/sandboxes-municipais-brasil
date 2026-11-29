@@ -1,0 +1,60 @@
+{
+  "id": "mt-estadual",
+  "nome": "Ambiente Regulatório Experimental (Sandbox) do Estado de Mato Grosso",
+  "esfera": "estadual",
+  "jurisdicao": {
+    "uf": "MT",
+    "regiao": "Centro-Oeste"
+  },
+  "status": "regulamentado",
+  "temas": [
+    "startups",
+    "gestao-publica"
+  ],
+  "resumo": "Lei estadual de 2024 cria o sandbox regulatório de Mato Grosso, com autorizações temporárias de até dois anos.",
+  "descricao": "A Lei nº 12.490, de 17 de abril de 2024 (autoria do Dep. Dr. João), regulamenta a constituição e as normas gerais do ambiente regulatório experimental, também chamado Sandbox Regulatório, no Estado de Mato Grosso. A lei foi publicada no Diário Oficial de 18 de abril de 2024.\n\nAs pessoas jurídicas selecionadas recebem do Poder Executivo estadual autorizações temporárias para testar modelos de negócio e tecnologias inovadoras, com requisitos regulatórios customizados e mais brandos. O prazo pode chegar a dois anos, prorrogável por até mais dois. Para participar, a empresa precisa de capacidade técnica e financeira e seus sócios e administradores não podem ter certas condenações. Ao fim, o Executivo analisa se convém tornar permanentes as normas flexibilizadas.\n\nA lei deixa a regulamentação ao Executivo (art. 10). Não foram localizados decreto regulamentador, edital nem participantes.",
+  "desde": "2024",
+  "gestor": "Poder Executivo estadual (a lei não designa órgão específico)",
+  "prazo_teste_meses": 24,
+  "ingresso": "nao_informado",
+  "elegibilidade": "Pessoas jurídicas já constituídas, com capacidade técnica e financeira, cujos administradores e sócios controladores não tenham as condenações ou impedimentos listados na lei.",
+  "flexibilizacoes": [
+    "Autorização temporária com dispensa de requisitos regulatórios, de até 2 anos, prorrogável por até mais 2"
+  ],
+  "documentos": [
+    {
+      "tipo": "lei",
+      "titulo": "Lei nº 12.490/2024 — regras para a constituição do ambiente regulatório experimental no Estado de Mato Grosso",
+      "numero": "12.490/2024",
+      "data": "2024-04-17",
+      "url": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:lei.ordinaria:2024-04-17;12490/gerar-pdf-redacao",
+      "principal": true
+    }
+  ],
+  "imagem": {
+    "arquivo": "img/mt-estadual.jpg",
+    "credito": "Mateus Hidalgo",
+    "licenca": "CC BY-SA 2.5 br",
+    "origem": "https://commons.wikimedia.org/wiki/File:Palacio_Paiaguas_(Cuiaba).jpg"
+  },
+  "fontes": [
+    {
+      "url": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:lei.ordinaria:2024-04-17;12490/gerar-pdf-redacao",
+      "titulo": "Assembleia Legislativa de Mato Grosso — Lei nº 12.490/2024 (texto da norma)",
+      "acessado_em": "2026-11-29"
+    }
+  ],
+  "verificado_em": "2026-11-29",
+  "historico": [
+    {
+      "data": "2026-11-29",
+      "descricao": "Incluído na base."
+    },
+    {
+      "data": "2024-04-17",
+      "descricao": "Sanção da Lei nº 12.490/2024, que dispõe sobre o ambiente regulatório experimental no Estado de Mato Grosso.",
+      "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:lei.ordinaria:2024-04-17;12490/gerar-pdf-redacao"
+    }
+  ],
+  "recem_adicionado": true
+}

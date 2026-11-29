@@ -10,7 +10,7 @@
     "saude"
   ],
   "resumo": "Consulta pública até 11/12/2026 sobre a RDC que regulará o sandbox da Anvisa: governança, seleção e autorização temporária.",
-  "descricao": "A Anvisa abriu em 13 de outubro de 2026 a Consulta Pública nº 1.427/2026, com minuta de Resolução da Diretoria Colegiada sobre o funcionamento do seu Ambiente Regulatório Experimental. As contribuições vão até 11 de dezembro de 2026.\n\nA minuta trata de governança, critérios de seleção, autorização temporária, monitoramento, gestão de riscos, salvaguardas e encerramento dos ciclos de experimentação. Sugestões de temas ou projetos para ciclos futuros ficam fora do escopo da consulta.\n\nAté a edição da norma, a agência usa o sandbox em caráter piloto, como no projeto de cosméticos personalizados.",
+  "descricao": "A Consulta Pública nº 1.427/2026, datada de 2 de outubro de 2026, traz a minuta de Resolução da Diretoria Colegiada sobre o funcionamento do Ambiente Regulatório Experimental da Anvisa. O período de contribuições vai de 13 de outubro a 11 de dezembro de 2026, e a Anvisa anunciou a abertura em 13 de outubro.\n\nA minuta trata de governança, critérios de seleção, autorização temporária, monitoramento, gestão de riscos, salvaguardas e encerramento dos ciclos de experimentação. Sugestões de temas ou projetos para ciclos futuros ficam fora do escopo da consulta.\n\nAté a edição da norma, a agência usa o sandbox em caráter piloto, como no projeto de cosméticos personalizados.",
   "desde": "2026-10-13",
   "gestor": "Agência Nacional de Vigilância Sanitária (Anvisa)",
   "ingresso": "nao_informado",
@@ -40,9 +40,14 @@
       "url": "https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/sandbox",
       "titulo": "Anvisa — Sandbox Regulatório (página oficial)",
       "acessado_em": "2026-10-29"
+    },
+    {
+      "url": "https://brasilparticipativo.presidencia.gov.br/processes/Participa-anvisa/f/5316/",
+      "titulo": "Participa + Brasil (Anvisa) — Consulta Pública nº 1.427, de 2/10/2026: contribuições de 13/10 a 11/12/2026",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",

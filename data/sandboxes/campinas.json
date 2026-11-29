@@ -1,0 +1,92 @@
+{
+  "id": "campinas",
+  "nome": "Sandbox Campinas",
+  "esfera": "municipal",
+  "jurisdicao": {
+    "municipio": "Campinas",
+    "uf": "SP",
+    "regiao": "Sudeste"
+  },
+  "status": "regulamentado",
+  "temas": [
+    "startups",
+    "cidades",
+    "gestao-publica"
+  ],
+  "resumo": "Decreto de 2023 cria o Sandbox Campinas; credenciamento permanente de startups aberto desde fevereiro de 2026.",
+  "descricao": "O Decreto nº 22.946, de 6 de setembro de 2023, fixou as regras de criação e funcionamento do ambiente regulatório experimental Sandbox Campinas, coordenado pela Secretaria Municipal de Desenvolvimento Econômico, Tecnologia e Inovação. O decreto cita como base a Lei Complementar federal nº 182/2021 e a Lei Municipal nº 16.165/2021, que instituiu o Sistema de Inovação de Campinas.\n\nOs projetos são avaliados pelo Comitê Gestor do Sandbox e autorizados pelo Conselho Gestor do Fundo Municipal de Inovação, com autorização temporária de até um ano, prorrogável por igual período, e dispensa de requisitos regulatórios condicionada à anuência do órgão que fiscaliza a atividade. As propostas são apresentadas pelo sistema SEI.\n\nEm fevereiro de 2026, o Diário Oficial publicou o Edital de Credenciamento Permanente nº 01/2026, que habilita startups e empresas inovadoras a testar soluções, sem ônus, em órgãos da administração municipal e no ambiente urbano. A imprensa local noticiou, em julho de 2026, a autorização de um projeto-piloto de plataforma de dados contra a violência à mulher, avaliado por seis meses; o ato de autorização não foi lido em fonte oficial.",
+  "desde": "2023",
+  "gestor": "Secretaria Municipal de Desenvolvimento Econômico, Tecnologia e Inovação, com o Comitê Gestor do Sandbox e o Conselho Gestor do Fundo Municipal de Inovação",
+  "prazo_teste_meses": 12,
+  "ingresso": "fluxo_continuo",
+  "elegibilidade": "Pessoas jurídicas, incluindo startups e empresas inovadoras, com proposta formal apresentada pelo sistema SEI.",
+  "flexibilizacoes": [
+    "Dispensa temporária de requisitos regulatórios, condicionada à anuência do órgão que fiscaliza a atividade",
+    "Autorização temporária de até um ano, prorrogável por igual período"
+  ],
+  "editais": [
+    {
+      "titulo": "Edital de Credenciamento Permanente nº 01/2026 — habilitação de soluções inovadoras no Sandbox Regulatório",
+      "status": "aberto",
+      "abertura": "2026-02-27",
+      "url": "https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/1831431372100213721018314327.pdf"
+    }
+  ],
+  "documentos": [
+    {
+      "tipo": "decreto",
+      "titulo": "Decreto nº 22.946/2023 — regras de criação e funcionamento do ambiente regulatório experimental Sandbox Campinas",
+      "numero": "22.946/2023",
+      "data": "2023-09-06",
+      "url": "https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/552355048909504895523511.pdf",
+      "principal": true
+    },
+    {
+      "tipo": "edital",
+      "titulo": "Edital de Credenciamento Permanente nº 01/2026 — Sandbox Regulatório do Município de Campinas",
+      "numero": "01/2026",
+      "url": "https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/1831431372100213721018314327.pdf"
+    }
+  ],
+  "imagem": {
+    "arquivo": "img/campinas.jpg",
+    "credito": "Elson Júnior",
+    "licenca": "CC BY 2.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Campinas_skyline.jpg"
+  },
+  "fontes": [
+    {
+      "url": "https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/552355048909504895523511.pdf",
+      "titulo": "Diário Oficial do Município de Campinas, 11/09/2023 — Decreto nº 22.946/2023",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/1831431372100213721018314327.pdf",
+      "titulo": "Diário Oficial do Município de Campinas, 27/02/2026 — Edital de Credenciamento Permanente nº 01/2026",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/2026/07/amp/301383-campinas-inicia-testes-de-plataforma-de-dados-contra-violencia-a-mulher.html",
+      "titulo": "Correio da Manhã — Campinas inicia testes de plataforma de dados contra violência à mulher (12/07/2026)",
+      "acessado_em": "2026-11-29"
+    }
+  ],
+  "verificado_em": "2026-11-29",
+  "historico": [
+    {
+      "data": "2026-11-29",
+      "descricao": "Incluído na base."
+    },
+    {
+      "data": "2026-02-27",
+      "descricao": "Diário Oficial publica o Edital de Credenciamento Permanente nº 01/2026 do Sandbox Campinas.",
+      "fonte": "https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/1831431372100213721018314327.pdf"
+    },
+    {
+      "data": "2023-09-06",
+      "descricao": "Decreto nº 22.946/2023 dispõe sobre as regras do ambiente regulatório experimental Sandbox Campinas.",
+      "fonte": "https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/552355048909504895523511.pdf"
+    }
+  ],
+  "recem_adicionado": true
+}

@@ -11,7 +11,7 @@
     "cidades"
   ],
   "resumo": "Projeto-piloto que permite a prefeituras instalar repetidores de sinal de telefonia móvel, com regras de radiofrequência suspensas.",
-  "descricao": "Listado pela Anatel entre os projetos-piloto do seu ambiente regulatório experimental, o piloto permite que municípios usem repetidores e reforçadores de sinal do Serviço Móvel Pessoal, sob o Serviço Limitado Privado, para ampliar a cobertura.\n\nAutorizado pelo Ato nº 2.062/2024 (processo 53500.043082/2023-15), vale a partir de 28 de março de 2024 e suspende os arts. 19, 46 e 47 do Regulamento de Uso do Espectro (Resolução nº 671/2016). O ato fixa regras operacionais, licenciamento das estações, prazo do piloto e condições de saída.\n\nA página oficial não informa data de término, municípios participantes nem resultados.",
+  "descricao": "Listado pela Anatel entre os projetos-piloto do seu ambiente regulatório experimental, o piloto permite que municípios usem repetidores e reforçadores de sinal do Serviço Móvel Pessoal, sob o Serviço Limitado Privado, para ampliar a cobertura.\n\nAutorizado pelo Ato nº 2.062/2024 (processo 53500.043082/2023-15), vale a partir de 28 de março de 2024 e suspende os arts. 19, 46 e 47 do Regulamento de Uso do Espectro (Resolução nº 671/2016). O ato fixa regras operacionais, licenciamento das estações, prazo do piloto e condições de saída.\n\nA página oficial do projeto não informa data de término, municípios participantes nem resultados; o prazo para pedir a outorga do Serviço Limitado Privado vai até 29 de março de 2028. Em abril de 2026, a Anatel divulgou acordo de cooperação técnica com o Confea e a Finatel para apoiar entidades municipais, válido até março de 2029 e prorrogável conforme o andamento.",
   "desde": "2024-03-28",
   "gestor": "Agência Nacional de Telecomunicações (Anatel)",
   "ingresso": "nao_informado",
@@ -26,6 +26,12 @@
       "numero": "2.062/2024",
       "url": "https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-regulatorio",
       "principal": true
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Anatel — Sandbox: uso de repetidores e reforçadores de sinais do SMP (página oficial; Ato nº 2.062/2024)",
+      "numero": "2.062/2024",
+      "url": "https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-repetidor"
     }
   ],
   "solucoes": [
@@ -47,14 +53,29 @@
     {
       "url": "https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-regulatorio",
       "titulo": "Anatel — Sandbox Regulatório: projetos-piloto (página oficial, atualizada em 24/09/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-repetidor",
+      "titulo": "Anatel — Sandbox: repetidores e reforçadores do SMP (página oficial, atualizada em 02/07/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-firma-acordo-para-ampliar-cobertura-movel-com-uso-de-repetidores-e-reforcadores",
+      "titulo": "Anatel — Acordo para ampliar cobertura móvel com repetidores e reforçadores (06/04/2026)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
+    },
+    {
+      "data": "2026-04-06",
+      "descricao": "Anatel divulga acordo de cooperação técnica com Confea e Finatel para apoiar municípios na instalação de repetidores e reforçadores.",
+      "fonte": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-firma-acordo-para-ampliar-cobertura-movel-com-uso-de-repetidores-e-reforcadores"
     },
     {
       "data": "2024-03-28",
