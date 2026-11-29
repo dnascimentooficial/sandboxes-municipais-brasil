@@ -1,498 +1,639 @@
 {
-  "ultima_execucao": "2026-10-29",
+  "ultima_execucao": "2026-11-29",
   "resultado_por_id": {
     "anac-sandbox-vertiportos": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Seleção e termo de adesão confirmados em imprensa; resultado oficial do edital não localizado.",
-        "Início dos testes do grupo PAX Aeroportos não confirmado."
+        "A página oficial da ANAC chama o segundo grupo de 'PRS Aeroportos'; a ficha manteve 'PAX Aeroportos' como proponente (entre barras). A vinculação PRS = PAX + UrbanV vem de imprensa.",
+        "A página oficial nomeia a PRS Aeroportos; a identidade PRS = grupo PAX vem de imprensa."
       ]
     },
     "anac-sia-balizamento": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Texto da Portaria nº 10.219/SIA não lido; duração e resultados do teste não encontrados."
+        "Tefé foi homologado em 'outubro/2024' (sem dia); por isso não foi criada entrada no historico. Pelo prazo de 12 meses, o teste em Tefé teria vencido por volta de out/2025 (prorrogável); a página oficial não foi atualizada desde 04/2025 e não afirma fim nem prorrogação. Solução mantida em_teste; possível aviso para o Júlio."
       ]
     },
     "anatel-d2d": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Empresas participantes não identificadas; atos não lidos (descritos na página oficial)."
+        "A página dedicada (modificada em 24/09/2026) diz que participam prestadoras do SMP com autorização de radiofrequência associada ao serviço; a página geral e a ficha dizem 'outorga do Serviço Limitado Privado'. Campo elegibilidade não foi alterado; vale conferir o Ato 10.902/2026 (SEI 16168687). Imprensa (Teletime, 24/08/2026) informa que o Conselho Diretor decidiu a prorrogação em 21/08/2026 e que a Vivo pediu a extensão; não incluído por ser só imprensa."
       ]
     },
     "anatel-escaneres-corporais": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Término em 24/10/2026 calculado pela vigência informada; prorrogação de 12 meses (desde 25/10/2025) confirmada só pela Teletime; nova prorrogação não localizada."
+        "Prazo de 24 meses venceu em 24/10/2026 sem fonte oficial de prorrogação ou de encerramento; status 'ativo' mantido. Atenção: a solução já estava como 'concluida' (fim 2026-10-24) na base de 29/10, calculado só pelo prazo, o que a regra de INSTRUCOES.md não permite sem fonte que afirme o término; não alterei (decisão do controlador/Júlio: voltar a 'em_teste' ou manter). Se a solução voltar a em_teste, o status 'ativo' continua válido.",
+        "Término em 24/10/2026 é só calculado (24 meses do início, segundo a página oficial); sem confirmação de encerramento ou nova prorrogação; solução mantida em_teste."
       ]
     },
     "anatel-repetidores-municipios": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Participantes e data de término não informados pela Anatel; documento principal é a página do sandbox (ato não lido)."
+        "Página dedicada indica Ato nº 2.062 de 27/02/2024 (instituição); a ficha diz vigência a partir de 28/03/2024 (da página geral). Não alterado."
       ]
     },
     "anatel-sandbox": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
-      "avisos": []
-    },
-    "aneel-sandbox-controle-tensao": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Texto da REA 16.539/2025 não lido; número e vigência confirmados em documento da CCEE e imprensa.",
-        "Vencedores do mecanismo competitivo não identificados."
+        "Nenhum edital/ato do Conselho Diretor instituindo a 1ª edição foi localizado; página oficial (modificada em 24/09/2026) diz só que as edições são aprovadas por ato do Conselho Diretor e não cita nenhuma. Status 'regulamentado' mantido."
+      ]
+    },
+    "aneel-sandbox-controle-tensao": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Edital final/resultado do 2º mecanismo e eventual nova Resolução Autorizativa não localizados em fonte oficial (site do ONS não consultado). Documento CCEE (principal) responde 403 a curl, mas abre no WebFetch (PDF, rev. 1.0, citando REA 16.539/2025)."
       ]
     },
     "aneel-sandbox-resposta-demanda": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Verificação manual necessária: texto oficial da REA 12.600/2022 (site da ANEEL com bloqueio anti-robô).",
-        "Nenhuma fonte oficial da ANEEL ou do ONS foi lida; todas as fontes são imprensa setorial."
+        "O documento principal ainda aponta para notícia de imprensa (Cenário Energia) com título 'texto oficial não localizado'. Sugestão ao controlador: usar o relatório ONS/CCEE (oficial, cita a REA 12.600/2022) ou a notícia da ANEEL; não troquei o principal por ser decisão editorial. A vigência termina em 31/12/2026: acompanhar decisão da ANEEL sobre prorrogação.",
+        "Descoberta (fora do lote): imprensa cita Consulta Pública ANEEL nº 044/2026 sobre sandbox de 24 meses para cortes de geração solar (atualmente sem ficha na base); não verificada."
       ]
     },
     "aneel-sandbox-tarifario": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Texto da REN 966/2021 não lido: www2.aneel.gov.br bloqueado por verificação anti-bot (não contornada).",
-        "Status dos projetos da 1ª chamada, exceto Energisa, não confirmado."
+        "Nenhuma novidade oficial após 03/03/2026 encontrada nas páginas da ANEEL. REN 966/2021 em www2.aneel.gov.br não aberto (anti-bot): verificação manual necessária: https://www2.aneel.gov.br/cedoc/ren2021966.html"
       ]
     },
     "anp-regulacao-experimental": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Prazo final de contribuições (26/10/2026) confirmado apenas em imprensa."
+        "Status mantido em_instituicao: resolução ainda não publicada (página da CP atualizada em 26/11/2026 não traz ata da audiência de 25/11 nem relatório). Reverificar nas próximas semanas. Servidor gov.br/anp responde 403 a HEAD, mas GET (206) e WebFetch funcionam."
       ]
     },
     "anpd-sandbox-ia": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Substituição da IA Greenworld pela Prevvine não explicada nas fontes.",
-        "Órgão renomeado para Agência Nacional de Proteção de Dados (MP nº 1.317/2025)."
+        "Decisão de status para o Júlio confirmar: o Relatório Final (lido integralmente na parte inicial e conclusão) afirma 'término do Piloto' e 'entregas de encerramento', e a notícia oficial do gov.br fala em 'conclusão da primeira edição'; por isso marquei encerrado. O edital previa até 20 meses (prazo_teste_meses 20 mantido, como dado do edital); a testagem real durou cerca de 6 meses (mar-out/2026).",
+        "Imprensa e a notícia oficial informam que uma 2ª edição, sobre jogos digitais para crianças e adolescentes (ECA Digital, com PNUD), foi anunciada mas ainda não instituída (nenhum edital localizado). Não incluída na base; possível futura ficha 'anpd-sandbox-jogos...' quando houver ato/edital oficial.",
+        "Data do Relatório Final: não consta no PDF; 05/11/2026 vem da notícia oficial (evento de 05/11, publicada 06/11) e do Legismap, e o PDF foi gerado em 05/11/2026.",
+        "A página oficial do sandbox foi modificada em 23/11/2026 (lista relatórios 1 a 6 + Final). Dos relatórios 1 e 2 não foi lido o conteúdo nesta rodada (já na base).",
+        "verificação manual necessária: https://www.in.gov.br/en/web/dou/-/edital-n-2/2025-638543844 (edital no DOU; curl 000 e WebFetch 'socket hang up'; documento principal e fonte da ficha)",
+        "Data de publicação do Relatório Final não confirmada (PDF sem data); conclusão da 1ª edição confirmada em evento de 05/11/2026."
       ]
     },
     "ans-sandbox": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Encerramento da proposta de planos de consultas e exames confirmado apenas pelo Idec; Portaria Presi nº 12/2025 não verificada."
+        "A página oficial da ANS (atualizada em 22/05/2025) ainda descreve o projeto de consultas eletivas e exames como em andamento; o encerramento em abril/2026 só consta no Idec (nota de 04/05/2026), não em fonte da ANS. Status mantido em regulamentado.",
+        "Não achei notícia oficial da ANS sobre o encerramento da proposta nem sobre sandbox de cartões de desconto.",
+        "verificação manual necessária: https://www.mattosfilho.com.br/unico/ans-norma-sandbox-regulatorio/ (403 a robô; apoio, não oficial)",
+        "verificação manual necessária: https://www.mattosfilho.com.br/unico/sandbox-consultas-exames/ (403 a robô; apoio, não oficial)"
       ]
     },
     "antaq-outorga-verde": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Link da Resolução ANTAQ aponta para URL \"130-2025\" no repositório da ANTAQ; número 131 confirmado no edital."
+        "URL antiga https://www.gov.br/antaq/pt-br/assuntos/sandbox-regulatorio-1 hoje redireciona (200) para https://www.gov.br/antaq/pt-br/assuntos/sandbox/sandbox-regulatorio-1; a página principal do programa é https://www.gov.br/antaq/pt-br/assuntos/sandbox-regulatorio (aponta para a Resolução 131). Corrigi os 2 usos da URL antiga.",
+        "Solução Hardrada/Suape mantida como 'selecionada': nenhuma fonte oficial lida fixa início da operação, termo de sandbox assinado ou Deliberação de Autorização Temporária (a notícia da ANTAQ diz só 'primeiro implementado'; ambíguo). Status mantido em regulamentado.",
+        "A Deliberação-DG 14/2026 (PDF lido) é de 27/02/2026, mas o arquivo foi carregado no site em 15/06/2026 — sem conflito.",
+        "verificação manual necessária: https://juris.antaq.gov.br/index.php/2025/08/19/130-2025-2/ (Resolução ANTAQ 131/2025; host não resolve/502 no meu ambiente, mas é o link que a própria página oficial da ANTAQ usa; não achei URL alternativa)"
       ]
     },
     "antt-corredor-logistico": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Situação formal do projeto EPR Litoral Pioneiro no sandbox não confirmada; Portaria DG nº 73/2026 citada no levantamento não verificada."
+        "Sem novidade oficial: a página do programa só lista Conexão Litoral (EPR Litoral Pioneiro) e botão 'Edital Aberto'; não cita Motiva/Dutra. Aditivo da Motiva ainda sem confirmação de assinatura (iNFRA 29/09/2026: depende de ajustes no plano de trabalho).",
+        "A subpágina do projeto Conexão Litoral devolveu 404 ao WebFetch; não alterei nada.",
+        "verificação manual necessária (403 a robô, lida via WebFetch): https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/sandbox-regulatorio-do-corredor-logistico-sustentavel"
       ]
     },
     "antt-free-flow-piloto": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Encerramento baseado na listagem da página oficial da ANTT; data formal de encerramento não localizada.",
-        "Vínculo do projeto com a BR-101/RJ e a CCR RioSP vem de imprensa (Agência iNFRA)."
+        "Status 'encerrado' mantido: a página oficial lista o projeto em 'Projetos encerrados e descontinuados', mas não traz data de encerramento nem ato; a própria página tem inconsistências (diz 'fiscalização em andamento'; período de dados até '30/02/2025').",
+        "verificação manual necessária (403 a robô, lida via WebFetch): https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/projetos-encerrados-e-descontinuados"
       ]
     },
     "antt-sandbox-psi": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Concessionárias participantes não identificadas (deliberações de resultado não lidas)."
+        "A página do PSI também linka um zip com Deliberações 96, 154, 196 e 322 dos Comitês de Desenvolvimento de Sustentabilidade; não identifiquei concessionárias participantes (nomes só em PDFs/planilhas não lidos). Deliberação 322 pode ser posterior a 29/10; sem data.",
+        "verificação manual necessária (403 a robô, lida via WebFetch): https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/sandbox-regulatorio-do-programa-de-sustentabilidade-para-infraestrutura-psi",
+        "verificação manual necessária (403 a robô, lida via WebFetch): https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio"
       ]
     },
     "anvisa-cosmeticos-personalizados": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Link do Edital nº 18/2025 aponta para notícia da Anvisa."
+        "Sem novidade: a página do projeto-piloto (modificada 08/09/2026) e a notícia de 05/08/2026 não trazem protocolos aprovados nem autorizações temporárias concedidas; cronograma oficial previa 'concessão das autorizações temporárias em agosto de 2026', não confirmada. Status mantido em regulamentado.",
+        "Fontes de apoio: legismap.com.br (agregador) segue como link de apoio, não usado para mudar nada."
       ]
     },
     "anvisa-sandbox-geral": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
-      "avisos": []
-    },
-    "apucarana": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Texto e data da Lei nº 15/2023 não localizados; notícia oficial não traz link para o edital."
+        "Divergência 6/10 (DOU) vs 13/10: a data de 6/10 no DOU só aparece em site privado (Consultor Salud); não consegui abrir o DOU (in.gov.br deu erro de conexão) nem achar o ato oficial. Fontes oficiais lidas: notícia da Anvisa publicada em 13/10/2026 18:20 ('se encerra em 11 de dezembro', 60 dias) e a página oficial da CP no Participa + Brasil (CP de 2/10/2026; contribuição 13/10 a 11/12). Mantive 'desde' = 2026-10-13 e o histórico 13/10 (início do período de contribuições). Verificação manual no DOU recomendada: https://www.in.gov.br/ (buscar 'Consulta Pública nº 1.427').",
+        "verificação manual necessária (DOU): publicação da CP 1.427/2026 em https://www.in.gov.br/"
+      ]
+    },
+    "apucarana": {
+      "verificado_em": "2026-11-29",
+      "mudou": false,
+      "avisos": [
+        "Página oficial da prefeitura (18/08/2026) relida: sem empresas credenciadas nem atualização posterior; texto da Lei 15/2023 segue não localizado."
       ]
     },
     "balneario-camboriu": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": false,
       "avisos": [
-        "Documento principal aponta para o portal Inova BC; texto do decreto não localizado no DOM/SC."
+        "Portal Inova BC (inova.bc.sc.gov.br/sandbox) é SPA: WebFetch/curl recebem 404, mas a página abre no navegador e lista Decreto 12.473/2025, Edital Sandbox, Anexos I-IV e Retificação 001 (sem datas). Nenhum resultado da Comissão Especial de Avaliação nem autorização publicada até 29/11/2026; mantido regulamentado.",
+        "Fatos de 12 projetos/3ª rodada (01/10/2026) vêm da Folha do Estado SC (imprensa), já na ficha."
       ]
     },
     "bcb-sandbox-ciclo-1": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Página oficial do sandbox no BCB não pôde ser lida (conteúdo dinâmico); encerramento confirmado pelo Relatório de Gestão 2023.",
-        "URLs das resoluções seguem o padrão exibenormativo do BCB; texto das normas não foi relido."
+        "Relatório de Gestão 2023 lido (PDF): confirma término do ciclo em 6/12/2023 e acompanhamento até 6/12/2024. A página https://www.bcb.gov.br/estabilidadefinanceira/sandbox exige JavaScript e não pôde ser lida; não achei 2º ciclo nem novo edital em buscas (resultado negativo, não prova).",
+        "verificação manual necessária: https://www.bcb.gov.br/estabilidadefinanceira/sandbox (página depende de JavaScript)"
       ]
     },
     "belo-horizonte": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
-      "avisos": []
-    },
-    "blumenau": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Lei Complementar nº 1.338/2021 revogada pela LC nº 1.741/2026 (principal atualizado).",
-        "Decreto 13.555/2021 regulamentava a LC 1.338/2021, revogada pela LC 1.741/2026; vigência a confirmar."
+        "Notícia da Câmara confirma a Lei nº 11.838 publicada em 01/04/2025 no DOM-BH (a página não usa a palavra 'sandbox' nem cita CPSI; O Tempo, imprensa, cita ambos). Nenhum decreto de regulamentação do sandbox encontrado em busca. Documento principal continua sendo notícia da Câmara, não o texto da lei."
+      ]
+    },
+    "blumenau": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Revogação e data (04/09/2026) agora confirmadas em fonte oficial (texto assinado digitalmente no portal da Câmara; PLC 2560/2026 aprovado em 01/09/2026). Sem chamamentos de sandbox localizados; Chamamento 01/2026 da SEDEC é sobre gestão do Distrito de Inovação (cita colaborar com o sandbox), não é edital de sandbox.",
+        "Decreto 13.555/2021 (regulamentador da LC 1.338) ainda listado em documentos sem marca de revogado: a LC 1.741 não o cita; não alterado (decisão do Júlio)."
       ]
     },
     "cajamar": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
-      "avisos": []
+      "verificado_em": "2026-11-29",
+      "mudou": false,
+      "avisos": [
+        "Lei nº 2.236/2026 relida no Diário Oficial nº 1.645 (31/03/2026), sem alteração; regulamentação e testes autorizados continuam não localizados (1 busca, sem resultado)."
+      ]
     },
     "campina-grande": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Vigência e execução do programa não verificadas."
+        "Semanário Oficial nº 2.734 lido (Decreto nº 4.592, de 02/07/2021); nenhum chamamento, projeto autorizado ou ato novo encontrado em busca."
       ]
     },
     "catanduvas-sc": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Íntegra da lei (.docx) não lida; só ementa e data conferidas."
+        "Lei 2.903/2025 conferida na página oficial da prefeitura (via navegador); sem edital ou teste publicado."
       ]
     },
     "ce-estadual": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Número dos PLs não consta no documento (arquivos pl389_26 e pl612_25 da ALECE); tramitação não verificada.",
-        "PL de IA de 2025 prevê um Sandbox Estadual Permanente de IA; tramitação não verificada."
+        "Tramitação do PL 389/2026 (comissões, votação) não localizada: PDF oficial só traz o texto e a busca não achou registro; verificação manual necessária: https://www2.al.ce.gov.br/legislativo/tramit2026/pl389_26.pdf (consultar o sistema de proposições da ALECE).",
+        "Tramitação do PL 612/2025 (IA, Stuart Castro) também não verificada.",
+        "Nenhuma notícia de aprovação encontrada; status em_instituicao mantido."
       ]
     },
     "criciuma": {
       "verificado_em": "2026-10-29",
       "mudou": false,
       "avisos": [
-        "Documento principal aponta para notícia (Engeplus); texto do decreto não localizado."
+        "Documento principal aponta para notícia (Engeplus); texto do decreto não localizado.",
+        "Só a notícia da Engeplus (imprensa, 2022) foi lida; não há fonte oficial do Decreto SG 1.241/2022 na ficha e a busca de novidades (editais/testes) não pôde ser feita (limite de buscas). verificado_em não alterado.",
+        "Nenhuma fonte oficial localizada (site da prefeitura sem busca; ato não aparece no DOM/SC); ato segue apoiado no estudo do TCU e imprensa. Verificação manual necessária."
       ]
     },
     "curitiba": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Status da solução de drones marcado como concluída sem confirmação explícita do fim do acordo de cooperação."
+        "Edital de Chamamento nº 02/2026 (PDF oficial mid.curitiba.pr.gov.br/2026/00466681.pdf) lido: 1º ciclo aberto e multissetorial, até 10 projetos/ciclo, inscrições CONTÍNUAS por 12 meses a partir da publicação (prorrogável), via PROCEC/SMDEI; autorização temporária de até 12 meses + 12. Nenhum resultado/seleção nem novo edital localizado. Mantido status ativo e edital aberto.",
+        "Para você decidir: ingresso hoje 'edital'; o próprio edital prevê recebimento contínuo (candidato a 'fluxo_continuo'). Não alterado.",
+        "Para você decidir: a Lei 16.344/2024 (principal) e o Decreto 2.447/2025 estão só em leismunicipais/leis.org (anti-robô); a Câmara (cmc.pr.gov.br) e a Prefeitura (curitiba.pr.gov.br) retornam 403 a robôs. Notícia nova da Prefeitura 'Sandbox.CWB é destaque no Congresso Brasileiro de Direito Administrativo' (/noticias/.../86139) não pôde ser lida.",
+        "verificação manual necessária: https://www.curitiba.pr.gov.br/noticias/prefeitura-abre-edital-para-o-sandboxcwb-programa-testa-solucoes-para-curitiba/85640",
+        "verificação manual necessária: https://www.cmc.pr.gov.br/informacao/noticias/lei-do-sandbox-regulatorio-de-curitiba-ja-esta-em-vigor",
+        "verificação manual necessária: https://www.curitiba.pr.gov.br/noticias/laboratorio-para-servicos-do-futuro-curitiba-recebe-primeiro-delivery-dos-correios-feito-por-drone/76634",
+        "verificação manual necessária (anti-robô): leismunicipais.com.br (Lei 16.344, Decreto 1.885) e leis.org (Decreto 2.447)",
+        "https://www.curitiba.pr.gov.br/noticias/prefeitura-abre-edital-para-o-sandboxcwb-programa-testa-solucoes-para-curitiba/85640",
+        "https://www.cmc.pr.gov.br/informacao/noticias/lei-do-sandbox-regulatorio-de-curitiba-ja-esta-em-vigor",
+        "https://www.curitiba.pr.gov.br/noticias/laboratorio-para-servicos-do-futuro-curitiba-recebe-primeiro-delivery-dos-correios-feito-por-drone/76634"
       ]
     },
     "cvm-sandbox-1": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Todas as autorizações temporárias conhecidas venceram até 31/08/2026 (Deliberação CVM nº 891/2024); nenhuma fonte oficial declara o encerramento do ciclo.",
-        "Validade da autorização da Basement baseada no texto original da Deliberação nº 873 (versão consolidada não lida)."
+        "Página oficial do sandbox (modificada 21/03/2024) e do Comitê de Sandbox seguem sem prorrogação posterior a 2024 nem novo processo de admissão. Status mantido; autorizações conhecidas venceram até 31/08/2026 sem fonte de encerramento.",
+        "Possível sandbox novo, fora do meu lote (ver 'notas'): Resolução CVM 249/2026 — Programa Piloto DLT."
       ]
     },
     "df": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Esfera alterada de municipal para estadual (lei distrital)."
+        "Documento principal ainda aponta para LegisWeb (agregador). Texto oficial está no SINJ-DF (https://www.sinj.df.gov.br/sinj/Norma/887ec28534bd4d0eb2942c1f24407a3d/Lei_6653_17_08_2020.html, apareceu em busca) mas o WebFetch falhou com 'unable to verify the first certificate'; verificação manual necessária: essa URL. Sugestão: trocar o link principal para o SINJ após conferência.",
+        "Nenhum decreto regulamentador ou zona criada encontrado em fonte oficial (art. 10 da lei prevê regulamentação pelo Executivo); status regulamentado mantido (já era o do ato principal tipo lei)."
       ]
     },
     "foz-do-iguacu": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Decreto nº 28.244/2020 revogado pelo Decreto nº 33.389/2025 (principal atualizado).",
-        "Não há notícia de ciclos após 2022; status ativo baseado em soluções concluídas."
+        "Decreto 33.389/2025 conferido em vigor (via navegador). Soluções da Vila A marcadas concluida têm só fonte de imprensa — decidir se mantém."
       ]
     },
     "go-agr-transporte": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Nenhum edital de participação localizado."
+        "Nenhum edital de participação do sandbox publicado em fonte oficial (o chamamento 001/2026 da AGR é de linhas regulares, não de sandbox). Prazo 36 meses e ingresso por edital confirmados no texto da RN 297/2025."
       ]
     },
     "go-sandbox-ia": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Página específica do sandbox em goias.gov.br retornava 404 em 29/10/2026.",
-        "Nenhum edital de projetos localizado."
+        "Texto compilado da LC 205/2025 lido (alterações da LC 215/2026 de 10/09/2026 confirmadas). Nenhum edital de projetos do sandbox nem regulamentação do NEI-IA encontrados; o link 'sandbox-estadual-permanente-de-inteligencia-artificial' da página GO IA devolve 404 (não consta nas fontes da ficha)."
       ]
     },
     "goiania": {
-      "verificado_em": "2026-10-29",
-      "mudou": false,
-      "avisos": []
-    },
-    "gramado-turismo": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Número do decreto não consta da página oficial; o nº 2.273/2025 aparece só na imprensa (Onde Ir) e foi omitido.",
-        "Texto do Edital nº 002/2025 não localizado; a data de encerramento das inscrições foi omitida porque a fonte diz 'quinta-feira (31)' e 31/10/2025 foi sexta.",
-        "Status da Droneportos (concluída) baseado em jornal regional (Grupo Sinos / ABC Mais, 01/07/2026); demais 13 soluções selecionadas por falta de resultado individual."
+        "Decreto nº 3.955/2022 lido na página oficial do SILEG, sem notas de revogação ou alteração posterior; nenhum chamamento municipal encontrado. A página mostra cabeçalho de 26/09/2022 e assinatura de 27/09/2022; publicação no DOM nº 7893 de 27/09/2022 (a ficha usa 2022-09-26, sem alteração)."
+      ]
+    },
+    "gramado-turismo": {
+      "verificado_em": "2026-11-29",
+      "mudou": false,
+      "avisos": [
+        "Portal oficial (gramado.atende.net, subportal Inovação, notícias até 27/11/2026) e página 'Documentos Inovação' lidos: nenhuma notícia/edital/decreto do sandbox além do Pitch Day de 18/06/2026 (já na ficha); sem 2º ciclo, sem novo edital, sem relatórios de resultados. Itens 'Decreto nº 2210/2025' e 'Decreto nº 2558/2026' e Editais 01 e 02/2026 do subportal são da Feira Feito em Gramado, NÃO do sandbox.",
+        "Número do decreto do sandbox continua não localizado em fonte oficial; '2.273/2025' não confirmado em nenhuma fonte lida. Busca de Diário Oficial esgotou o limite de buscas. Notícia do Estado/RS cita Lei Municipal 4.296/2024 (política de inovação) — não confirmada como base do sandbox."
       ]
     },
     "inmetro-metrologia-legal": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Texto da Portaria 529/2025 lido apenas em reprodução (Normas Brasil); versão do DOU não localizada."
+        "Página oficial da AIR (publicada 28/03/2025, atualizada 08/04/2025) não menciona edital; nenhum edital/projeto admitido localizado. O documento principal da ficha continua sendo cópia em agregador privado (Normas Brasil); confirmei nela número/data/ementa/DOU 27/08/2025, mas não achei URL oficial da Portaria 529/2025 (gov.br/inmetro/.../sandbox-regulatorio deu 404; busca no DOU falhou). Sugestão: trocar para URL do DOU/Inmetro quando achada.",
+        "verificação manual necessária (403 a robô, lida via WebFetch): https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/analise-de-impacto-regulatorio/realizadas/2025/sandbox_em_metrologia_legal"
       ]
     },
     "jaragua-do-sul": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
-      "avisos": []
+      "verificado_em": "2026-11-29",
+      "mudou": false,
+      "avisos": [
+        "Página oficial da Prefeitura relida (nova lei em vigor, 12/08/2025; Decreto 19.504/2025): sem empresas selecionadas nem resultado do Edital 001/SEDEIN/2026. O edital só aparece na imprensa (Observa Mais, 01/09/2026); não achei o edital no site da Prefeitura. A página da Prefeitura é inconsistente quanto ao prazo (1 ou 2 anos); ficha segue com 1 ano (+1). Mantido regulamentado.",
+        "verificação manual necessária (anti-robô): leismunicipais.com.br (Lei 9.960/2025 e Decreto 19.504/2025, principal e fonte)."
+      ]
     },
     "joinville": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Texto da LC nº 661/2023 não lido (fonte: notícia da ACIJ)."
+        "Texto oficial lido (Jornal do Município, PDF): Lei Complementar nº 780, de 19/08/2026, art. 22 revoga a LC nº 661/2023 — confere com a ficha. Sem decreto regulamentador nem chamamento localizado."
       ]
     },
     "limeira": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Data da Lei nº 7.219/2025 e número/data do decreto não informados na página oficial."
+        "Portaria nº 739/2026 e Lei nº 7.219/2025 (legislacao.limeira.sp.leg.br, página carrega por JS) registradas por referência do decreto/atas e da página oficial; texto integral da Portaria não lido.",
+        "Notícia da prefeitura (22/05/2026) diz que dados dos projetos são sigilosos; os nomes constam nas atas oficiais assinadas.",
+        "Sugestão: ingresso hoje \"nao_informado\"; atas indicam manifestação de interesse recebida em e-mail oficial do programa e Decreto art. 9º fala em processo administrativo simplificado (talvez \"fluxo_continuo\"). Não alterado."
       ]
     },
     "londrina": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": false,
-      "avisos": []
+      "avisos": [
+        "Decreto nº 310, de 15/03/2021 confirmado no Jornal Oficial nº 4303 (súmula: regulamenta o Programa Sandbox – Londrina); sem novidades posteriores. Busca de novidades 2026 não pôde ser feita (limite de buscas)."
+      ]
     },
     "macapa": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Documento principal aponta para notícia oficial; número 4.062/2021 vem do estudo do TCU."
+        "Notícia oficial lida (publicada em 25/06/2021). O número 4.062/2021 do decreto continua baseado só no estudo do TCU (a notícia não cita o número). Documento principal ainda é notícia, não o texto do decreto; nada novo em 2026."
       ]
     },
     "maceio": {
-      "verificado_em": "2026-10-29",
-      "mudou": false,
+      "verificado_em": "2026-11-29",
+      "mudou": true,
       "avisos": [
-        "Consulta pública de 2026 \"para implantação\" indica que o programa ainda não operou, apesar do decreto de 2022."
+        "Consulta pública encerrada; relatório disponível na página da Sedigi, mas sem data de publicação (por isso a entrada do historico usa o último dia da consulta, 07/07/2026, conforme a notícia oficial). Nenhum edital final, decreto novo ou autorização encontrado; Diário Oficial dos Municípios (diariomunicipal.com.br/maceio) sem resultado para o tema. O relatório está em Google Drive e não foi aberto (só o link foi lido). A página da Sedigi remete a leismunicipais.com.br (anti-bot): verificação manual necessária: https://leismunicipais.com.br/prefeitura/al/maceio (apenas uma tentativa de WebFetch devolveu 403; sem insistir). Status mantido regulamentado."
       ]
     },
     "major-vieira": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
-      "avisos": []
+      "verificado_em": "2026-11-29",
+      "mudou": false,
+      "avisos": [
+        "LC 129/2025 conferida na íntegra na página oficial (via navegador); vigência 90 dias após publicação; sem edital ou teste publicado."
+      ]
     },
     "mec-sandbox-ia-educacao": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Status em_instituicao: soluções selecionadas, mas o início dos testes não foi confirmado em fonte oficial.",
-        "Portaria nº 2/2026 (Comitê Executivo) citada pelo MEC; texto não localizado em página oficial."
+        "Testes: nenhuma fonte oficial lida confirma início dos testes (página 'Como funciona' atualizada 14/05/2026 diz que o início depende de cronograma da Segape e de capacitação obrigatória; FAQ atualizada 24/03/2026; página principal indica 'Resultado final: 10 de julho de 2026'). Status mantido em em_instituicao e nenhuma solução marcada em_teste.",
+        "Indício não oficial: o Cebraspe (participante) publicou em 03/08/2026 que sua equipe participou de atividades do sandbox em 29–31/07 no Cetremec (Brasília), reunindo os 8 projetos — sugere onboarding/atividades presenciais em andamento, mas sem afirmar início de testes. Não entrou nos dados.",
+        "Divergência de data do resultado final: notícia do MEC diz final previsto para 02/07/2026; página principal diz 10/07/2026; o PDF 'Resultado FINAL' (criado 02/07/2026) tem corpo que ainda diz 'resultado preliminar'. Não criei entrada de histórico para o resultado final.",
+        "Portaria Segape nº 2, de 22/06/2026 (Comitê Executivo, instituído em 24/06) confirmada na notícia oficial (atualizada 26/10/2026). Decisão para o Júlio: o documento principal é um edital e a ficha está em_instituicao; avaliar se 'regulamentado' (com a Portaria como principal) é mais adequado.",
+        "verificação manual necessária (403 a robô, lidas via WebFetch): https://www.gov.br/mec/pt-br/acesso-a-informacao/participacao-social/editais-chamamento-publico/sandbox-ia-educacao",
+        "https://www.gov.br/mec/pt-br/acesso-a-informacao/participacao-social/editais-chamamento-publico/sandbox-ia-educacao/como-funciona",
+        "https://www.gov.br/mec/pt-br/acesso-a-informacao/participacao-social/editais-chamamento-publico/sandbox-ia-educacao/resultado-sandbox.pdf",
+        "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/junho/divulgado-resultado-previo-do-sandbox-regulatorio-de-ia-na-educacao"
       ]
     },
     "ms-agems": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Texto integral da portaria não lido; prazo e forma de ingresso não informados na notícia oficial."
+        "PDF direto da portaria no site da AGEMS (wp-content/uploads/2026/02/Portaria-AGEMS-n°-327...) devolve 404; usado o DOE-MS. A seção Legislação da AGEMS tem 32 páginas e só a 1ª foi vista.",
+        "Notícia (A Crítica, 21/10/2026) informa a Portaria AGEMS nº 343, de 13/10/2026, Política de Inovação Regulatória e Institucional, que prevê sandbox regulatório; não li o ato oficial (URL tentada 404), então não entrou na ficha. Verificação manual necessária: seção Legislação de https://www.agems.ms.gov.br/legislacao/.",
+        "Nenhum edital ou projeto autorizado do sandbox encontrado.",
+        "https://www.agems.ms.gov.br/wp-content/uploads/2026/02/Portaria-AGEMS-n°-327-de-26-de-fevereiro-de-2026.pdf (URL citada na notícia da AGEMS; não consta na ficha)"
       ]
     },
     "niteroi": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Texto do Decreto nº 15.022/2023 não localizado; número vem do edital oficial.",
-        "1º ciclo: relatórios finais oficiais da Reciclotron, Octa City, UXMed e Megalo (concluídas); LibrasLab sem relatório final localizado (selecionada).",
-        "Edital nº 01/2024 (1º ciclo) citado nos relatórios; URL oficial não localizada.",
-        "2º ciclo: Qi140 e PITECG convocadas em 18/08/2026; assinatura dos termos não confirmada."
+        "Diário Oficial de 18/08/2026 relido (texto extraído): classificação (Qi140 82,50; ChargePark 76,60; PITECG 73,25...) e convocação de Qi140 e PITECG em 1ª chamada conferem com a ficha. O mesmo ato diz que as demais até a 6ª colocada poderão ser chamadas em 2ª chamada.",
+        "Nenhuma fonte oficial lida confirma assinatura do Termo de Autorização Temporária nem início dos testes do 2º ciclo (página da SMICT ainda mostra só o cronograma previsto, 19/08 a 27/08/2026); por isso Qi140, PITECG e ChargePark seguem \"selecionada\" e o status \"ativo\" continua apoiado nos relatórios finais do 1º ciclo. Nenhuma 2ª chamada localizada (busca esgotada).",
+        "Decreto nº 15.022/2023: texto não localizado em fonte oficial (só em agregador); o edital o cita."
       ]
     },
     "olimpia": {
-      "verificado_em": "2026-10-29",
-      "mudou": false,
-      "avisos": []
-    },
-    "palmas": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Editais e participantes não localizados."
+        "verificação manual necessária: https://legislacaodigital.com.br/Olimpia-SP/LeisOrdinarias/5128-2025?Export=Pdf (403 para robôs); Lei nº 5.128/2025 e Decreto nº 9.825/2025 confirmados pela página oficial da prefeitura, não pelo texto.",
+        "PDFs dos termos/pareceres (olimpia.sp.gov.br/portal/download/arquivos/sandbox/...) retornaram 404 ao WebFetch; os dados vêm da página oficial \"Projetos-piloto em curso\" (atualizada em 27/11/2026). Totens: status em_teste decorre de o termo estar assinado e listado como \"em curso\", mas a data de início não consta.",
+        "Páginas oficiais linkam leismunicipais.com.br para o Decreto 9.825 (anti-bot, não aberto); usei a própria página da prefeitura como url do decreto.",
+        "Sugestões (não aplicadas): ingresso hoje \"nao_informado\" (manifestação de interesse por SEI, fluxo contínuo; atividades com vários operadores só por edital); temas poderiam incluir energia/mobilidade (eletropostos, carruagem).",
+        "https://www.olimpia.sp.gov.br/portal/download/arquivos/sandbox/Sandbox_EBCorporate_Deliberacao-CMI-01-2025_Termo-01-2025.pdf (404, só citado, não gravado na ficha)",
+        "Totens Olímpia Conectada: termo 03/2026 emitido, início do teste não informado (Anexo IV não publicado); mantido como selecionada."
+      ]
+    },
+    "palmas": {
+      "verificado_em": "2026-11-29",
+      "mudou": false,
+      "avisos": [
+        "PDF oficial do Decreto 2.568/2024 abre no navegador (o servidor não envia a cadeia de certificado completa, por isso falha em curl); nenhuma novidade no portal da prefeitura."
       ]
     },
     "peritiba": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Só a primeira página da lei foi lida (PDF em visualizador); detalhes como prazo e gestor não registrados."
+        "PDF assinado da Câmara lido: Lei Complementar nº 173, de 21/10/2025, institui o Sandbox Regulatório — confere. Sem regulamentação ou chamamento localizado."
       ]
     },
     "petrolina": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Decreto anunciado em 2020 segue sem número localizado; o ato vigente é o Decreto nº 139/2025.",
-        "Lei nº 3.484/2021 aponta para o estudo do TCU, não para o texto da lei."
+        "Decreto nº 139/2025 lido (ementa: institui o Programa Municipal de Ambiente Regulatório Experimental de Cidades Inteligentes); nenhum edital de chamamento publicado em busca. Nota: o WebFetch devolveu 404 no PDF, mas curl abriu normalmente (200)."
       ]
     },
     "porto-alegre": {
-      "verificado_em": "2026-10-29",
-      "mudou": false,
-      "avisos": []
-    },
-    "pr-estadual": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "fonte oficial não localizada; status apoiado em agregador (verificação manual necessária: https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=listar&opt=tm&indice=1&site=1&tipoAto=1&numero=20744&ano=2021 — 'Sistema temporariamente indisponível' em 29/10/2026).",
-        "Decreto regulamentador nº 13.728/2026 citado só em nota da LegisWeb; não incluído como documento."
+        "Página oficial (atualizada 03/08/2026): seção de editais vazia, nenhuma solução em teste. Sem edital nem teste divulgado. Para você decidir: ingresso 'edital' sem nenhum edital publicado."
+      ]
+    },
+    "pr-estadual": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Decreto nº 13.728, de 19/05/2026 NÃO localizado em fonte oficial (legislacao.pr.gov.br exige login para busca; DOE/AEN sem resultado). Só consta na nota da LegisWeb; descricao continua dizendo isso. Verificação manual necessária: https://www.legislacao.pr.gov.br/ (buscar decreto 13.728/2026).",
+        "A página oficial da Lei 20.744/2021 mostra a marca 'Alterado' mas não lista atos modificadores; conferir manualmente.",
+        "Fato novo oficial (AEN/Casa Civil PR, 28/05/2026): Decreto nº 13.723/2026 institui o Sandbox/Sesp (segurança pública) - ver precisa/notas; possível relação com a nota da LegisWeb (números 13.723 x 13.728)."
       ]
     },
     "recife": {
-      "verificado_em": "2026-10-29",
-      "mudou": false,
+      "verificado_em": "2026-11-29",
+      "mudou": true,
       "avisos": [
-        "Status \"aberto\" do Edital 2025 baseado no rótulo da página oficial."
+        "Status 'ativo' mantido (várias soluções em_teste com fonte oficial). Edital 3º Ciclo/2026: a página não traz datas de abertura/encerramento nem data de publicação (a data do post no WordPress, 10/11/2026, não é data do edital); por isso não foi criada entrada no historico para o 3º ciclo e os campos abertura/encerramento ficaram ausentes. O 2º ciclo (Chamada 003/2024) permanece com status 'aberto' porque a página ainda mostra 'Submeta seu projeto' e nenhuma data de encerramento; a página do 3º ciclo reaproveita o texto de rodadas do 2º ciclo (inconsistência do site). O decreto principal segue com link no agregador LegisWeb (apoio); fonte oficial do texto não localizada (a prefeitura lista o decreto em www2.recife.pe.gov.br/sites/default/files/legislacao_sdec_2024.pdf, sem o texto). PDFs/relatórios no Google Drive não foram abertos (login/carregamento dinâmico): verificação manual necessária: https://drive.google.com/file/d/1leeBqCHKh5Tf12Z0dlPSA2nTyD2XNDwo/view?usp=sharing e demais links Drive. A solução 'Pontos de Recarga' mostra rótulo 'Link do Relatório' sem link funcional. 'concluida' baseada na etiqueta oficial 'Solução Experimentada' (sem data de término): confirmar se o Júlio aceita esse critério. Possíveis soluções do 1º ciclo pré-selecionadas em 31/08/2022 (CFIT, Libro, Smart Solutions) não têm página de solução implantada; não foram incluídas.",
+        "Verificação manual necessária: ler o PDF do edital do 2º Ciclo / Chamada 003/2024 (Google Drive, exige login; id 1rKSMXDLmWPz5sZwpYNOCCeE2YhVQIJmc); a página oficial não informa prazo nem situação, e o 2º Ciclo foi retirado de editais[].",
+        "Ato principal (Decreto 35.511/2022) aponta para LegisWeb, agregador."
       ]
     },
     "rio-de-janeiro": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
-      "avisos": []
-    },
-    "rio-verde": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Texto da Lei nº 7.622/2025 não localizado; número e data vêm do decreto regulamentador, que é o link do documento principal.",
-        "Edital publicado em set/2025 (pasta do arquivo); data exata não confirmada."
+        "Fim do teste dos patinetes só em imprensa (Mobile Time, Diário do Rio, Band, Dol); fonte oficial citada nelas é post do prefeito em rede social e o relatório final da SMDE, ambos não lidos. Confiança baixa. Vale checar sandboxrio.com.br / prefeitura.rio.",
+        "Decreto Rio nº 57.657: Mobile Time diz publicado em 10/03/2026, outra fonte diz 09/03; mantida a data do histórico (2026-03-10).",
+        "Sem IV ciclo/edital, sem decreto regulamentador da LC 300/2026 (prazo de 90 dias na lei) e sem início de testes do III ciclo encontrados (buscas sem resultado).",
+        "LC 300/2026: data de sanção 18/05/2026 vem de LegisWeb/Legismap (agregadores); a Câmara registra comunicação de sanção em 19/05/2026. Data da ficha mantida.",
+        "Decreto Rio nº 50.697/2022 relido no DOM (texto extraído de PDF), sem revogação aparente.",
+        "verificação manual necessária: https://en.prefeitura.rio/... (acesso negado a robôs; não gravado na ficha)."
+      ]
+    },
+    "rio-verde": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Decreto nº 2.083/2025 e Edital 004/2025 lidos (vigência de 24 meses, inscrições abertas; nenhuma retificação ou encerramento). Nenhum projeto selecionado ou em teste encontrado; status mantido regulamentado. Documento principal 'lei' ainda aponta para o PDF do decreto (texto da lei não localizado)."
       ]
     },
     "rj-agenersa": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Edital final não localizado; estudo da ENAP (2026) sugere que a norma pode já ter sido publicada — verificar no DOERJ."
+        "Status mantido em_instituicao: não achei resolução/portaria instituidora (o edital é o ato operativo; regra exige lei/decreto/portaria/resolução para 'regulamentado'). Decisão do Júlio: considerar 'regulamentado' com o edital, como no caso do MEC (em_instituicao com edital).",
+        "Calendário do edital previa resultado final em 09/2026 e termos de implantação em 09/2026; a página oficial não mostra resultado, pré-seleção nem projetos selecionados. Sem solução em teste, 'ativo' não se aplica.",
+        "Edital sem número; título descritivo escolhido a partir do DOERJ. Campo ingresso (edital) já estava correto."
       ]
     },
     "rs-estadual": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Ementa, data e DOE conferidos no Sistema LEGIS da ALRS; texto integral lido na LegisWeb. Decreto regulamentador não localizado."
+        "Página oficial da ALRS (Sistema LEGIS) lida; sem notas de regulamentação, alteração ou revogação. Nenhum decreto regulamentador encontrado."
       ]
     },
     "sao-bernardo-do-campo": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "verificação manual necessária: https://dosp.com.br/exibe_do.php?i=Nzk5NDQx (página com bloqueio anti-bot; texto e data da lei não lidos)."
+        "verificação manual necessária: https://dosp.com.br/exibe_do.php?i=Nzk5NDQx (edição com a Lei nº 7.577/2026; PDF acima de 10 MB, não abriu). Número e data da lei confirmados pelo Decreto nº 23.405/2026 (fonte oficial lida), mas texto da lei não lido.",
+        "Decreto nº 23.405/2026 lido no DOM nº 2.704 (PDF de 3,8 MB, texto extraído). Status continua \"regulamentado\": sem edital, sem solução.",
+        "Sugestão: ingresso hoje \"nao_informado\"; o decreto (art. 14) prevê seleção por edital do Comitê Gestor (\"edital\"). Não alterado.",
+        "O mesmo DOM (nº 2.704) traz outros decretos (nº 23.402, 23.403) sobre cidade inteligente/governança de dados, não analisados."
       ]
     },
     "sao-jose-dos-campos": {
-      "verificado_em": "2026-10-29",
-      "mudou": false,
+      "verificado_em": "2026-11-29",
+      "mudou": true,
       "avisos": [
-        "Piloto de IA tinha duração prevista de 60 dias; conclusão inferida, não confirmada."
+        "A fonte da solução (PIT, 27/06/2025) afirma que o piloto de 60 dias estava em andamento, sem afirmar o fim; \"concluida\" não tinha fonte de término. Voltei para em_teste (status \"ativo\" continua válido). Júlio decide se mantém.",
+        "2º ciclo: resultado final (previsto 17/12/2025) não publicado nas páginas lidas (pitsjc.org.br/sandbox, notícia de lançamento, página de downloads). Sem mudança de status.",
+        "PDFs do PIT: arquivo \"Resultado Homologacao_04_11_2025.pdf\" existe na pasta de downloads, mas não pude abri-lo para saber a que ciclo pertence.",
+        "Início do piloto na rua não informado (16/06/2025 foi teste de simulação); campo inicio removido."
       ]
     },
     "sao-jose-dos-pinhais": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": false,
       "avisos": [
-        "Página oficial bloqueou acesso direto (HTTP 403); dados vêm de resumo de busca e notícias.",
-        "Documentos apontam para página oficial descritiva, não para o texto dos atos."
+        "Decreto 6.720/2025 e Lei 4.715/2025 conferidos na página oficial de inovação (via navegador); sem edital ou teste publicado."
       ]
     },
     "sao-lourenco-do-oeste": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Sanção não confirmada; se sancionada, atualizar para regulamentado com o número da LC."
+        "Lei lida no SAPL oficial da Câmara (norma 3178, PDF assinado). O art. 15 previa regulamentação em 90 dias; decreto regulamentador, chamamento e projetos não localizados. 'ingresso' deixado nao_informado (decisão do Júlio: a lei prevê requerimento por startups, sem edital)."
       ]
     },
     "sao-paulo": {
-      "verificado_em": "2026-10-29",
-      "mudou": false,
-      "avisos": []
-    },
-    "sp-estadual": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Execução do programa (projetos municipais apoiados) não localizada; possível descontinuidade não verificada."
+        "Busca indicou \"Edital de Chamamento Público para Credenciamento nº 01/2026 - SMIT/CGSS\" no Diário Oficial da Cidade (validade de 12 meses, inscrições por formulário em sampasandbox.com.br); verificação manual necessária: o link do DOC retornou 403 e a página sampasandbox.com.br só menciona um PDF de edital sem número/datas. Não registrado em editais[].",
+        "Uma notícia cita \"Decreto nº 66.617\" em vez do 62.561; o Catálogo de Legislação confirma o 62.561/2023. Nenhuma lista de projetos selecionados ou em teste encontrada."
+      ]
+    },
+    "sp-estadual": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Decreto 66.617/2022 lido na ALESP; sem notas de alteração/revogação. Nenhum projeto municipal selecionado nem ato da SDR posterior encontrado."
       ]
     },
     "susep-sandbox-1": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Autorizações temporárias de até 36 meses concedidas a partir de 2020 já devem ter vencido; nenhuma fonte oficial declara o encerramento da edição.",
-        "Autorizações definitivas de Pier, Iza, Simple2u e 88i confirmadas apenas em imprensa especializada.",
-        "Normas e edital apontam para a página da edição (textos dos atos não lidos)."
+        "Página oficial da 1ª edição (modificada 28/10/2025) lista 11 projetos sem situação; só manuais atualizados (jun/jul 2025). As conversões em autorização definitiva seguem só em imprensa (Finsiders, Revista Apólice); nenhuma portaria oficial lida. Busca: sem novidade oficial após 29/10/2026."
       ]
     },
     "susep-sandbox-2": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Autorizações temporárias de até 36 meses concedidas a partir de 2021–2022 já devem ter vencido; nenhuma fonte oficial declara o encerramento da edição.",
-        "Conversão da Darwin em autorização definitiva confirmada apenas em imprensa especializada."
+        "Página oficial (modificada 28/10/2025): 21 selecionados, sem situação; sem novidade."
       ]
     },
     "susep-sandbox-3": {
-      "verificado_em": "2026-10-29",
-      "mudou": true,
+      "verificado_em": "2026-11-29",
+      "mudou": false,
       "avisos": [
-        "Data do edital (16/07/2024) e regra de fluxo contínuo confirmadas em escritórios de advocacia; página oficial não traz a data."
+        "Página oficial (modificada 28/10/2025): edital 2/2024 em fluxo contínuo, sem lista de participantes autorizados; sem novidade."
       ]
     },
     "teresina": {
       "verificado_em": "2026-10-29",
       "mudou": false,
-      "avisos": []
+      "avisos": [
+        "O link oficial do decreto (pmt.pi.gov.br/2023/03/21/...) agora redireciona (301) para a página inicial do novo domínio www.teresina.pi.gov.br; a notícia não foi localizada no novo site (busca interna sem resultado, URL equivalente 404). Nenhuma fonte oficial lida: verificado_em mantido e URL não alterada. Só a matéria do Piauí Negócios (jun/2023) foi relida e confirma as nove startups; nada novo em 2024-2026 encontrado.",
+        "https://pmt.pi.gov.br/2023/03/21/prefeito-de-teresina-assina-decreto-de-inovacao-sandbox-regulatorio-durante-cerimonia-de-abertura-do-climathe23/",
+        "Link oficial da notícia do decreto quebrado (site antigo pmt.pi.gov.br desativado; sem cópia no Internet Archive); ato segue apoiado no estudo do TCU. Verificação manual necessária."
+      ]
     },
     "teresopolis": {
-      "verificado_em": "2026-10-29",
-      "mudou": false,
+      "verificado_em": "2026-11-29",
+      "mudou": true,
       "avisos": [
-        "A notícia da prefeitura sobre as soluções aprovadas retorna erro 404; as soluções citam a cobertura do Correio da Manhã (nov/2024).",
-        "O documento principal aponta para notícia oficial sobre o decreto, não para o texto do ato."
+        "Notícia sobre o Decreto nº 5.939 e notícia da Defesa Civil (teresopolis.rj.gov.br) retornam \"conteúdo não encontrado\"; URL nova não localizada (busca esgotada); mantidas em fontes[] e historico[].",
+        "Edital relido: inscrições até 03/11/2023, autorizações de até 1 ano; decreto 5.939/2023 (23/03/2023) e alteração pelo Decreto 5.958/2023 citados. Soluções \"concluida\" seguem apoiadas só na matéria do Correio da Manhã (12/11/2024: testes de 10 meses, três aprovadas); sem novo ciclo localizado.",
+        "https://www.teresopolis.rj.gov.br/sandbox-teresopolis-e-a-segunda-cidade-do-estado-do-rio-a-regulamentar-iniciativa-que-visa-estimular-a-inovacao/",
+        "https://www.teresopolis.rj.gov.br/sandbox-inovatere-prefeitura-e-empresa-voltada-para-prever-situacoes-de-emergencia-em-defesa-civil-apresentam-ferramenta-para-servidores/"
       ]
     },
     "vitoria": {
-      "verificado_em": "2026-10-29",
+      "verificado_em": "2026-11-29",
       "mudou": true,
-      "avisos": []
+      "avisos": [
+        "Link do DOM (ExibirArquivo.aspx?qs=...): abriu normalmente em 29/11/2026 (PDF da edição 2627 de 02/05/2025, com o Decreto nº 25.053). O portal do DOM não expõe URL estável por edição (qs codificado; navegação via postback), e a notícia oficial 53242 não linka o texto do decreto; URL mantida, ver se expira. Não foi encontrada fonte oficial de solução em teste: status mantido regulamentado. O edital LUV 002/2026 (adaptação climática, até R$ 1 milhão) foi citado só na notícia do ESX 2026 sem datas lidas; não entrou como edital. O LUV é descrito pelo município como apoiado pelo decreto, mas as chamadas não são confirmadas como autorização com flexibilização regulatória."
+      ]
     },
     "volta-redonda": {
-      "verificado_em": "2026-10-29",
-      "mudou": false,
-      "avisos": []
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Os documentos oficiais são PDFs escaneados lidos visualmente: resultados de 2022 e 2025 identificam só números de inscrição (apto/inapto), sem nomes; só o de 2026 cita nomes. Nenhum confirma contrato assinado ou teste em andamento; status segue \"regulamentado\".",
+        "A página de chamadas lista 7 ciclos (2022 a 2026) com PDFs que não abri (ciclos 2023 e 2024, edital de 2022); o edital do Chamamento nº 001/2026 e seu encerramento não foram localizados, por isso não criei novo item em editais[].",
+        "Link citado na notícia de 2025 (portalcr2.com.br, edital completo) retornou 404; não está na ficha.",
+        "Decreto nº 17.021/2022 é PDF escaneado, não foi possível reler o texto; confirmado só que o arquivo continua no site oficial."
+      ]
+    },
+    "indaiatuba": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Confirmado em fonte oficial: notícia da Prefeitura de Indaiatuba (14/09/2026) e página da Secretaria de Ciência, Tecnologia e Inovação (tecnologia.php). O texto integral da lei não foi lido: o botão 'Saiba Mais' da prefeitura leva a leis.org (anti-bot, não aberto) e as buscas não acharam a lei no SAPL da Câmara nem no portal da prefeitura. Por isso a ficha usa a notícia oficial como documento principal (padrão de Limeira).",
+        "As URLs da pista (indaiatuba.sp.gov.br/download/72040 e /72042) NÃO são do sandbox: 72040 é a Lei nº 8.445/2025 (Programa Municipal de Incentivo ao Ensino Técnico e Superior) e 72042 é o Decreto nº 15.630/2026 que a regulamenta. Não foram usadas.",
+        "Gestor: a notícia oficial não diz qual secretaria a lei designa; a Secretaria de Ciência, Tecnologia e Inovação lista o sandbox entre seus programas e prepara o edital (imprensa local, 08/10/2026). Edital não publicado até agora.",
+        "verificação manual necessária: https://leis.org/prefeitura/sp/indaiatuba/lei/lei-ordinaria/2026/8576/ (texto da lei; anti-bot, link não incluído nas fontes).",
+        "Verificação manual necessária: trocar a URL da notícia oficial pelo texto da Lei 8.576/2026 (SAPL da Câmara ou Imprensa Oficial de Indaiatuba) quando localizado."
+      ]
+    },
+    "campinas": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Fora da janela 29/10–29/11/2026 (decreto de 2023, edital de fev/2026), mas ausente da base; na carga de outubro foi excluído por falta de ato oficial. Agora confirmado nos Diários Oficiais do Município de Campinas (DOM 11/09/2023 e DOM 27/02/2026), ambos lidos.",
+        "A Lei Municipal nº 16.165/2021 (Sistema de Inovação) só é citada pelo decreto; não foi aberta. Imprensa (Correio da Manhã 12/07/2026; O Regional 23/06/2026) fala em piloto de plataforma contra violência à mulher (IBC Tecnologia, 6 meses) e num segundo edital permanente da Rede Mário Gatti (saúde); nenhum ato de autorização foi lido, por isso não há solucoes[] e o status não é 'ativo'.",
+        "O DOM de 27/02/2026 trouxe o texto do edital sem data própria; usei a data da edição como abertura."
+      ]
+    },
+    "fortaleza": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Fora da janela (lei de 2023, edital de abr/2025), mas ausente da base. Lei lida no DOM de 31/08/2023; edital lido no PDF do site da Citinova (DOM de 16/04/2025); página da Citinova confirma o Decreto nº 15.858/2023 (texto do decreto não aberto).",
+        "Prazo dos testes: edital fixa no máximo 120 dias, prorrogáveis; registrado como prazo_teste_meses 4 (aproximação). Imprensa (Portal IN, 18/08/2025) cita 8 empresas com termos assinados, sem nomes; não entrou em solucoes[].",
+        "Edital marcado 'encerrado' com base na página da Citinova (inscrições 16/04 a 17/06/2025). Não há edital de 2026 localizado.",
+        "Edital sem data de publicação no PDF; 16/04/2025 é a abertura das inscrições segundo a Citinova."
+      ]
+    },
+    "mt-estadual": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Fora da janela (lei de abr/2024), mas ausente da base; na carga de outubro constava só o PL 1.237/2023. Texto da Lei nº 12.490/2024 lido no site da Assembleia Legislativa (compilação de 12/03/2025, 'Redação Original'); DO de 18/04/2024 não localizado para a lei (a edição aberta traz a Lei nº 12.489).",
+        "Regulamentação do Executivo (art. 10), edital e participantes não localizados."
+      ]
+    },
+    "pr-sesp-seguranca": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Confirmado em fonte oficial: Agência Estadual de Notícias do Paraná (28/05/2026 e 22/07/2026) e minuta do Edital nº 001/2026 no portal do governo (lida). O texto do decreto NÃO foi lido (legislacao.pr.gov.br e DIOE não consultados); data do decreto não consta na notícia, por isso o documento não tem 'data'.",
+        "DIVERGÊNCIA de número: a AEN diz Decreto nº 13.723/2026; a minuta do edital cita 'Decreto Estadual nº 13.728/2026'. Mantive 13.723 (número da pista e da AEN) e registrei a divergência na descrição. Conferir no Diário Oficial/legislacao.pr.gov.br.",
+        "A minuta do edital (até 10 soluções, faixa de fronteira, audiência pública em 28/07/2026) não é edital aberto: entrou só como documento, sem editais[].",
+        "Imagem: bandeiras do Brasil e do Paraná (Commons, CC BY-SA 3.0); a foto do Palácio Iguaçu mostrava marca comercial (descartada).",
+        "Verificação manual necessária: conferir no DIOE/legislacao.pr.gov.br o número do decreto (13.728/2026 na minuta do edital; 13.723/2026 na AEN) e a data (provável 19/05/2026).",
+        "Decreto parece regulamentar a Lei estadual 20.744/2021 (ficha pr-estadual); decisão: Sandbox/Sesp segue como ficha própria."
+      ]
     }
   }
 }

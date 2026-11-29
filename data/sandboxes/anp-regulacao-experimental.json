@@ -10,7 +10,7 @@
     "energia"
   ],
   "resumo": "Consulta Pública ANP nº 18/2026 sobre minuta que cria sandbox, projeto-piloto e regulação-piloto em petróleo, gás e biocombustíveis.",
-  "descricao": "A ANP submeteu à Consulta Pública nº 18/2026 uma minuta de resolução que estabelece o marco geral de regulação experimental na agência, em atendimento à Lei Complementar nº 182/2021 e às novas atribuições das leis do Combustível do Futuro e do hidrogênio de baixa emissão.\n\nA minuta prevê três modalidades: sandbox regulatório (regras simplificadas ou suspensas para testes em ambiente real), projeto-piloto regulatório (escopo geográfico, operacional ou tecnológico delimitado) e regulação-piloto (norma transitória testada em escala ampla antes de virar regra permanente).\n\nA Procuradoria Federal junto à ANP considerou a proposta juridicamente possível (Parecer nº 129/2026). A consulta incluiu workshop com a FGV Energia, e as contribuições foram recebidas até 26 de outubro de 2026, segundo a imprensa.",
+  "descricao": "A ANP submeteu à Consulta Pública nº 18/2026 uma minuta de resolução que estabelece o marco geral de regulação experimental na agência, em atendimento à Lei Complementar nº 182/2021 e às novas atribuições das leis do Combustível do Futuro e do hidrogênio de baixa emissão.\n\nA minuta prevê três modalidades: sandbox regulatório (regras simplificadas ou suspensas para testes em ambiente real), projeto-piloto regulatório (escopo geográfico, operacional ou tecnológico delimitado) e regulação-piloto (norma transitória testada em escala ampla antes de virar regra permanente).\n\nA Procuradoria Federal junto à ANP considerou a proposta juridicamente possível (Parecer nº 129/2026). A Diretoria aprovou a abertura da consulta em 4 de setembro de 2026 e o aviso saiu no Diário Oficial da União em 9 de setembro.\n\nO prazo para contribuições, de 45 dias, terminaria em 26 de outubro de 2026; a Decisão de Diretoria nº 857/2026 o prorrogou por 15 dias, até 10 de novembro de 2026, e remarcou a audiência pública para 25 de novembro de 2026, por Teams. Até 29 de novembro de 2026, a página oficial da consulta não registra relatório de análise das contribuições nem resolução publicada.",
   "desde": "2026",
   "gestor": "ANP — Superintendência de Governança e Estratégia (SGE)",
   "ingresso": "nao_informado",
@@ -21,6 +21,24 @@
       "numero": "18/2026",
       "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/arquivos/cp-ap-18-2026/parecer-0129-2026-pfanp-agu.pdf",
       "principal": true
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Aviso de Consulta e Audiência Públicas nº 18/2026 (DOU, 09/09/2026)",
+      "numero": "18/2026",
+      "data": "2026-09-09",
+      "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/arquivos/cp-ap-18-2026/aviso.pdf"
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Minuta de resolução sobre ambientes regulatórios experimentais (CP nº 18/2026)",
+      "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/arquivos/cp-ap-18-2026/minuta-resolucao-ambiente-regulatorio-experimental.pdf"
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Aviso de prorrogação da Consulta Pública nº 18/2026 e nova data da audiência (DOU, 26/10/2026)",
+      "data": "2026-10-26",
+      "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/arquivos/cp-ap-18-2026/aviso-prorrogacao-cp-ap-18-2026.pdf"
     }
   ],
   "imagem": {
@@ -33,19 +51,39 @@
     {
       "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/arquivos/cp-ap-18-2026/parecer-0129-2026-pfanp-agu.pdf",
       "titulo": "ANP — Parecer nº 129/2026/PFANP/PGF/AGU (documentos da CP nº 18/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.canalrural.com.br/politica/anp-debate-proposta-de-regulacao-experimental-em-workshop-no-rio/",
       "titulo": "Canal Rural — ANP debate proposta de regulação experimental em workshop no Rio",
       "acessado_em": "2026-10-29"
+    },
+    {
+      "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-18-2026",
+      "titulo": "ANP — Consulta e Audiência Públicas nº 18/2026 (página oficial)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/arquivos/cp-ap-18-2026/aviso-prorrogacao-cp-ap-18-2026.pdf",
+      "titulo": "DOU — Aviso de prorrogação da Consulta Pública nº 18/2026 (26/10/2026)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
+    },
+    {
+      "data": "2026-10-26",
+      "descricao": "Diretoria prorroga a Consulta Pública nº 18/2026 até 10/11/2026 e remarca a audiência pública para 25/11/2026.",
+      "fonte": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/arquivos/cp-ap-18-2026/aviso-prorrogacao-cp-ap-18-2026.pdf"
+    },
+    {
+      "data": "2026-09-09",
+      "descricao": "Publicado no DOU o aviso da Consulta e Audiência Públicas nº 18/2026, aprovada pela Diretoria em 4/9/2026.",
+      "fonte": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/arquivos/cp-ap-18-2026/aviso.pdf"
     }
   ],
   "recem_adicionado": true

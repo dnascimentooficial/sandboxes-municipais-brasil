@@ -7,16 +7,21 @@
     "uf": "SP",
     "regiao": "Sudeste"
   },
-  "status": "regulamentado",
+  "status": "ativo",
   "temas": [
     "cidades",
     "startups"
   ],
-  "resumo": "Lei de 2025 institui bancos de testes regulatórios e tecnológicos para inovação científica, tecnológica e urbanística.",
-  "descricao": "Olímpia instituiu o Sandbox Olímpia pela Lei nº 5.128, de 2 de julho de 2025, de autoria do Executivo, com base no Marco Legal das Startups e na Lei de Liberdade Econômica. A norma cria ambientes experimentais de inovação científica, tecnológica, urbanística e empreendedora no formato de bancos de testes regulatórios.\n\nO Conselho Municipal de Inovação define critérios e limites para as autorizações temporárias. O portal da prefeitura descreve o sandbox como instrumento para que empresas, startups e instituições de pesquisa testem soluções em ambiente real, com acompanhamento municipal; não foram localizados editais ou testes em andamento.",
+  "resumo": "Lei de 2025 e Decreto nº 9.825/2025 criam o Sandbox Olímpia; o portal lista quatro projetos-piloto, três com termo de autorização.",
+  "descricao": "Olímpia instituiu o Sandbox Olímpia pela Lei nº 5.128, de 2 de julho de 2025, regulamentada pelo Decreto nº 9.825, de 22 de dezembro de 2025, com base no Marco Legal das Startups e na Lei de Liberdade Econômica. A norma cria ambientes experimentais de inovação científica, tecnológica, urbanística e empreendedora no formato de bancos de testes regulatórios.\n\nO programa é conduzido pela Secretaria Municipal de Inovação, Tecnologia e Desenvolvimento Econômico Sustentável (SMITDES). A empresa envia manifestação de interesse pelo SEI; após a análise da SMITDES, o Conselho Municipal de Inovação decide sobre a admissibilidade, a prefeitura publica aviso no Diário Oficial com prazo de 8 dias úteis para propostas semelhantes e, em seguida, é assinado o Termo de Autorização, com teste de 6 a 12 meses.\n\nO portal oficial lista quatro projetos-piloto: rede de eletropostos urbanos (Energy Brasil/Plug&Go, termo de 22 de janeiro de 2026), carruagem elétrica turística (Verth, teste lançado em 27 de outubro de 2026), totens digitais de informação (Veloz/GP Car, termo emitido, início do teste não informado) e recreação infantil com miniveículos elétricos (Gabi Car, com parecer do Conselho de 7 de outubro de 2026 e termo pendente). Não foram localizados editais.",
   "desde": "2025-07-02",
-  "gestor": "Conselho Municipal de Inovação",
+  "gestor": "Secretaria Municipal de Inovação, Tecnologia e Desenvolvimento Econômico Sustentável (SMITDES), com o Conselho Municipal de Inovação",
   "ingresso": "nao_informado",
+  "prazo_teste_meses": 12,
+  "elegibilidade": "Empresas, startups e instituições de ensino e pesquisa; pessoas sem CNPJ podem integrar a equipe de um proponente.",
+  "flexibilizacoes": [
+    "Flexibilização temporária de normas municipais indicadas na manifestação de interesse e autorizadas no Termo de Autorização"
+  ],
   "documentos": [
     {
       "tipo": "lei",
@@ -25,6 +30,45 @@
       "data": "2025-07-02",
       "url": "https://legislacaodigital.com.br/Olimpia-SP/LeisOrdinarias/5128-2025?Export=Pdf",
       "principal": true
+    },
+    {
+      "tipo": "decreto",
+      "titulo": "Decreto que regulamenta a Lei nº 5.128/2025 (citado na página oficial do Sandbox Olímpia)",
+      "numero": "9.825/2025",
+      "data": "2025-12-22",
+      "url": "https://www.olimpia.sp.gov.br/portal/servicos/1073/o-que-e"
+    }
+  ],
+  "solucoes": [
+    {
+      "nome": "Rede de eletropostos urbanos",
+      "proponente": "EB Corporate Ltda. (Energy Brasil · Plug&Go)",
+      "descricao": "Rede de pontos de recarga de veículos elétricos; Termo de Autorização nº 01/2025-SMITDES, com vigência de 22/01/2026 a 21/01/2027, renovável.",
+      "status": "em_teste",
+      "inicio": "2026-01-22",
+      "fonte": "https://www.olimpia.sp.gov.br/portal/servicos/1084/projetos-piloto-em-curso"
+    },
+    {
+      "nome": "Carruagem elétrica em Olímpia",
+      "proponente": "Verth Tecnologia e Serviços Ltda.",
+      "descricao": "Carruagem elétrica turística, com passeios por pontos do centro; termo de prototipagem experimental nº 04/2026, com vigência de 26/10/2026 a 25/10/2027.",
+      "status": "em_teste",
+      "inicio": "2026-10-26",
+      "fonte": "https://www.olimpia.sp.gov.br/portal/servicos/1084/projetos-piloto-em-curso"
+    },
+    {
+      "nome": "Totens Olímpia Conectada (totens digitais de informação)",
+      "proponente": "Veloz Tecnologia e Mobilidade Urbana Ltda. (GP Car)",
+      "descricao": "Totens digitais de informação; termo de autorização nº 03/2026 emitido em 01/10/2026, com duração de 12 meses; início do teste não informado.",
+      "status": "selecionada",
+      "fonte": "https://www.olimpia.sp.gov.br/portal/servicos/1084/projetos-piloto-em-curso"
+    },
+    {
+      "nome": "Recreação infantil com miniveículos elétricos",
+      "proponente": "Gabi Car Carrinhos Elétricos",
+      "descricao": "Parecer do Conselho Municipal de Inovação emitido em 07/10/2026; termo de autorização pendente, com duração prevista de 12 meses a partir da assinatura.",
+      "status": "selecionada",
+      "fonte": "https://www.olimpia.sp.gov.br/portal/servicos/1084/projetos-piloto-em-curso"
     }
   ],
   "imagem": {
@@ -42,11 +86,51 @@
     {
       "url": "https://www.olimpia.sp.gov.br/portal/servicos/1073/o-que-e",
       "titulo": "Prefeitura de Olímpia — Sandbox: o que é",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.olimpia.sp.gov.br/portal/servicos/1084/projetos-piloto-em-curso",
+      "titulo": "Prefeitura de Olímpia — Sandbox: projetos-piloto em curso",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.olimpia.sp.gov.br/portal/servicos/1075/noticias-e-novidades",
+      "titulo": "Prefeitura de Olímpia — Sandbox: notícias e novidades",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.olimpia.sp.gov.br/portal/servicos/1076/quero-participar",
+      "titulo": "Prefeitura de Olímpia — Sandbox: quero participar",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.olimpia.sp.gov.br/portal/servicos/1074/perguntas-frequentes-faq",
+      "titulo": "Prefeitura de Olímpia — Sandbox: perguntas frequentes",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
+    {
+      "data": "2026-10-27",
+      "descricao": "Lançado o teste da carruagem elétrica turística no Sandbox Olímpia.",
+      "fonte": "https://www.olimpia.sp.gov.br/portal/servicos/1075/noticias-e-novidades"
+    },
+    {
+      "data": "2026-10-20",
+      "descricao": "Publicados no Diário Oficial os termos de três testes, com prazo de 8 dias úteis para propostas semelhantes.",
+      "fonte": "https://www.olimpia.sp.gov.br/portal/servicos/1075/noticias-e-novidades"
+    },
+    {
+      "data": "2026-01-22",
+      "descricao": "Termo de Autorização nº 01/2025-SMITDES para a rede de eletropostos urbanos.",
+      "fonte": "https://www.olimpia.sp.gov.br/portal/servicos/1084/projetos-piloto-em-curso"
+    },
+    {
+      "data": "2025-12-22",
+      "descricao": "Publicado o Decreto nº 9.825/2025, que regulamenta a Lei nº 5.128/2025.",
+      "fonte": "https://www.olimpia.sp.gov.br/portal/servicos/1073/o-que-e"
+    },
     {
       "data": "2025-07-02",
       "descricao": "Sancionada a Lei nº 5.128/2025.",

@@ -13,8 +13,8 @@
     "telecom",
     "startups"
   ],
-  "resumo": "Decreto de 2022 cria zonas de inovação em todo o município; o 1º ciclo de seleção teve inscrições até junho de 2025.",
-  "descricao": "Volta Redonda criou o Programa Sandbox – Volta Redonda pelo Decreto nº 17.021, de 3 de março de 2022, que regulamenta zonas de desenvolvimento com inovação científica, tecnológica e empreendedora. O decreto cita a lei municipal do 5G, a Lei de Inovação federal e o Marco Legal das Startups.\n\nUm Comitê Gestor formado por secretarias municipais, sob coordenação da Secretaria de Desenvolvimento Econômico e Turismo, delibera sobre os testes. Cada ciclo experimental dura até 12 meses, prorrogável por igual período, sem custo para o município.\n\nO primeiro ciclo de seleção teve inscrições encerradas em 12 de junho de 2025. Não foram localizados resultados ou testes iniciados.",
+  "resumo": "Decreto de 2022 cria o programa; chamamentos desde 2022 e, em out/2026, projetos elegíveis do Chamamento nº 001/2026.",
+  "descricao": "Volta Redonda criou o Programa Sandbox – Volta Redonda pelo Decreto nº 17.021, de 3 de março de 2022, que regulamenta zonas de desenvolvimento com inovação científica, tecnológica e empreendedora. O decreto cita a lei municipal do 5G, a Lei de Inovação federal e o Marco Legal das Startups.\n\nUm Comitê Gestor formado por secretarias municipais, sob coordenação da Secretaria de Desenvolvimento Econômico e Turismo, delibera sobre os testes. Cada ciclo experimental dura até 12 meses, prorrogável por igual período, sem custo para o município.\n\nA página oficial do programa lista chamadas públicas desde 2022. A Chamada Pública nº 005/2022 teve resultado final em 5 de dezembro de 2022, com duas propostas aptas; o Chamamento nº 001/2025 teve resultado em 14 de agosto de 2025, com duas propostas aptas, convocadas para assinar o Contrato de Implantação de Solução Inovadora; e o Chamamento nº 001/2026 divulgou, em 27 de outubro de 2026, três projetos elegíveis (Epistemic, 4DView e Confraria). Os documentos não confirmam testes em andamento.",
   "desde": "2022-03-03",
   "gestor": "Secretaria Municipal de Desenvolvimento Econômico e Turismo (SMDET), com o Comitê Gestor do programa",
   "ingresso": "edital",
@@ -28,6 +28,24 @@
       "data": "2022-03-03",
       "url": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2022/03/decreto-SANDBOX_17021_2022.pdf",
       "principal": true
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Chamamento Público nº 001/2026 — divulgação dos projetos elegíveis",
+      "data": "2026-10-27",
+      "url": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2026/11/Elegibilidade-Sandbox.pdf"
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Chamamento Público nº 001/2025 — divulgação dos projetos aptos (resultado da seleção)",
+      "data": "2025-08-14",
+      "url": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2025/08/comunicado-sandbox.pdf"
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Chamada Pública nº 005/2022 — resultado final (propostas aptas)",
+      "data": "2022-12-05",
+      "url": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2022/12/Resultado-Final.pdf"
     }
   ],
   "editais": [
@@ -48,30 +66,50 @@
     {
       "url": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2022/03/decreto-SANDBOX_17021_2022.pdf",
       "titulo": "Prefeitura de Volta Redonda — Decreto nº 17.021/2022",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.voltaredonda.rj.gov.br/comunicacao/noticias/31-smdet/10062-volta-redonda-inscri%C3%A7%C3%B5es-para-empresas-e-startups-testarem-solu%C3%A7%C3%B5es-inovadoras-v%C3%A3o-at%C3%A9-quinta-feira-12/",
       "titulo": "Prefeitura de Volta Redonda — inscrições para testar soluções inovadoras (jun/2025)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://portal.tcu.gov.br/data/files/4B/C2/6D/DB/56ABB810F80985A8E18818A8/231108_Sandbox.pdf",
       "titulo": "TCU — estudo \"Sandbox regulatório no Marco Legal das Startups\" (2023), tabela de atos estaduais e municipais",
       "acessado_em": "2026-10-29"
+    },
+    {
+      "url": "https://www.voltaredonda.rj.gov.br/sandbox/?page_id=154",
+      "titulo": "Prefeitura de Volta Redonda — Sandbox.VR: chamadas e resultados",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
+    {
+      "data": "2026-10-29",
+      "descricao": "Registro antes baseado em \"referência indireta\"; agora apoiado no texto oficial do Decreto nº 17.021/2022.",
+      "fonte": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2022/03/decreto-SANDBOX_17021_2022.pdf"
+    },
+    {
+      "data": "2026-10-27",
+      "descricao": "Chamamento Público nº 001/2026: divulgados os projetos elegíveis (Epistemic, 4DView e Confraria; ProSaúde inelegível).",
+      "fonte": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2026/11/Elegibilidade-Sandbox.pdf"
+    },
+    {
+      "data": "2025-08-14",
+      "descricao": "Chamamento Público nº 001/2025: divulgado o resultado da seleção, com duas propostas aptas.",
+      "fonte": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2025/08/comunicado-sandbox.pdf"
+    },
     {
       "data": "2025-06-12",
       "descricao": "Encerradas as inscrições do 1º ciclo de seleção.",
       "fonte": "https://www.voltaredonda.rj.gov.br/comunicacao/noticias/31-smdet/10062-volta-redonda-inscri%C3%A7%C3%B5es-para-empresas-e-startups-testarem-solu%C3%A7%C3%B5es-inovadoras-v%C3%A3o-at%C3%A9-quinta-feira-12/"
     },
     {
-      "data": "2026-10-29",
-      "descricao": "Registro antes baseado em \"referência indireta\"; agora apoiado no texto oficial do Decreto nº 17.021/2022.",
-      "fonte": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2022/03/decreto-SANDBOX_17021_2022.pdf"
+      "data": "2022-12-05",
+      "descricao": "Chamada Pública nº 005/2022: resultado final, com duas propostas aptas.",
+      "fonte": "https://www.voltaredonda.rj.gov.br/sandbox/wp-content/uploads/2022/12/Resultado-Final.pdf"
     }
   ],
   "recem_adicionado": false

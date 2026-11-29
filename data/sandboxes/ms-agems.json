@@ -17,6 +17,7 @@
   "desde": "2026-02-26",
   "gestor": "Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul (AGEMS)",
   "ingresso": "nao_informado",
+  "prazo_teste_meses": 24,
   "elegibilidade": "Empresas, concessionárias, permissionárias e demais operadores dos serviços regulados pela AGEMS.",
   "flexibilizacoes": [
     "Flexibilização temporária de exigências regulatórias para viabilizar os testes"
@@ -27,7 +28,7 @@
       "titulo": "Portaria AGEMS que institui as regras do Sandbox Regulatório",
       "numero": "327/2026",
       "data": "2026-02-26",
-      "url": "https://www.legisweb.com.br/legislacao/?id=491463",
+      "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/02/27/DO12087_27_02_2026.pdf",
       "principal": true
     }
   ],
@@ -39,17 +40,22 @@
   },
   "fontes": [
     {
+      "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/02/27/DO12087_27_02_2026.pdf",
+      "titulo": "Diário Oficial do MS nº 12.087, de 27/02/2026 — Portaria AGEMS nº 327/2026 (a partir da p. 24)",
+      "acessado_em": "2026-11-29"
+    },
+    {
       "url": "https://www.agems.ms.gov.br/agems-institui-sandbox-regulatorio-para-acelerar-inovacao-nos-servicos-publicos-em-mato-grosso-do-sul/",
       "titulo": "AGEMS — AGEMS institui Sandbox Regulatório (27/02/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.legisweb.com.br/legislacao/?id=491463",
       "titulo": "LegisWeb — Portaria AGEMS nº 327/2026",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",

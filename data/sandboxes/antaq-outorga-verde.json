@@ -12,7 +12,7 @@
     "ambiente"
   ],
   "resumo": "Autorização temporária de áreas ociosas em portos para projetos de transição energética; 1 projeto selecionado em Suape.",
-  "descricao": "A Resolução ANTAQ nº 131, de 18 de agosto de 2025, criou o sandbox regulatório da agência, com ingresso por edital ou qualificação direta. O primeiro edital, Outorga Verde, oferece autorização temporária para ocupar e explorar áreas ociosas em portos organizados com projetos inovadores de transição energética.\n\nO Edital de Chamamento Público nº 01/2025 recebeu inscrições de 10 de novembro a 9 de dezembro de 2025, para até cinco projetos e no máximo um por porto. As propostas precisavam de carta de compromisso da autoridade portuária, contratos com compradores de longo prazo e implantação em até 24 meses. A autorização pode durar até 48 meses.\n\nA Deliberação-DG nº 14/2026, de 27 de fevereiro de 2026, aprovou o resultado final: foi selecionada a proposta da Hardrada Energy Tech Hero Participações, de geração de energia a partir de resíduos urbanos e marinhos no Porto de Suape (PE). Foram aprovadas as minutas do termo de sandbox e da autorização temporária; o início da operação não foi confirmado.",
+  "descricao": "A Resolução ANTAQ nº 131, de 18 de agosto de 2025, criou o sandbox regulatório da agência, com ingresso por edital ou qualificação direta. O primeiro edital, Outorga Verde, oferece autorização temporária para ocupar e explorar áreas ociosas em portos organizados com projetos inovadores de transição energética.\n\nO Edital de Chamamento Público nº 01/2025 recebeu inscrições de 10 de novembro a 9 de dezembro de 2025, para até cinco projetos e no máximo um por porto. As propostas precisavam de carta de compromisso da autoridade portuária, contratos com compradores de longo prazo e implantação em até 24 meses. A autorização pode durar até 48 meses.\n\nA Deliberação-DG nº 14/2026, de 27 de fevereiro de 2026, aprovou o resultado final: foi selecionada a proposta da Hardrada Energy Tech Hero Participações, de geração de energia a partir de resíduos urbanos e marinhos no Porto de Suape (PE). Foram aprovadas as minutas do termo de sandbox e da autorização temporária; o início da operação não foi confirmado.\n\nEm agosto de 2026 a ANTAQ aprovou o Manual do Sandbox Regulatório (1ª edição), que detalha seleção, autorização temporária, monitoramento e encerramento dos projetos. A página da agência sobre o Outorga Verde descreve o projeto como o primeiro implementado no ambiente regulatório experimental, sem informar a data de início da operação.",
   "desde": "2025-08-18",
   "gestor": "ANTAQ — Superintendência de Regulação, com Comissão de Sandbox Regulatório",
   "ingresso": "edital",
@@ -42,6 +42,11 @@
       "numero": "14/2026",
       "data": "2026-02-27",
       "url": "https://www.gov.br/antaq/pt-br/assuntos/sandbox/sandbox-regulatorio-1/Resultadofinal.pdf"
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Manual do Sandbox Regulatório da ANTAQ (1ª edição, 2026)",
+      "url": "https://www.gov.br/antaq/pt-br/assuntos/ManualdoSandboxRegulatrio140826.pdf"
     }
   ],
   "solucoes": [
@@ -70,7 +75,7 @@
   },
   "fontes": [
     {
-      "url": "https://www.gov.br/antaq/pt-br/assuntos/sandbox-regulatorio-1/norma-de-sandbox-regulatorio",
+      "url": "https://www.gov.br/antaq/pt-br/assuntos/sandbox/sandbox-regulatorio-1/norma-de-sandbox-regulatorio",
       "titulo": "ANTAQ — Norma de Sandbox Regulatório (página oficial)",
       "acessado_em": "2026-10-29"
     },
@@ -88,13 +93,33 @@
       "url": "https://agenciainfra.com/blog/antaq-lanca-sandbox-regulatorio-com-foco-em-transicao-energetica-nos-portos/",
       "titulo": "Agência iNFRA — ANTAQ lança sandbox regulatório com foco em transição energética nos portos",
       "acessado_em": "2026-10-29"
+    },
+    {
+      "url": "https://www.gov.br/antaq/pt-br/noticias/2026/projeto-de-outorga-verde-consolida-se-como-prioridade-da-antaq",
+      "titulo": "ANTAQ — Projeto de Outorga Verde consolida-se como prioridade da ANTAQ (16/03/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/antaq/pt-br/assuntos/ManualdoSandboxRegulatrio140826.pdf",
+      "titulo": "ANTAQ — Manual do Sandbox Regulatório (1ª edição, 2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://agenciainfra.com/blog/?p=45981",
+      "titulo": "Agência iNFRA — ANTAQ aprova Manual do Sandbox Regulatório (14/08/2026)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
+    },
+    {
+      "data": "2026-08-13",
+      "descricao": "ANTAQ aprova o Manual do Sandbox Regulatório, publicado no Diário Oficial da União, segundo a imprensa especializada.",
+      "fonte": "https://agenciainfra.com/blog/?p=45981"
     },
     {
       "data": "2026-02-27",
@@ -109,7 +134,7 @@
     {
       "data": "2025-08-18",
       "descricao": "Aprovada a Resolução ANTAQ nº 131/2025.",
-      "fonte": "https://www.gov.br/antaq/pt-br/assuntos/sandbox-regulatorio-1/norma-de-sandbox-regulatorio"
+      "fonte": "https://www.gov.br/antaq/pt-br/assuntos/sandbox/sandbox-regulatorio-1/norma-de-sandbox-regulatorio"
     }
   ],
   "recem_adicionado": true

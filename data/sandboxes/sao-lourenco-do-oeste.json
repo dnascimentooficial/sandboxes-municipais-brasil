@@ -7,22 +7,38 @@
     "uf": "SC",
     "regiao": "Sul"
   },
-  "status": "em_instituicao",
+  "status": "regulamentado",
   "temas": [
     "startups"
   ],
-  "resumo": "Câmara aprovou em 2025 projeto do Executivo que institui o sandbox regulatório; sanção não confirmada.",
-  "descricao": "Em 28 de outubro de 2025, a Câmara de Vereadores de São Lourenço do Oeste aprovou por unanimidade o Projeto de Lei Complementar nº 27/2025, de autoria do Executivo municipal, que estabelece regras para a criação e o funcionamento de um sandbox regulatório no município.\n\nO projeto permite que startups e empreendedores testem modelos de negócio, produtos ou serviços inovadores sob regras simplificadas antes de chegar ao mercado. A sanção e o número da lei complementar resultante não foram localizados.",
-  "desde": "2025-10-28",
+  "resumo": "Lei Complementar de 2025 institui o sandbox municipal para startups, com Comitê Gestor e testes de até dois anos.",
+  "descricao": "A Lei Complementar nº 373, de 29 de outubro de 2025, institui o Ambiente Regulatório Experimental (Sandbox Regulatório) em São Lourenço do Oeste, com o objetivo de fomentar a inovação tecnológica e o empreendedorismo por meio de condições regulatórias diferenciadas e simplificadas para testes. A lei resulta do Projeto de Lei Complementar nº 27/2025, do Executivo, aprovado por unanimidade pela Câmara em 28 de outubro de 2025, e foi publicada no Diário Oficial dos Municípios de SC em 30 de outubro de 2025.\n\nO programa é voltado a startups, com requerimento acompanhado de projeto técnico, prazo de teste de até dois anos e um Comitê Gestor com representantes do Executivo, de instituições de ensino superior, do setor produtivo e da sociedade civil. Os participantes podem ter redução ou isenção de taxas e tributos municipais e prioridade na tramitação administrativa.\n\nA lei entra em vigor 90 dias após a publicação e previa regulamentação pelo Executivo em até 90 dias da publicação. Não foram localizados decreto regulamentador, chamamentos ou projetos autorizados.",
+  "desde": "2025-10-29",
+  "gestor": "Comitê Gestor do Sandbox Regulatório (a ser criado, com representantes do Executivo, ensino superior, setor produtivo e sociedade civil)",
   "ingresso": "nao_informado",
+  "prazo_teste_meses": 24,
+  "elegibilidade": "Startups com inovação e viabilidade técnica e financeira comprovadas, regularidade fiscal e trabalhista e modelo validado por prova de conceito ou protótipo.",
+  "flexibilizacoes": [
+    "Redução ou isenção de taxas e tributos municipais",
+    "Isenção de taxas de localização, aprovação, vistoria e fiscalização do projeto",
+    "Prioridade e simplificação na tramitação administrativa municipal",
+    "Uso temporário de espaços públicos para testes"
+  ],
   "documentos": [
+    {
+      "tipo": "lei",
+      "titulo": "Lei Complementar que dispõe sobre o Ambiente Regulatório Experimental (Sandbox Regulatório) no Município de São Lourenço do Oeste",
+      "numero": "373/2025",
+      "data": "2025-10-29",
+      "url": "https://sapl.saolourencodooeste.sc.leg.br/media/sapl/public/normajuridica/2025/3178/lc_373_sandbox_regulatorio_startup.pdf",
+      "principal": true
+    },
     {
       "tipo": "outro",
       "titulo": "Notícia da Câmara sobre a aprovação do Projeto de Lei Complementar nº 27/2025",
       "numero": "PLC 27/2025",
       "data": "2025-10-28",
-      "url": "https://www.saolourencodooeste.sc.leg.br/institucional/noticias/camara-aprova-projeto-que-institui-o-sandbox-regulatorio-em-sao-lourenco-do-oeste",
-      "principal": true
+      "url": "https://www.saolourencodooeste.sc.leg.br/institucional/noticias/camara-aprova-projeto-que-institui-o-sandbox-regulatorio-em-sao-lourenco-do-oeste"
     }
   ],
   "imagem": {
@@ -33,16 +49,31 @@
   },
   "fontes": [
     {
+      "url": "https://sapl.saolourencodooeste.sc.leg.br/norma/3178",
+      "titulo": "Câmara de São Lourenço do Oeste (SAPL) — Lei Complementar nº 373/2025",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://sapl.saolourencodooeste.sc.leg.br/media/sapl/public/normajuridica/2025/3178/lc_373_sandbox_regulatorio_startup.pdf",
+      "titulo": "Câmara de São Lourenço do Oeste (SAPL) — texto original da Lei Complementar nº 373/2025",
+      "acessado_em": "2026-11-29"
+    },
+    {
       "url": "https://www.saolourencodooeste.sc.leg.br/institucional/noticias/camara-aprova-projeto-que-institui-o-sandbox-regulatorio-em-sao-lourenco-do-oeste",
       "titulo": "Câmara de São Lourenço do Oeste — Câmara aprova projeto que institui o Sandbox Regulatório (28/10/2025)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
+    },
+    {
+      "data": "2025-10-30",
+      "descricao": "Lei Complementar nº 373/2025, sancionada em 29/10/2025, é publicada no Diário Oficial dos Municípios de SC; entra em vigor 90 dias após a publicação.",
+      "fonte": "https://sapl.saolourencodooeste.sc.leg.br/media/sapl/public/normajuridica/2025/3178/lc_373_sandbox_regulatorio_startup.pdf"
     },
     {
       "data": "2025-10-28",

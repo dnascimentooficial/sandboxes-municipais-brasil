@@ -11,7 +11,7 @@
     "ambiente"
   ],
   "resumo": "Concessionárias de rodovias e ferrovias federais testam práticas sustentáveis com regras flexibilizadas, por editais de 2025 e 2026.",
-  "descricao": "O sandbox do Programa de Sustentabilidade para Infraestrutura (PSI) é um ambiente supervisionado e voluntário em que concessionárias de rodovias e ferrovias federais testam tecnologias, metodologias e práticas de sustentabilidade, como conservação ambiental, resiliência climática e qualidade do serviço.\n\nA base é a Resolução ANTT nº 5.999/2022, que rege o sandbox da agência, e a Resolução ANTT nº 6.057/2024, do PSI. Em novembro de 2025 a ANTT publicou os Editais nº 3/2025 (rodovias) e nº 4/2025 (ferrovias); depois veio o Edital Eletrônico nº 01/2026.\n\nOs resultados da seleção saíram em deliberações (nº 191, 192, 254, 255, 300 e 301): finais para o Nível I nos dois modos e preliminares para outros níveis. As fontes consultadas não identificam as concessionárias participantes.",
+  "descricao": "O sandbox do Programa de Sustentabilidade para Infraestrutura (PSI) é um ambiente supervisionado e voluntário em que concessionárias de rodovias e ferrovias federais testam tecnologias, metodologias e práticas de sustentabilidade, como conservação ambiental, resiliência climática e qualidade do serviço.\n\nA base é a Resolução ANTT nº 5.999/2022, que rege o sandbox da agência, e a Resolução ANTT nº 6.057/2024, do PSI. Em novembro de 2025 a ANTT publicou os Editais nº 3/2025 (rodovias) e nº 4/2025 (ferrovias); depois veio o Edital Eletrônico nº 01/2026.\n\nOs resultados da seleção saíram em deliberações (nº 191, 192, 254, 255, 300, 301 e 315): finais para o Nível I nos dois modos e preliminares para outros níveis. As fontes consultadas não identificam as concessionárias participantes.\n\nA página oficial registra ainda o Comunicado SUSPI nº 9, de 3 de agosto de 2026 (revisão de cronograma), e o nº 10, de 26 de agosto de 2026 (revisão do Anexo II, classificação conforme o IDS).",
   "desde": "2022-11-03",
   "gestor": "ANTT, com Comitês de Desenvolvimento Sustentável de Rodovias e de Ferrovias",
   "ingresso": "edital",
@@ -52,11 +52,21 @@
       "acessado_em": "2026-10-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
+    },
+    {
+      "data": "2026-08-26",
+      "descricao": "Comunicado SUSPI nº 10 revisa o Anexo II (classificação conforme o IDS).",
+      "fonte": "https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/sandbox-regulatorio-do-programa-de-sustentabilidade-para-infraestrutura-psi"
+    },
+    {
+      "data": "2026-08-03",
+      "descricao": "Comunicado SUSPI nº 9 revisa o cronograma da seleção.",
+      "fonte": "https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/sandbox-regulatorio-do-programa-de-sustentabilidade-para-infraestrutura-psi"
     },
     {
       "data": "2022-11-03",

@@ -26,10 +26,10 @@
   "documentos": [
     {
       "tipo": "decreto",
-      "titulo": "Notícia oficial sobre o Decreto nº 5.939/2023, que regulamenta o SandBox Regulatório",
+      "titulo": "Decreto Municipal nº 5.939/2023, que regulamenta o SandBox Regulatório (texto reproduzido em anexo ao Edital nº 04/2023)",
       "numero": "5.939/2023",
       "data": "2023-03-23",
-      "url": "https://www.teresopolis.rj.gov.br/sandbox-teresopolis-e-a-segunda-cidade-do-estado-do-rio-a-regulamentar-iniciativa-que-visa-estimular-a-inovacao/",
+      "url": "https://www.teresopolis.rj.gov.br/wp-content/uploads/2023/09/Edital-SandBox-InovaTere-2023.pdf",
       "principal": true
     },
     {
@@ -84,12 +84,12 @@
     {
       "url": "https://www.teresopolis.rj.gov.br/wp-content/uploads/2023/09/Edital-SandBox-InovaTere-2023.pdf",
       "titulo": "Prefeitura de Teresópolis — Edital SandBox InovaTerê 2023",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.correiodamanha.com.br/correio-serrano/2024/11/167184-tere-divulga-solucoes-aptas-a-contratacao-via-marco-legal.html",
       "titulo": "Correio da Manhã — Terê divulga soluções aptas à contratação via marco legal (nov/2024)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.teresopolis.rj.gov.br/sandbox-inovatere-prefeitura-e-empresa-voltada-para-prever-situacoes-de-emergencia-em-defesa-civil-apresentam-ferramenta-para-servidores/",
@@ -102,7 +102,7 @@
       "acessado_em": "2026-10-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2024-11-12",

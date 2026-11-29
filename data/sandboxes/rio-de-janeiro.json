@@ -16,8 +16,8 @@
     "energia",
     "saude"
   ],
-  "resumo": "Criado por decreto em 2022 e instituído por lei em 2026; está no III ciclo, e os patinetes testados já têm regulação permanente.",
-  "descricao": "O Sandbox.Rio foi criado pelo Decreto Rio nº 50.697, de 26 de abril de 2022, que fixa regras para ambientes regulatórios controlados sob gestão da secretaria municipal de desenvolvimento econômico. Em maio de 2026, a Lei Complementar nº 300/2026 passou a instituir o sandbox por lei, com autorizações de até 12 meses prorrogáveis por igual período.\n\nA seleção ocorre por comunicados e chamadas públicas, com critérios de capacidade técnica e financeira e de idoneidade dos sócios. O III ciclo, anunciado em abril de 2026, recebeu 55 inscrições e selecionou dez projetos em temas como meio ambiente, saúde, mobilidade e logística.\n\nO serviço de patinetes elétricos compartilhados da Whoosh, em operação experimental desde 2024, foi o primeiro projeto do programa a receber regulação permanente, com o Decreto nº 57.657, de março de 2026.",
+  "resumo": "Criado por decreto em 2022 e instituído por lei em 2026; III ciclo com dez projetos selecionados; teste dos patinetes encerrou em nov/2026.",
+  "descricao": "O Sandbox.Rio foi criado pelo Decreto Rio nº 50.697, de 26 de abril de 2022, que fixa regras para ambientes regulatórios controlados sob gestão da secretaria municipal de desenvolvimento econômico. Em maio de 2026, a Lei Complementar nº 300/2026 passou a instituir o sandbox por lei, com autorizações de até 12 meses prorrogáveis por igual período.\n\nA seleção ocorre por comunicados e chamadas públicas, com critérios de capacidade técnica e financeira e de idoneidade dos sócios. O III ciclo, anunciado em abril de 2026, recebeu 55 inscrições e selecionou dez projetos em temas como meio ambiente, saúde, mobilidade e logística.\n\nO serviço de patinetes elétricos compartilhados da Whoosh, em operação experimental desde junho de 2024, teve o Decreto nº 57.657, de março de 2026, como base de um novo sistema de credenciamento. Segundo a imprensa, a prefeitura não renovou a autorização e o serviço foi suspenso em 11 de novembro de 2026, para análise dos dados antes de uma eventual retomada.",
   "desde": "2022-04-26",
   "gestor": "Secretaria Municipal de Desenvolvimento Econômico (Subsecretaria de Regulação e Ambiente de Negócios)",
   "ingresso": "edital",
@@ -30,10 +30,10 @@
   "documentos": [
     {
       "tipo": "lei",
-      "titulo": "Lei Complementar que institui o ambiente regulatório controlado (sandbox regulatório) no Município do Rio de Janeiro",
+      "titulo": "Lei Complementar que institui o ambiente regulatório controlado (sandbox regulatório) no Município do Rio de Janeiro (PLC nº 75-A/2025, sancionado em maio de 2026)",
       "numero": "300/2026",
       "data": "2026-05-18",
-      "url": "https://www.legisweb.com.br/legislacao/?id=495954",
+      "url": "https://aplicnt.camara.rj.gov.br/APL/Legislativos/scpro.nsf/54187fe8e1a2f4c40325863200569355/e2515b70173f06e903258d0e0067672b?Count=100&ExpandView=&OpenDocument=&Start=1.1",
       "principal": true
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "tipo": "decreto",
-      "titulo": "Decreto que regulamenta o sistema de patinetes elétricos compartilhados após o teste no Sandbox.Rio",
+      "titulo": "Decreto que institui o sistema de compartilhamento de patinetes elétricos (credenciamento de operadoras) após o teste no Sandbox.Rio",
       "numero": "57.657/2026",
       "url": "https://www.mobiletime.com.br/noticias/10/03/2026/patinetes-rio-de-janeiro/"
     }
@@ -54,10 +54,10 @@
     {
       "nome": "Patinetes elétricos compartilhados",
       "proponente": "Whoosh",
-      "descricao": "Operação experimental com até 1.200 patinetes na Zona Sul e no Centro, depois convertida em regulação permanente.",
+      "descricao": "Operação experimental de patinetes compartilhados na Zona Sul e no Centro desde junho de 2024; segundo a imprensa, o teste terminou em 11/11/2026, sem renovação da autorização pela prefeitura.",
       "status": "concluida",
-      "fim": "2026-03-10",
-      "fonte": "https://analise.com/noticias/como-o-sandbox-regulatorio-esta-destravando-a-inovacao"
+      "fim": "2026-11-11",
+      "fonte": "https://www.mobiletime.com.br/noticias/12/11/2026/whoosh-fim-patinetes-rio/"
     },
     {
       "nome": "Drone de salvamento em praias",
@@ -155,28 +155,48 @@
       "acessado_em": "2026-10-29"
     },
     {
+      "url": "https://aplicnt.camara.rj.gov.br/APL/Legislativos/scpro.nsf/54187fe8e1a2f4c40325863200569355/e2515b70173f06e903258d0e0067672b?Count=100&ExpandView=&OpenDocument=&Start=1.1",
+      "titulo": "Câmara Municipal do Rio de Janeiro — PLC nº 75-A/2025 (Lei Complementar nº 300/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
       "url": "https://doweb.rio.rj.gov.br/apifront/portal/edicoes/imprimir_materia/825386/5322",
       "titulo": "Diário Oficial do Município do Rio de Janeiro — Decreto Rio nº 50.697/2022",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.mobiletime.com.br/noticias/02/04/2026/prefeitura-sandbox-rio/",
       "titulo": "Mobile Time — Sandbox.Rio anuncia selecionados do III Ciclo (abr/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://analise.com/noticias/como-o-sandbox-regulatorio-esta-destravando-a-inovacao",
       "titulo": "Análise — Como o sandbox regulatório está destravando a inovação",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.mobiletime.com.br/noticias/10/03/2026/patinetes-rio-de-janeiro/",
       "titulo": "Mobile Time — Rio regulamenta patinetes compartilhados (mar/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.mobiletime.com.br/noticias/12/11/2026/whoosh-fim-patinetes-rio/",
+      "titulo": "Mobile Time — Whoosh encerra operação de patinetes no Rio (12/11/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://diariodorio.com/rio-de-janeiro/mobilidade/2026/11/11/prefeitura-do-rio-suspende-aluguel-de-patinetes-eletricos-por-tempo-indeterminado.html",
+      "titulo": "Diário do Rio — Prefeitura suspende aluguel de patinetes elétricos (11/11/2026)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
+    {
+      "data": "2026-11-11",
+      "descricao": "Segundo a imprensa, a prefeitura não renova a autorização e o serviço de patinetes compartilhados do Sandbox.Rio é suspenso.",
+      "fonte": "https://www.mobiletime.com.br/noticias/12/11/2026/whoosh-fim-patinetes-rio/"
+    },
     {
       "data": "2026-05-18",
       "descricao": "Sancionada a Lei Complementar nº 300/2026, que institui o sandbox regulatório por lei; documento principal atualizado.",

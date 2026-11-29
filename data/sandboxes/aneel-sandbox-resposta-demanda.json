@@ -9,8 +9,8 @@
   "temas": [
     "energia"
   ],
-  "resumo": "Grandes consumidores ofertam redução de consumo no horário de pico ao ONS; sandbox vigente até dez/2026, segundo a imprensa.",
-  "descricao": "O sandbox do Programa de Resposta da Demanda testa a redução voluntária do consumo de energia por grandes consumidores em horários críticos do sistema. Foi autorizado pela Resolução Autorizativa ANEEL nº 12.600/2022, com base na REN nº 1.040/2022, e é operado pelo Operador Nacional do Sistema Elétrico (ONS).\n\nEm setembro de 2024 a ANEEL aprovou a operacionalização do produto de disponibilidade e estendeu a vigência do sandbox de outubro de 2024 para 31 de dezembro de 2026. Nesse produto, o agente recebe pagamento fixo para ficar disponível para até quatro acionamentos mensais de até quatro horas, entre 18h e 22h.\n\nNos acionamentos de setembro de 2024, a Eletrobras atuou como agregadora de um cliente e ofertou 80 MW de redução. Segundo a imprensa setorial, o ONS realizou mecanismos competitivos de contratação em 2024, 2025 e 2026; no de julho de 2026 foram contratados 344 MW para setembro a dezembro. Nenhuma fonte oficial da ANEEL ou do ONS foi lida para esta ficha.",
+  "resumo": "Grandes consumidores ofertam redução de consumo no horário de pico ao ONS; sandbox vigente até 31/12/2026.",
+  "descricao": "O sandbox do Programa de Resposta da Demanda testa a redução voluntária do consumo de energia por grandes consumidores em horários críticos do sistema. Foi autorizado pela Resolução Autorizativa ANEEL nº 12.600/2022, com base na REN nº 1.040/2022, e é operado pelo Operador Nacional do Sistema Elétrico (ONS).\n\nEm 10 de setembro de 2024 a ANEEL aprovou a operacionalização do produto de disponibilidade e, pela Resolução Autorizativa nº 15.457/2024, estendeu a vigência do sandbox de outubro de 2024 para 31 de dezembro de 2026. Nesse produto, o agente recebe pagamento fixo para ficar disponível para até quatro acionamentos mensais de até quatro horas, entre 18h e 22h.\n\nNos acionamentos de setembro de 2024, a Eletrobras atuou como agregadora de um cliente e ofertou 80 MW de redução. Segundo a imprensa setorial, o ONS realizou mecanismos competitivos de contratação em 2024, 2025 e 2026; no de julho de 2026 foram contratados 344 MW para setembro a dezembro. Em 2 de setembro de 2026, o Comitê de Monitoramento do Setor Elétrico (CMSE) deliberou pela continuidade e pelo aprimoramento dos mecanismos de Resposta da Demanda, inclusive o Produto Disponibilidade, com meta de aperfeiçoamentos já em 2027. Segundo a imprensa, o ONS propôs à ANEEL prorrogar o sandbox até 31 de dezembro de 2030; a decisão da ANEEL não foi localizada.",
   "desde": "2022",
   "gestor": "ANEEL, com operacionalização pelo Operador Nacional do Sistema Elétrico (ONS)",
   "ingresso": "edital",
@@ -25,6 +25,11 @@
       "numero": "12.600/2022",
       "url": "https://cenarioenergia.com.br/2024/09/10/aneel-estende-prazo-e-aprova-sandbox-regulatorio-para-resposta-da-demanda-ate-2026/",
       "principal": true
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "ONS e CCEE — Relatório de avaliação do Sandbox Regulatório de Resposta da Demanda (REA ANEEL nº 12.600/2022)",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Relat%C3%B3rio%20de%20Avalia%C3%A7%C3%A3o%20ONS_CCEE_do%20Sandbox%20Regulat%C3%B3rio%20de%20RD%20para%20ANEEL.pdf"
     }
   ],
   "solucoes": [
@@ -48,7 +53,7 @@
     {
       "url": "https://cenarioenergia.com.br/2024/09/10/aneel-estende-prazo-e-aprova-sandbox-regulatorio-para-resposta-da-demanda-ate-2026/",
       "titulo": "Cenário Energia — ANEEL estende prazo e aprova sandbox de resposta da demanda até 2026 (10/09/2024)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.osetoreletrico.com.br/?p=161894",
@@ -73,14 +78,44 @@
     {
       "url": "https://cenarioenergia.com.br/2026/08/06/ons-resposta-da-demanda-344-mw-leilao-sandbox/",
       "titulo": "Cenário Energia — ONS contrata 344 MW em novo mecanismo de resposta da demanda (06/08/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Relat%C3%B3rio%20de%20Avalia%C3%A7%C3%A3o%20ONS_CCEE_do%20Sandbox%20Regulat%C3%B3rio%20de%20RD%20para%20ANEEL.pdf",
+      "titulo": "ONS/CCEE — Relatório de avaliação do sandbox de resposta da demanda",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2024/aneel-aprova-operacionalizacao-do-sandbox-regulatorio-do-programa-de-resposta-da-demanda",
+      "titulo": "ANEEL — Aprova operacionalização do sandbox do Programa de Resposta da Demanda (10/09/2024)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/mme/pt-br/assuntos/conselhos-e-comites/cmse/atas/2026-2/nota-informativa.pdf",
+      "titulo": "MME — CMSE defende continuidade e aprimoramento dos mecanismos de Resposta da Demanda (02/09/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://tagdlaw.com.br/ons-propoe-prorrogar-sandbox-de-resposta-da-demanda-ate-2030-e-ampliar-flexibilidade/",
+      "titulo": "TAGD Advogados — ONS propõe prorrogar sandbox de resposta da demanda até 2030 (05/10/2026)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
+    },
+    {
+      "data": "2026-10-05",
+      "descricao": "ONS propõe à ANEEL prorrogar o sandbox até 31/12/2030 (decisão não localizada). Fonte: imprensa especializada.",
+      "fonte": "https://tagdlaw.com.br/ons-propoe-prorrogar-sandbox-de-resposta-da-demanda-ate-2030-e-ampliar-flexibilidade/"
+    },
+    {
+      "data": "2026-09-02",
+      "descricao": "CMSE delibera pela continuidade e pelo aprimoramento dos mecanismos de Resposta da Demanda, inclusive o Produto Disponibilidade.",
+      "fonte": "https://www.gov.br/mme/pt-br/assuntos/conselhos-e-comites/cmse/atas/2026-2/nota-informativa.pdf"
     },
     {
       "data": "2024-09-10",

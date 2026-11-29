@@ -1,0 +1,103 @@
+{
+  "id": "fortaleza",
+  "nome": "Sandbox Regulatório de Fortaleza (InovaFor)",
+  "esfera": "municipal",
+  "jurisdicao": {
+    "municipio": "Fortaleza",
+    "uf": "CE",
+    "regiao": "Nordeste"
+  },
+  "status": "regulamentado",
+  "temas": [
+    "cidades",
+    "startups",
+    "gestao-publica",
+    "ambiente"
+  ],
+  "resumo": "Lei do InovaFor (2023) e decreto regulam o sandbox da Citinova; edital de 2025 recebeu projetos de soluções urbanas.",
+  "descricao": "A Lei Municipal nº 11.382, de 30 de agosto de 2023, instituiu o Programa InovaFor e incluiu entre seus instrumentos o ambiente regulatório experimental (sandbox regulatório), gerido por um Comitê Gestor coordenado pela Fundação de Ciência, Tecnologia e Inovação de Fortaleza (Citinova). O Decreto Municipal nº 15.858, de 26 de dezembro de 2023, regulamenta o sandbox.\n\nO Edital de Chamamento Público Sandbox Regulatório nº 001/2025 foi publicado em abril de 2025, com inscrições de 16 de abril a 17 de junho de 2025. Podiam participar pessoas jurídicas, incluindo startups e ICTs, com projetos de soluções urbanas inovadoras em eixos como meio ambiente, mobilidade, segurança pública, saúde e energia. Os experimentos duram no máximo 120 dias, prorrogáveis, sob Termo de Autorização Temporária, sem repasse de recursos pelo município.\n\nA imprensa local noticiou, em agosto de 2025, a assinatura dos termos com oito empresas selecionadas; os nomes dos projetos e o ato de seleção não foram lidos em fonte oficial.",
+  "desde": "2023",
+  "gestor": "Fundação de Ciência, Tecnologia e Inovação de Fortaleza (Citinova), com Comitê Gestor",
+  "prazo_teste_meses": 4,
+  "ingresso": "edital",
+  "elegibilidade": "Pessoas jurídicas de direito público ou privado regularmente constituídas, incluindo startups da LC 182/2021 e ICTs públicas ou privadas.",
+  "flexibilizacoes": [
+    "Autorização temporária por Termo de Autorização Temporária do Experimento de Inovação, com testes de até 120 dias, prorrogáveis"
+  ],
+  "editais": [
+    {
+      "titulo": "Edital de Chamamento Público Sandbox Regulatório nº 001/2025",
+      "status": "encerrado",
+      "abertura": "2025-04-16",
+      "encerramento": "2025-06-17",
+      "url": "https://citinova.fortaleza.ce.gov.br/media/anexos/P040864.2025_-_Edital_Sandbox_2025_-_14.04_DOM_DEFINIDO_1.pdf"
+    }
+  ],
+  "documentos": [
+    {
+      "tipo": "lei",
+      "titulo": "Lei Municipal nº 11.382/2023 — Política de Inovação e Desenvolvimento Tecnológico (Programa InovaFor), com o capítulo do sandbox regulatório",
+      "numero": "11.382/2023",
+      "data": "2023-08-30",
+      "url": "https://www.sefin.fortaleza.ce.gov.br/anexoCT/26/fosj1ldf1.1jw936/pdf/LEI%20N%C2%BA%2011",
+      "principal": true
+    },
+    {
+      "tipo": "edital",
+      "titulo": "Edital de Chamamento Público Sandbox Regulatório nº 001/2025 (Citinova)",
+      "numero": "001/2025",
+      "url": "https://citinova.fortaleza.ce.gov.br/media/anexos/P040864.2025_-_Edital_Sandbox_2025_-_14.04_DOM_DEFINIDO_1.pdf"
+    }
+  ],
+  "imagem": {
+    "arquivo": "img/fortaleza.jpg",
+    "credito": "Keijuu",
+    "licenca": "CC BY-SA 4.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Praia_de_Iracema_em_Fortaleza_02.jpg"
+  },
+  "fontes": [
+    {
+      "url": "https://www.sefin.fortaleza.ce.gov.br/anexoCT/26/fosj1ldf1.1jw936/pdf/LEI%20N%C2%BA%2011",
+      "titulo": "Diário Oficial do Município de Fortaleza, 31/08/2023 — Lei nº 11.382/2023",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://citinova.fortaleza.ce.gov.br/edital/sandbox-2025",
+      "titulo": "Citinova — Sandbox 2025 (edital, inscrições e Decreto nº 15.858/2023)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://citinova.fortaleza.ce.gov.br/media/anexos/P040864.2025_-_Edital_Sandbox_2025_-_14.04_DOM_DEFINIDO_1.pdf",
+      "titulo": "Citinova — Edital de Chamamento Público Sandbox Regulatório nº 001/2025",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.portalin.com.br/negocios/fortaleza-avanca-em-inovacao-com-assinatura-do-sandbox-regulatorio-2025/",
+      "titulo": "Portal IN — Fortaleza avança em inovação com assinatura do Sandbox Regulatório 2025 (18/08/2025)",
+      "acessado_em": "2026-11-29"
+    }
+  ],
+  "verificado_em": "2026-11-29",
+  "historico": [
+    {
+      "data": "2026-11-29",
+      "descricao": "Incluído na base."
+    },
+    {
+      "data": "2025-04-16",
+      "descricao": "Abertas as inscrições do Edital de Chamamento Público Sandbox Regulatório nº 001/2025 da Citinova (até 17/06/2025).",
+      "fonte": "https://citinova.fortaleza.ce.gov.br/media/anexos/P040864.2025_-_Edital_Sandbox_2025_-_14.04_DOM_DEFINIDO_1.pdf"
+    },
+    {
+      "data": "2023-12-26",
+      "descricao": "Decreto Municipal nº 15.858/2023 regulamenta o sandbox regulatório de Fortaleza.",
+      "fonte": "https://citinova.fortaleza.ce.gov.br/edital/sandbox-2025"
+    },
+    {
+      "data": "2023-08-30",
+      "descricao": "Lei nº 11.382/2023 institui o Programa InovaFor, com o ambiente regulatório experimental.",
+      "fonte": "https://www.sefin.fortaleza.ce.gov.br/anexoCT/26/fosj1ldf1.1jw936/pdf/LEI%20N%C2%BA%2011"
+    }
+  ],
+  "recem_adicionado": true
+}

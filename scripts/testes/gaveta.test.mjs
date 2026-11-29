@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { conteudoGaveta, imagemValida, periodo } from '../../assets/js/ui/gaveta-conteudo.js';
+import { dataBR } from '../../assets/js/formatar.js';
 
 const temas = JSON.parse(readFileSync('data/temas.json', 'utf8'));
 const orgaos = JSON.parse(readFileSync('data/orgaos.json', 'utf8'));
@@ -49,7 +50,7 @@ test('ordem das seções da spec §4.3 e foto com legenda', () => {
   const s = base.find((x) => x.id === 'curitiba');
   const html = conteudoGaveta(s, { temas, orgaos });
   const ordem = ['gv-foto', 'gaveta-titulo', 'Descrição', 'Funcionamento', 'Soluções testadas', 'Editais',
-    'Documentação publicada', 'Linha do tempo', 'Links de confirmação', 'Verificado em 29/10/2026 · ID curitiba'];
+    'Documentação publicada', 'Linha do tempo', 'Links de confirmação', `Verificado em ${dataBR(s.verificado_em)} · ID curitiba`];
   let pos = -1;
   for (const t of ordem) {
     const i = html.indexOf(t);

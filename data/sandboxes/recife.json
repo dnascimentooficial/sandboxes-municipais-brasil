@@ -15,7 +15,7 @@
     "ambiente"
   ],
   "resumo": "Sandbox urbano criado por decreto em 2022, com testes no espaço público e um sandbox digital (Conecta Labs).",
-  "descricao": "O Recife instituiu em abril de 2022, pelo Decreto nº 35.511/2022, ambientes experimentais de inovação no formato de bancos de testes regulatórios e tecnológicos, chamados Recife Living Labs e operados sob a marca EITA Labs.\n\nUm Conselho Gestor pode autorizar a suspensão temporária de regras municipais durante os testes, e uma equipe técnica acompanha os experimentos. Há dois ambientes: o sandbox físico, no espaço urbano, e o sandbox digital Conecta Labs, ligado aos serviços digitais da prefeitura.\n\nA página oficial lista como em experimentação soluções de patinetes elétricos compartilhados, monitoramento de pontes, alerta de alagamentos e serviços digitais de saúde e mobilidade. A participação se dá por editais periódicos.",
+  "descricao": "O Recife instituiu em abril de 2022, pelo Decreto nº 35.511/2022, ambientes experimentais de inovação no formato de bancos de testes regulatórios e tecnológicos, chamados Recife Living Labs e operados sob a marca EITA Labs.\n\nUm Conselho Gestor pode autorizar a suspensão temporária de regras municipais durante os testes, e uma equipe técnica acompanha os experimentos. Há dois ambientes: o sandbox físico, no espaço urbano, e o sandbox digital Conecta Labs, ligado aos serviços digitais da prefeitura.\n\nA página oficial lista como em experimentação soluções de patinetes elétricos compartilhados, monitoramento de pontes, alerta de alagamentos, mobilidade turística elétrica (Giro Recife) e serviços digitais de saúde e mobilidade; outras seis constam como experimentadas (concluídas), cinco delas com relatório publicado. A participação se dá por chamadas públicas periódicas: o 3º ciclo (Chamada Pública nº 004/2026) está com inscrições abertas.",
   "desde": "2022-04-01",
   "gestor": "Conselho Gestor do EITA Labs, com a Emprel e a Prefeitura do Recife",
   "ingresso": "edital",
@@ -36,6 +36,42 @@
       "tipo": "edital",
       "titulo": "Editais do EITA Labs",
       "url": "https://eitalabs.recife.pe.gov.br/editais/"
+    },
+    {
+      "tipo": "edital",
+      "titulo": "Chamada Pública nº 004/2026 (3º Ciclo) — EITA Labs",
+      "url": "https://drive.google.com/file/d/1leeBqCHKh5Tf12Z0dlPSA2nTyD2XNDwo/view?usp=sharing"
+    },
+    {
+      "tipo": "edital",
+      "titulo": "2º Ciclo / 2024 – Chamada Pública nº 003/2024 (EITA Labs); sem prazo nem situação informados na página oficial",
+      "numero": "003/2024",
+      "url": "https://eitalabs.recife.pe.gov.br/editais/2-ciclo-2024/"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "Relatório da solução LidEye (EITA Labs)",
+      "url": "https://drive.google.com/file/d/1uPs66zgr-R_wOE164YdiOBCk_TwwxdzT/view?usp=sharing"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "Relatório da solução Noah Flood (EITA Labs)",
+      "url": "https://drive.google.com/file/d/1NXRtYDdCfydrqBfv7yR3khunIFOVrYkv/view?usp=sharing"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "Relatório da solução Geolux e Geogás (EITA Labs)",
+      "url": "https://drive.google.com/file/d/1-62paZYqM_lGoNbe-Zf6nA7aUi2CG_IC/view?usp=sharing"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "Relatório da solução Iotree (EITA Labs)",
+      "url": "https://drive.google.com/file/d/19_OJl84ACL7LdJl_r3D9QCgZM6JZItcP/view?usp=sharing"
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "Relatório da solução Smartlet (EITA Labs)",
+      "url": "https://drive.google.com/file/d/1Pgspp_Xj4KjuvdIWAuFT2gC5man_mNuN/view?usp=sharing"
     }
   ],
   "solucoes": [
@@ -48,45 +84,97 @@
     },
     {
       "nome": "Patinetes JET",
-      "proponente": "JET",
+      "proponente": "JETSHR Ltda.",
       "descricao": "Patinetes elétricos compartilhados, listados pelo EITA Labs como em experimentação.",
       "status": "em_teste",
       "fonte": "https://eitalabs.recife.pe.gov.br/solucoes/"
     },
     {
       "nome": "TPF – Sistema de Monitoramento de Pontes",
-      "proponente": "TPF",
+      "proponente": "TPF Engenharia Ltda.",
       "descricao": "Sistema de monitoramento de pontes, listado como em experimentação.",
       "status": "em_teste",
       "fonte": "https://eitalabs.recife.pe.gov.br/solucoes/"
     },
     {
       "nome": "Ih, Alagou",
+      "proponente": "Ih, Alagou Inova Simples I.S.",
       "descricao": "Solução ligada a alagamentos urbanos, listada como em experimentação.",
       "status": "em_teste",
       "fonte": "https://eitalabs.recife.pe.gov.br/solucoes/"
     },
     {
       "nome": "Kangoo Saúde",
+      "proponente": "K Saúde Ltda.",
       "descricao": "Solução de saúde em teste no sandbox digital Conecta Labs.",
       "status": "em_teste",
       "fonte": "https://eitalabs.recife.pe.gov.br/solucoes/"
     },
     {
       "nome": "Mova-se Pelo Futuro!",
+      "proponente": "Bion Global Biocredits Ltda.",
       "descricao": "Solução em teste no sandbox digital Conecta Labs.",
       "status": "em_teste",
       "fonte": "https://eitalabs.recife.pe.gov.br/solucoes/"
+    },
+    {
+      "nome": "Giro Recife",
+      "proponente": "Secretaria de Turismo e Lazer da Prefeitura do Recife",
+      "descricao": "Roteiros turísticos guiados em carrinho elétrico no Recife Antigo, listado como em experimentação.",
+      "status": "em_teste",
+      "fonte": "https://eitalabs.recife.pe.gov.br/solucoes-implantadas/giro-recife/"
+    },
+    {
+      "nome": "LidEye – Rede Colaborativa de Segurança Inteligente",
+      "proponente": "Grupo Liderança",
+      "descricao": "Rede de totens de videovigilância com inteligência artificial; página oficial a classifica como solução experimentada, com relatório.",
+      "status": "concluida",
+      "fonte": "https://eitalabs.recife.pe.gov.br/solucoes-implantadas/lideye-rede-colaborativa-de-seguranca-inteligente/"
+    },
+    {
+      "nome": "Noah Flood",
+      "proponente": "Noah",
+      "descricao": "Sensoriamento IoT de nível de alagamento e chuva com alertas em tempo real; página oficial a classifica como solução experimentada, com relatório.",
+      "status": "concluida",
+      "fonte": "https://eitalabs.recife.pe.gov.br/solucoes-implantadas/noah/"
+    },
+    {
+      "nome": "Geolux e Geogás",
+      "proponente": "Geovista",
+      "descricao": "Sensores veiculares de luminosidade e de concentração de gases no Recife Antigo; página oficial a classifica como solução experimentada, com relatório.",
+      "status": "concluida",
+      "fonte": "https://eitalabs.recife.pe.gov.br/solucoes-implantadas/geolux-e-geogas/"
+    },
+    {
+      "nome": "Iotree",
+      "proponente": "Iotree",
+      "descricao": "Mobiliário urbano inteligente movido a energia solar; página oficial a classifica como solução experimentada, com relatório.",
+      "status": "concluida",
+      "fonte": "https://eitalabs.recife.pe.gov.br/solucoes-implantadas/1006/"
+    },
+    {
+      "nome": "Pontos de Recarga Elétrica de Carros",
+      "proponente": "New Mobility",
+      "descricao": "Pontos de recarga para veículos elétricos em vagas de zona azul; página oficial a classifica como solução experimentada. Relatório não disponível.",
+      "status": "concluida",
+      "fonte": "https://eitalabs.recife.pe.gov.br/solucoes-implantadas/novo-teste/"
+    },
+    {
+      "nome": "Smartlet",
+      "proponente": "Videoporto",
+      "descricao": "Equipamento urbano autônomo (energia solar) com wi-fi e sensores IoT; página oficial a classifica como solução experimentada, com relatório.",
+      "status": "concluida",
+      "fonte": "https://eitalabs.recife.pe.gov.br/solucoes-implantadas/teste-2/"
     }
   ],
   "editais": [
     {
-      "titulo": "Edital 2025 – Inovação para o Futuro",
+      "titulo": "3º Ciclo / 2026 – Chamada Pública nº 004/2026",
       "status": "aberto",
-      "url": "https://eitalabs.recife.pe.gov.br/editais/edital-atual/"
+      "url": "https://eitalabs.recife.pe.gov.br/editais/3o-ciclo-2026/"
     },
     {
-      "titulo": "Edital 1º Ciclo / 2022",
+      "titulo": "1º Ciclo / 2022 – Chamada Pública nº 1/2022",
       "status": "encerrado",
       "url": "https://eitalabs.recife.pe.gov.br/editais/1-ciclo-2022/"
     }
@@ -101,26 +189,56 @@
     {
       "url": "https://eitalabs.recife.pe.gov.br/",
       "titulo": "EITA Labs — página oficial",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://eitalabs.recife.pe.gov.br/solucoes/",
       "titulo": "EITA Labs — soluções implantadas",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://eitalabs.recife.pe.gov.br/editais/",
       "titulo": "EITA Labs — editais",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://portal.tcu.gov.br/data/files/4B/C2/6D/DB/56ABB810F80985A8E18818A8/231108_Sandbox.pdf",
       "titulo": "TCU — estudo \"Sandbox regulatório no Marco Legal das Startups\" (2023), tabela de atos estaduais e municipais",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://eitalabs.recife.pe.gov.br/editais/3o-ciclo-2026/",
+      "titulo": "EITA Labs — 3º Ciclo / 2026 (Chamada Pública nº 004/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://eitalabs.recife.pe.gov.br/editais/2-ciclo-2024/",
+      "titulo": "EITA Labs — 2º Ciclo / 2024 (Chamada Pública nº 003/2024)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
+    {
+      "data": "2025-10-24",
+      "descricao": "4ª rodada de avaliação da Chamada Pública nº 003/2024: Giro Recife pré-selecionada.",
+      "fonte": "https://eitalabs.recife.pe.gov.br/editais/2-ciclo-2024/"
+    },
+    {
+      "data": "2025-09-09",
+      "descricao": "3ª rodada da Chamada Pública nº 003/2024: pré-selecionadas Adote um aluno, Mova-se pelo futuro, Kangoo Saúde e Soliverde.",
+      "fonte": "https://eitalabs.recife.pe.gov.br/editais/2-ciclo-2024/"
+    },
+    {
+      "data": "2025-07-08",
+      "descricao": "2ª rodada da Chamada Pública nº 003/2024: pré-selecionadas Ih! Alagou, Qualiport e TPF.",
+      "fonte": "https://eitalabs.recife.pe.gov.br/editais/2-ciclo-2024/"
+    },
+    {
+      "data": "2024-11-22",
+      "descricao": "1ª rodada da Chamada Pública nº 003/2024: LidEye pré-selecionada.",
+      "fonte": "https://eitalabs.recife.pe.gov.br/editais/2-ciclo-2024/"
+    },
     {
       "data": "2022-04-01",
       "descricao": "Publicado o Decreto nº 35.511/2022, que institui os Recife Living Labs.",

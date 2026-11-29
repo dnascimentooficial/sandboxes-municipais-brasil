@@ -12,17 +12,31 @@
     "startups",
     "cidades"
   ],
-  "resumo": "Lei de 2026 cria o SBC Sandbox, ambiente regulatório experimental de São Bernardo do Campo; editais não localizados.",
-  "descricao": "São Bernardo do Campo criou o programa SBC Sandbox pela Lei nº 7.577/2026, sancionada em abril de 2026 junto com a Lei nº 7.578/2026, que institui a Política Municipal de Inovação.\n\nSegundo a imprensa regional, a lei cria um ambiente regulatório experimental para testar soluções inovadoras com regras temporariamente flexibilizadas, avaliando produtos e serviços em cenários reais antes da adoção definitiva na cidade.\n\nO texto oficial não pôde ser lido, e não foram localizados regulamentação, editais ou projetos.",
+  "resumo": "Lei de 2026 cria o SBC Sandbox; Decreto nº 23.405/2026 regulamenta a seleção por edital, ainda não localizado.",
+  "descricao": "São Bernardo do Campo criou o programa SBC Sandbox pela Lei nº 7.577, de 1º de abril de 2026, junto com a Lei nº 7.578/2026, que institui a Política Municipal de Inovação. A coordenação cabe à Secretaria de Desenvolvimento Econômico, Trabalho e Juventude (SDETJ), com um Comitê Gestor.\n\nO Decreto nº 23.405, de 5 de novembro de 2026, publicado no Diário Oficial de 6 de novembro, regulamenta a execução do programa: o Comitê Gestor (SDETJ, Administração, Procuradoria-Geral e Fazenda) seleciona os participantes por edital, e cada experimento dura inicialmente de 6 a 12 meses, com plano de experimentação, relatório final e possibilidade de afastamento temporário de normas.\n\nPelo decreto, nenhum edital pode ser publicado antes da instalação do Comitê Gestor e da aprovação de seu regimento interno. Não foram localizados editais nem projetos selecionados. O texto integral da Lei nº 7.577/2026 não pôde ser lido; número e data constam do decreto, e a descrição geral vem da imprensa regional.",
   "desde": "2026",
+  "gestor": "Secretaria de Desenvolvimento Econômico, Trabalho e Juventude (SDETJ), com o Comitê Gestor do programa",
   "ingresso": "nao_informado",
+  "prazo_teste_meses": 12,
+  "elegibilidade": "Pessoas jurídicas regularmente constituídas, inclusive startups e Instituições Científicas, Tecnológicas e de Inovação (ICTs), públicas ou privadas, selecionadas por edital.",
+  "flexibilizacoes": [
+    "Afastamento ou adequação temporária da incidência de normas municipais, por decisão da autoridade competente, após recomendação do Comitê Gestor"
+  ],
   "documentos": [
     {
       "tipo": "lei",
       "titulo": "Lei que cria o programa SBC Sandbox (texto oficial no DOSP; verificação manual necessária)",
       "numero": "7.577/2026",
       "url": "https://dosp.com.br/exibe_do.php?i=Nzk5NDQx",
-      "principal": true
+      "principal": true,
+      "data": "2026-04-01"
+    },
+    {
+      "tipo": "decreto",
+      "titulo": "Decreto que regulamenta a execução do Programa SBC SANDBOX",
+      "numero": "23.405/2026",
+      "data": "2026-11-05",
+      "url": "https://dosp.com.br/diario/sp/sao-bernardo-do-campo/2026-11-06/ed-2704-903403-4a30d209721e.pdf"
     }
   ],
   "imagem": {
@@ -35,24 +49,39 @@
     {
       "url": "https://www.dgabc.com.br/Noticia/4293498/sao-bernardo-incorpora-politica-de-inovacao-e-tecnologia",
       "titulo": "Diário do Grande ABC — São Bernardo incorpora política de inovação e tecnologia (07/04/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://dosp.com.br/exibe_do.php?i=Nzk5NDQx",
       "titulo": "Diário Oficial (DOSP) — edição com a Lei nº 7.577/2026 (verificação manual necessária)",
       "acessado_em": "2026-10-29"
+    },
+    {
+      "url": "https://dosp.com.br/diario/sp/sao-bernardo-do-campo/2026-11-06/ed-2704-903403-4a30d209721e.pdf",
+      "titulo": "Diário Oficial de São Bernardo do Campo nº 2.704 (06/11/2026) — Decreto nº 23.405/2026",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
       "descricao": "Incluído na base."
     },
     {
+      "data": "2026-11-05",
+      "descricao": "Decreto nº 23.405/2026 regulamenta a execução do Programa SBC SANDBOX (publicado em 06/11/2026).",
+      "fonte": "https://dosp.com.br/diario/sp/sao-bernardo-do-campo/2026-11-06/ed-2704-903403-4a30d209721e.pdf"
+    },
+    {
       "data": "2026-04-07",
       "descricao": "Imprensa noticia a sanção da Lei nº 7.577/2026 (SBC Sandbox).",
       "fonte": "https://www.dgabc.com.br/Noticia/4293498/sao-bernardo-incorpora-politica-de-inovacao-e-tecnologia"
+    },
+    {
+      "data": "2026-04-01",
+      "descricao": "Lei nº 7.577/2026 institui o Programa SBC SANDBOX (data conforme o Decreto nº 23.405/2026).",
+      "fonte": "https://dosp.com.br/diario/sp/sao-bernardo-do-campo/2026-11-06/ed-2704-903403-4a30d209721e.pdf"
     }
   ],
   "recem_adicionado": true

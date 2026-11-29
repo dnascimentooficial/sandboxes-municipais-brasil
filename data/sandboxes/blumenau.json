@@ -22,7 +22,7 @@
       "titulo": "Lei Complementar nº 1.741/2026 — política municipal de inovação; disciplina o Sandbox Regulatório",
       "numero": "1.741/2026",
       "data": "2026-09-04",
-      "url": "https://leis.org/municipais/sc/blumenau/lei/lei-complementar/2026/1741/lei-complementar-n-1741-2026-dispoe-sobre-a-politica-de-incentivos-a-pesquisa-cientifica-e-tecnologica-e-a-inovacao-no-ambiente-produtivo-no-municipio-de-blumenau-sc-disciplina-o-ambiente-regulatorio-experimental-sandbox-regulatorio-estabelece-instrumentos-de-fomento-e-da-outras-providencias",
+      "url": "https://digital.camarablu.sc.gov.br/documento/lei-complementar-no-1741-2026-566605",
       "principal": true
     },
     {
@@ -30,7 +30,7 @@
       "titulo": "(revogada) Lei Complementar sobre zonas de desenvolvimento, inovação e tecnologia em ambiente regulatório experimental",
       "numero": "1.338/2021",
       "data": "2021-05-20",
-      "url": "https://leis.org/municipais/sc/blumenau/lei/lei-complementar/2021/1338/lei-complementar-n-1338-2021-dispoe-sobre-a-constituicao-e-estabelece-normas-gerais-para-funcionamento-de-zonas-de-desenvolvimento-inovacao-e-tecnologia-a-serem-organizadas-na-forma-de-ambiente-regulatorio-experimental-no-municipio-de-blumenau-e-acrescenta-dispositivos-conexos-nos-artigos-227-264-e-341-da-lei-complementar-n-632-de-30-de-marco-de"
+      "url": "https://digital.camarablu.sc.gov.br/documento/lei-complementar-no-1338-2021-412112"
     },
     {
       "tipo": "decreto",
@@ -47,13 +47,28 @@
   },
   "fontes": [
     {
+      "url": "https://digital.camarablu.sc.gov.br/documento/lei-complementar-no-1741-2026-566605",
+      "titulo": "Câmara Municipal de Blumenau — Lei Complementar nº 1.741/2026 (texto original assinado)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://digital.camarablu.sc.gov.br/documento/lei-complementar-no-1338-2021-412112",
+      "titulo": "Câmara Municipal de Blumenau — Lei Complementar nº 1.338/2021 (revogada)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://camarablu.sc.gov.br/detalhe-noticia/15566/camara-aprova-politica-de-incentivo-a-inovacao-em-blumenau/",
+      "titulo": "Câmara Municipal de Blumenau — Câmara aprova política de incentivo à inovação em Blumenau (01/09/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
       "url": "https://leis.org/municipais/sc/blumenau/lei/lei-complementar/2021/1338/lei-complementar-n-1338-2021-dispoe-sobre-a-constituicao-e-estabelece-normas-gerais-para-funcionamento-de-zonas-de-desenvolvimento-inovacao-e-tecnologia-a-serem-organizadas-na-forma-de-ambiente-regulatorio-experimental-no-municipio-de-blumenau-e-acrescenta-dispositivos-conexos-nos-artigos-227-264-e-341-da-lei-complementar-n-632-de-30-de-marco-de",
-      "titulo": "Leis.org — Lei Complementar nº 1.338/2021 de Blumenau (revogada)",
+      "titulo": "Leis.org (apoio) — Lei Complementar nº 1.338/2021 de Blumenau (revogada)",
       "acessado_em": "2026-10-29"
     },
     {
       "url": "https://leis.org/municipais/sc/blumenau/lei/lei-complementar/2026/1741/lei-complementar-n-1741-2026-dispoe-sobre-a-politica-de-incentivos-a-pesquisa-cientifica-e-tecnologica-e-a-inovacao-no-ambiente-produtivo-no-municipio-de-blumenau-sc-disciplina-o-ambiente-regulatorio-experimental-sandbox-regulatorio-estabelece-instrumentos-de-fomento-e-da-outras-providencias",
-      "titulo": "Leis.org — Lei Complementar nº 1.741/2026 de Blumenau",
+      "titulo": "Leis.org (apoio) — Lei Complementar nº 1.741/2026 de Blumenau",
       "acessado_em": "2026-10-29"
     },
     {
@@ -67,17 +82,17 @@
       "acessado_em": "2026-10-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-09-04",
-      "descricao": "Lei Complementar nº 1.741/2026 revoga a LC nº 1.338/2021 e passa a disciplinar o ambiente regulatório experimental (Sandbox Regulatório).",
-      "fonte": "https://leis.org/municipais/sc/blumenau/lei/lei-complementar/2026/1741/lei-complementar-n-1741-2026-dispoe-sobre-a-politica-de-incentivos-a-pesquisa-cientifica-e-tecnologica-e-a-inovacao-no-ambiente-produtivo-no-municipio-de-blumenau-sc-disciplina-o-ambiente-regulatorio-experimental-sandbox-regulatorio-estabelece-instrumentos-de-fomento-e-da-outras-providencias"
+      "descricao": "Lei Complementar nº 1.741/2026 revoga as Leis Complementares nº 1.164/2017 e nº 1.338/2021 e passa a disciplinar o ambiente regulatório experimental (Sandbox Regulatório).",
+      "fonte": "https://digital.camarablu.sc.gov.br/documento/lei-complementar-no-1741-2026-566605"
     },
     {
       "data": "2021-05-20",
       "descricao": "Publicada a Lei Complementar nº 1.338/2021 (revogada em 2026).",
-      "fonte": "https://leis.org/municipais/sc/blumenau/lei/lei-complementar/2021/1338/lei-complementar-n-1338-2021-dispoe-sobre-a-constituicao-e-estabelece-normas-gerais-para-funcionamento-de-zonas-de-desenvolvimento-inovacao-e-tecnologia-a-serem-organizadas-na-forma-de-ambiente-regulatorio-experimental-no-municipio-de-blumenau-e-acrescenta-dispositivos-conexos-nos-artigos-227-264-e-341-da-lei-complementar-n-632-de-30-de-marco-de"
+      "fonte": "https://digital.camarablu.sc.gov.br/documento/lei-complementar-no-1338-2021-412112"
     }
   ],
   "recem_adicionado": true

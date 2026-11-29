@@ -11,7 +11,7 @@
     "logistica"
   ],
   "resumo": "Primeiro sandbox da ANTT testou pedágio sem cabines na BR-101 (RJ) a partir de 2023; consta hoje como projeto encerrado.",
-  "descricao": "O pedágio eletrônico de fluxo livre (free flow) foi o primeiro uso do sandbox criado pela Resolução ANTT nº 5.999/2022. A concessionária CCR RioSP pediu para iniciar a cobrança sem praças de pedágio na BR-101/RJ, no trecho Rio–Santos.\n\nO piloto começou a operar em 2023. Relatos de imprensa com dados da ANTT apontam alta taxa de detecção de veículos e queda da inadimplência ao longo dos testes, que serviram de base para a regra definitiva de free flow nas concessões federais.\n\nNa página oficial do sandbox, a ANTT lista o pedágio eletrônico entre os projetos encerrados e descontinuados. A data formal de encerramento não foi localizada.",
+  "descricao": "O pedágio eletrônico de fluxo livre (free flow) foi o primeiro uso do sandbox criado pela Resolução ANTT nº 5.999/2022. A concessionária CCR RioSP pediu para iniciar a cobrança sem praças de pedágio na BR-101/RJ, no trecho Rio–Santos.\n\nO piloto começou a operar em 2023. O Relatório Final da Comissão do Sandbox, assinado em 21 de março de 2025, resume os 24 meses do experimento com três pórticos (Itaguaí, Mangaratiba e Paraty), aponta detecção de veículos próxima de 100% e queda da inadimplência, e conclui por saldo positivo. Relatos de imprensa dizem que os resultados serviram de base para a regra definitiva de free flow nas concessões federais.\n\nNa página oficial do sandbox, a ANTT lista o pedágio eletrônico entre os projetos encerrados e descontinuados. Nenhum ato de encerramento com data foi localizado.",
   "desde": "2022-11-03",
   "gestor": "Agência Nacional de Transportes Terrestres (ANTT)",
   "ingresso": "nao_informado",
@@ -24,6 +24,12 @@
       "data": "2022-11-03",
       "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=detalharAto&tipo=RES&numeroAto=00005999&seqAto=000&valorAno=2022&orgao=DG/ANTT/MI&codTipo=&desItem=&desItemFim=&cod_menu=5408&cod_modulo=161&pesquisa=true",
       "principal": true
+    },
+    {
+      "tipo": "relatorio",
+      "titulo": "Relatório Final da Comissão do Sandbox — free flow na BR-101 (SEI nº 30418920)",
+      "data": "2025-03-21",
+      "url": "https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/projetos-encerrados-e-descontinuados/pedagio-eletronico-free-flow/copy_of_imagens/relatorio-final-da-comissao-do-sandbox.pdf"
     }
   ],
   "solucoes": [
@@ -32,7 +38,7 @@
       "proponente": "CCR RioSP",
       "descricao": "Cobrança eletrônica sem cabines, testada no sandbox a partir de 2023.",
       "status": "concluida",
-      "fonte": "https://agenciainfra.com/blog/?p=19369"
+      "fonte": "https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/projetos-encerrados-e-descontinuados/pedagio-eletronico-free-flow/copy_of_imagens/relatorio-final-da-comissao-do-sandbox.pdf"
     }
   ],
   "imagem": {
@@ -61,9 +67,19 @@
       "url": "https://analise.com/noticias/como-o-sandbox-regulatorio-esta-destravando-a-inovacao",
       "titulo": "Análise — Como o sandbox regulatório está destravando a inovação",
       "acessado_em": "2026-10-29"
+    },
+    {
+      "url": "https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/projetos-encerrados-e-descontinuados/pedagio-eletronico-free-flow",
+      "titulo": "ANTT — Pedágio Eletrônico (Free Flow), projeto encerrado (página oficial)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/projetos-encerrados-e-descontinuados/pedagio-eletronico-free-flow/copy_of_imagens/relatorio-final-da-comissao-do-sandbox.pdf",
+      "titulo": "ANTT — Relatório Final da Comissão do Sandbox, assinado em 21/03/2025",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",
@@ -73,6 +89,11 @@
       "data": "2026-10-29",
       "descricao": "Consta como encerrado/descontinuado na página oficial do sandbox da ANTT (consulta em 29/10/2026).",
       "fonte": "https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/projetos-encerrados-e-descontinuados"
+    },
+    {
+      "data": "2025-03-21",
+      "descricao": "Comissão do Sandbox assina o Relatório Final do experimento de free flow na BR-101.",
+      "fonte": "https://www.gov.br/antt/pt-br/acesso-a-informacao/acoes-e-programas/ambiente-regulatorio-experimental-sandbox-regulatorio/projetos-encerrados-e-descontinuados/pedagio-eletronico-free-flow/copy_of_imagens/relatorio-final-da-comissao-do-sandbox.pdf"
     },
     {
       "data": "2022-11-03",

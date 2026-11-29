@@ -11,7 +11,7 @@
     "mobilidade"
   ],
   "resumo": "Distribuidoras testam novas tarifas e formas de faturamento na baixa tensão, como tarifa horária e conta pré-paga.",
-  "descricao": "Os Sandboxes Tarifários da ANEEL permitem que distribuidoras testem, em ambiente controlado e com grupos de consumidores, novas modalidades tarifárias e formas de faturamento, sobretudo para a baixa tensão. A base é a Resolução Normativa nº 966/2021, e os projetos são financiados pelo programa de P&D do setor elétrico.\n\nNa 1ª chamada pública, a ANEEL aprovou em abril de 2023 seis projetos, com custo de R$ 76,7 milhões e mais de 41,5 mil unidades consumidoras: tarifas binômias, horárias, dinâmicas, locacionais e pré-pagamento. A 2ª chamada foi autorizada em outubro de 2023.\n\nProjetos já estão em campo. A Energisa aplicou tarifa horária e dinâmica a cerca de 4 mil consumidores a partir de novembro de 2024 e lançou em 2026 um plano pré-pago de até 12 meses. Em fevereiro de 2026, a Equatorial Alagoas foi autorizada a testar tarifa que integra recursos energéticos e mobilidade elétrica em 400 unidades consumidoras.\n\nEm novembro de 2025 a ANEEL incluiu critérios mínimos de avaliação na REN 966/2021, por recomendação da CGU, e ajustou prazos de conclusão dos projetos.",
+  "descricao": "Os Sandboxes Tarifários da ANEEL permitem que distribuidoras testem, em ambiente controlado e com grupos de consumidores, novas modalidades tarifárias e formas de faturamento, sobretudo para a baixa tensão. A base é a Resolução Normativa nº 966/2021, e os projetos são financiados pelo programa de P&D do setor elétrico.\n\nNa 1ª chamada pública, a ANEEL aprovou em abril de 2023 seis projetos, com custo de R$ 76,7 milhões e mais de 41,5 mil unidades consumidoras: tarifas binômias, horárias, dinâmicas, locacionais e pré-pagamento. A 2ª chamada foi autorizada em outubro de 2023; depois dela, a ANEEL autorizou também os projetos da Light (setembro de 2024) e de Cerbranorte, Certaja, Certel e Coprel (novembro de 2024). Pela página oficial de acompanhamento, os projetos seguem em execução, com relatório final até julho de 2027 e avaliação final até novembro de 2027.\n\nProjetos já estão em campo. A Energisa aplicou tarifa horária e dinâmica a cerca de 4 mil consumidores a partir de novembro de 2024 e lançou em 2026 um plano pré-pago de até 12 meses. Em fevereiro de 2026, a Equatorial Alagoas foi autorizada a testar tarifa que integra recursos energéticos e mobilidade elétrica em 400 unidades consumidoras.\n\nEm novembro de 2025 a ANEEL incluiu critérios mínimos de avaliação na REN 966/2021, por recomendação da CGU, e ajustou prazos de conclusão dos projetos.",
   "desde": "2021",
   "gestor": "Agência Nacional de Energia Elétrica (ANEEL)",
   "ingresso": "edital",
@@ -78,6 +78,20 @@
       "fonte": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2023/seis-propostas-de-sandboxes-tarifarios-sao-aprovadas-pela-aneel"
     },
     {
+      "nome": "Faturamento fixo associado a incentivos não tarifários",
+      "proponente": "Light",
+      "descricao": "Autorizado em 24 de setembro de 2024 (Resolução Autorizativa nº 15.489/2024); tarifas de aplicação definidas pelo Despacho nº 3.144/2025.",
+      "status": "selecionada",
+      "fonte": "https://www.gov.br/aneel/pt-br/empreendedores/sandboxes-tarifarios/demais-projetos"
+    },
+    {
+      "nome": "Estratégias para o mercado livre de energia",
+      "proponente": "Cerbranorte, Certaja, Certel e Coprel",
+      "descricao": "Projeto piloto e análise estatística autorizado em 5 de novembro de 2024 (Resolução Autorizativa nº 15.617/2024).",
+      "status": "selecionada",
+      "fonte": "https://www.gov.br/aneel/pt-br/empreendedores/sandboxes-tarifarios/demais-projetos"
+    },
+    {
       "nome": "Integração de geração solar, armazenamento e veículos elétricos",
       "proponente": "Equatorial Alagoas",
       "descricao": "Autorizado em fevereiro de 2026, com 400 unidades consumidoras em Maceió e Marechal Deodoro e 22 meses de execução.",
@@ -105,12 +119,12 @@
     {
       "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-autoriza-distribuidora-a-implementar-sandbox-tarifario-que-integra-recursos-energeticos-e-mobilidade-eletrica",
       "titulo": "ANEEL — Distribuidora autorizada a implementar sandbox tarifário com recursos energéticos e mobilidade elétrica (03/02/2026)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.gov.br/aneel/pt-br/empreendedores/sandboxes-tarifarios",
       "titulo": "ANEEL — Sandboxes Tarifários (página oficial)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://www.osetoreletrico.com.br/?p=162363",
@@ -126,9 +140,19 @@
       "url": "https://cenarioenergia.com.br/2025/11/18/aneel-ajusta-regulamentacao-dos-sandboxes-tarifarios-e-reforca-governanca-de-projetos-inovadores/",
       "titulo": "Cenário Energia — ANEEL ajusta regulamentação dos Sandboxes Tarifários (18/11/2025)",
       "acessado_em": "2026-10-29"
+    },
+    {
+      "url": "https://www.gov.br/aneel/pt-br/empreendedores/sandboxes-tarifarios/demais-projetos",
+      "titulo": "ANEEL — Sandboxes Tarifários: demais projetos (página oficial, atualizada em 03/03/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.gov.br/aneel/pt-br/empreendedores/sandboxes-tarifarios/acompanhamento",
+      "titulo": "ANEEL — Sandboxes Tarifários: acompanhamento (página oficial)",
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",

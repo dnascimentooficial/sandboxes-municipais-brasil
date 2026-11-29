@@ -9,9 +9,13 @@ Lista de buscas da rotina semanal (passo 3 de `rotina/INSTRUCOES.md`). O Júlio 
 3. **Ano nas buscas:** acrescente o ano corrente (e, quando ajudar, o mês) para trazer o que é recente. Exemplo: `"sandbox regulatório" prefeitura decreto 2026`.
 4. **Resultados:** a busca só serve para **descobrir**. Todo achado precisa ser confirmado na fonte oficial (o ato publicado ou a página do órgão ou da prefeitura) antes de entrar na base. Veja "Critério de entrada" nas instruções.
 5. **Duplicata:** antes de tratar um achado como novo, procure em `data/sandboxes/` pelo município, órgão ou número do ato.
-6. **No PR:** anote o número de buscas feitas e o bloco que rodou.
-7. **Ausência:** não achar nada numa busca significa "não encontrado nestas buscas", não que o sandbox não exista.
-8. **Domínios:** os domínios de diários e assembleias abaixo são indicativos. Se um `site:` não trouxer nada, busque pelo nome do diário ou da casa legislativa.
+6. **Mínimo de buscas por semana** (núcleo + 1 bloco rotativo; não se corta por tempo — regra 13 das instruções):
+   - **Núcleo: pelo menos 15 buscas** — todas as 7 de "Termos gerais", as 2 do Diário Oficial da União, as 3 de "Esfera federal" e pelo menos 3 domínios de "Imprensa especializada" (alterne os domínios de semana em semana). "Estudos e controle" entra quando sobrar fôlego.
+   - **Bloco rotativo: pelo menos 10 buscas**, com ao menos uma em cada subseção do bloco (UFs, diários oficiais, assembleias, municípios ou capitais; no bloco 3: órgãos federais candidatos, agências estaduais e pendências conhecidas).
+   - Uma busca que falhou por rede ou timeout conta só se for refeita; se não der, liste-a em "Não verificado nesta execução" com o motivo.
+7. **No PR:** anote o número de buscas feitas (núcleo e bloco separados) e o bloco que rodou.
+8. **Ausência:** não achar nada numa busca significa "não encontrado nestas buscas", não que o sandbox não exista.
+9. **Domínios:** os domínios de diários e assembleias abaixo são indicativos. Se um `site:` não trouxer nada, busque pelo nome do diário ou da casa legislativa.
 
 ## Termos
 

@@ -12,7 +12,7 @@
     "startups"
   ],
   "resumo": "Lei complementar de 2025 cria sandbox permanente de IA em Goiás, coordenado pelo NEI-IA; projetos não localizados.",
-  "descricao": "A Lei Complementar estadual nº 205, de 19 de maio de 2025, que institui a Política Estadual de Fomento à Inovação em Inteligência Artificial, criou o Sandbox Estadual Permanente de Inteligência Artificial, um ambiente regulatório experimental permanente para desenvolver e testar soluções baseadas em IA.\n\nO sandbox é aberto a startups, empresas, instituições de ensino e pesquisa e demais organizações com projetos de IA. Cabe ao Núcleo de Ética e Inovação em Inteligência Artificial (NEI-IA) regulamentar, coordenar e supervisionar o programa, definindo critérios de seleção, prazos e mecanismos de avaliação; a seleção dá peso adicional a propostas com software e modelos abertos. A Lei Complementar nº 215/2026 transferiu o NEI-IA para a Secretaria de Ciência, Tecnologia e Inovação.\n\nNão foram localizados editais de seleção de projetos nem testes.",
+  "descricao": "A Lei Complementar estadual nº 205, de 19 de maio de 2025, que institui a Política Estadual de Fomento à Inovação em Inteligência Artificial, criou o Sandbox Estadual Permanente de Inteligência Artificial, um ambiente regulatório experimental permanente para desenvolver e testar soluções baseadas em IA.\n\nO sandbox é aberto a startups, empresas, instituições de ensino e pesquisa e demais organizações com projetos de IA. Cabe ao Núcleo de Ética e Inovação em Inteligência Artificial (NEI-IA) regulamentar, coordenar e supervisionar o programa, definindo critérios de seleção, prazos e mecanismos de avaliação; a seleção dá peso adicional a propostas com software e modelos abertos. A Lei Complementar nº 215/2026 transferiu o NEI-IA para a Secretaria de Ciência, Tecnologia e Inovação.\n\nA mesma lei (arts. 41 a 43) institui ainda o Sandbox Estadual de Agentes Autônomos de Inteligência Artificial, com certificação oficial do NEI-IA ao fim do período experimental.\n\nNão foram localizados editais de seleção de projetos nem testes.",
   "desde": "2025-05-19",
   "gestor": "Núcleo de Ética e Inovação em Inteligência Artificial (NEI-IA), na Secretaria de Ciência, Tecnologia e Inovação",
   "ingresso": "nao_informado",
@@ -37,15 +37,15 @@
     {
       "url": "https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/110694/pdf",
       "titulo": "Casa Civil de Goiás — Lei Complementar nº 205/2025 (texto compilado)",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     },
     {
       "url": "https://goias.gov.br/governo/go-ia/",
       "titulo": "Governo de Goiás — GO IA",
-      "acessado_em": "2026-10-29"
+      "acessado_em": "2026-11-29"
     }
   ],
-  "verificado_em": "2026-10-29",
+  "verificado_em": "2026-11-29",
   "historico": [
     {
       "data": "2026-10-29",

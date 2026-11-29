@@ -1,0 +1,80 @@
+{
+  "id": "pr-sesp-seguranca",
+  "nome": "Sandbox/Sesp — Sandbox Regulatório da Segurança Pública do Paraná",
+  "esfera": "estadual",
+  "jurisdicao": {
+    "uf": "PR",
+    "regiao": "Sul"
+  },
+  "status": "regulamentado",
+  "temas": [
+    "seguranca",
+    "startups"
+  ],
+  "resumo": "Decreto de 2026 cria o Sandbox/Sesp para testar tecnologias de segurança pública, com foco na faixa de fronteira.",
+  "descricao": "O Governo do Paraná anunciou, em 28 de maio de 2026, o Sandbox/Sesp, formalizado por decreto estadual. É um ambiente experimental para testar soluções tecnológicas em cenários reais, coordenado pela Secretaria da Segurança Pública (Sesp), que publica as demandas por editais de chamamento público. As áreas incluem prevenção a ilícitos, investigação criminal, perícia oficial, gestão prisional, defesa civil e proteção à vida.\n\nA participação é experimental, voluntária e gratuita. O Estado concede autorização temporária, com condições normativas adaptadas, por até 12 meses, com uma única prorrogação por igual período. Participar não gera direito à contratação futura pelo Estado. Uma Comissão Sandbox/Sesp, ligada ao gabinete do secretário, delibera sobre os projetos.\n\nEm julho de 2026, a Sesp abriu audiência pública (28/07/2026) sobre a minuta do Edital nº 001/2026, que prevê selecionar até dez soluções com foco na faixa de fronteira. O texto do decreto não foi lido: a minuta oficial do edital cita o Decreto nº 13.728/2026 (três vezes), enquanto a Agência Estadual de Notícias grafa 13.723/2026; a divergência deve ser conferida no Diário Oficial do Estado. Segundo indícios (agregador de legislação, não oficial), o decreto regulamentaria a Lei estadual nº 20.744/2021, tratada na ficha do sandbox estadual do Paraná (pr-estadual); o Sandbox/Sesp segue como ficha própria por ser um programa setorial distinto.",
+  "desde": "2026",
+  "gestor": "Secretaria da Segurança Pública (Sesp), com a Comissão Sandbox/Sesp",
+  "prazo_teste_meses": 12,
+  "ingresso": "edital",
+  "elegibilidade": "Empresas, startups, universidades e instituições interessadas em validar tecnologias, selecionadas por editais de chamamento público da Sesp.",
+  "flexibilizacoes": [
+    "Autorização temporária com condições normativas adaptadas, por até 12 meses, com uma única prorrogação por igual período"
+  ],
+  "documentos": [
+    {
+      "tipo": "decreto",
+      "titulo": "Decreto nº 13.728/2026, que institui o Sandbox/Sesp (número citado na minuta oficial do Edital 001/2026; a AEN de 28/05/2026 grafa 13.723/2026)",
+      "numero": "13.728/2026",
+      "url": "https://www.parana.pr.gov.br/aen/Noticia/Parana-e-o-1o-do-pais-criar-ambiente-para-testar-inovacoes-tecnologicas-em-seguranca",
+      "principal": true
+    },
+    {
+      "tipo": "outro",
+      "titulo": "Minuta do Edital nº 001/2026 — Sandbox Regulatório SESP/PR - Fronteira (em audiência pública)",
+      "numero": "001/2026",
+      "url": "https://www.parana.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-07/minuta_edital_sandbox_sesp_pr_2_0_0.pdf"
+    }
+  ],
+  "imagem": {
+    "arquivo": "img/pr-sesp-seguranca.jpg",
+    "credito": "Deyvid Setti e Eloy Olindo Setti",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Palácio_Iguaçu_Bandeiras_do_Brasil_e_do_PR.JPG"
+  },
+  "fontes": [
+    {
+      "url": "https://www.parana.pr.gov.br/aen/Noticia/Parana-e-o-1o-do-pais-criar-ambiente-para-testar-inovacoes-tecnologicas-em-seguranca",
+      "titulo": "Agência Estadual de Notícias do Paraná — Paraná é o 1º do país a criar ambiente para testar inovações tecnológicas em segurança pública (28/05/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.parana.pr.gov.br/aen/Noticia/Sesp-recebe-ate-27-de-julho-inscricoes-para-audiencia-publica-do-Sandbox-Regulatorio",
+      "titulo": "Agência Estadual de Notícias do Paraná — Sesp recebe até 27 de julho inscrições para audiência pública do Sandbox Regulatório (22/07/2026)",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "url": "https://www.parana.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-07/minuta_edital_sandbox_sesp_pr_2_0_0.pdf",
+      "titulo": "Sesp/PR — Minuta do Edital nº 001/2026 (Sandbox Regulatório SESP/PR - Fronteira)",
+      "acessado_em": "2026-11-29"
+    }
+  ],
+  "verificado_em": "2026-11-29",
+  "historico": [
+    {
+      "data": "2026-11-29",
+      "descricao": "Incluído na base."
+    },
+    {
+      "data": "2026-07-22",
+      "descricao": "Sesp abre inscrições para a audiência pública de 28/07/2026 sobre a minuta do Edital nº 001/2026 (até dez soluções).",
+      "fonte": "https://www.parana.pr.gov.br/aen/Noticia/Sesp-recebe-ate-27-de-julho-inscricoes-para-audiencia-publica-do-Sandbox-Regulatorio"
+    },
+    {
+      "data": "2026-05-28",
+      "descricao": "Governo do Paraná anuncia o Sandbox/Sesp, instituído por decreto estadual (Decreto nº 13.728/2026 segundo a minuta oficial do edital; a AEN cita 13.723/2026).",
+      "fonte": "https://www.parana.pr.gov.br/aen/Noticia/Parana-e-o-1o-do-pais-criar-ambiente-para-testar-inovacoes-tecnologicas-em-seguranca"
+    }
+  ],
+  "recem_adicionado": true
+}
