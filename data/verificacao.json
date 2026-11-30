@@ -1,26 +1,38 @@
 {
-  "ultima_execucao": "2026-11-29",
+  "ultima_execucao": "2026-11-30",
+  "lote": {
+    "hoje": "2026-11-30",
+    "semana_iso": 49,
+    "criterio": "10 verificado_em mais antigos",
+    "total": 76,
+    "lote": 10,
+    "verificado_em_de": "2026-10-29",
+    "verificado_em_ate": "2026-11-29"
+  },
   "resultado_por_id": {
     "anac-sandbox-vertiportos": {
       "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
         "A página oficial da ANAC chama o segundo grupo de 'PRS Aeroportos'; a ficha manteve 'PAX Aeroportos' como proponente (entre barras). A vinculação PRS = PAX + UrbanV vem de imprensa.",
-        "A página oficial nomeia a PRS Aeroportos; a identidade PRS = grupo PAX vem de imprensa."
+        "A página oficial nomeia a PRS Aeroportos; a identidade PRS = grupo PAX vem de imprensa.",
+        "não verificado: anti-robô — páginas gov.br devolvem CAPTCHA em 30/11/2026 (não contornado); nenhuma fonte oficial lida nesta execução. verificação manual necessária."
       ]
     },
     "anac-sia-balizamento": {
       "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Tefé foi homologado em 'outubro/2024' (sem dia); por isso não foi criada entrada no historico. Pelo prazo de 12 meses, o teste em Tefé teria vencido por volta de out/2025 (prorrogável); a página oficial não foi atualizada desde 04/2025 e não afirma fim nem prorrogação. Solução mantida em_teste; possível aviso para o Júlio."
+        "Tefé foi homologado em 'outubro/2024' (sem dia); por isso não foi criada entrada no historico. Pelo prazo de 12 meses, o teste em Tefé teria vencido por volta de out/2025 (prorrogável); a página oficial não foi atualizada desde 04/2025 e não afirma fim nem prorrogação. Solução mantida em_teste; possível aviso para o Júlio.",
+        "não verificado: anti-robô — páginas gov.br devolvem CAPTCHA em 30/11/2026 (não contornado); nenhuma fonte oficial lida nesta execução. verificação manual necessária."
       ]
     },
     "anatel-d2d": {
       "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "A página dedicada (modificada em 24/09/2026) diz que participam prestadoras do SMP com autorização de radiofrequência associada ao serviço; a página geral e a ficha dizem 'outorga do Serviço Limitado Privado'. Campo elegibilidade não foi alterado; vale conferir o Ato 10.902/2026 (SEI 16168687). Imprensa (Teletime, 24/08/2026) informa que o Conselho Diretor decidiu a prorrogação em 21/08/2026 e que a Vivo pediu a extensão; não incluído por ser só imprensa."
+        "A página dedicada (modificada em 24/09/2026) diz que participam prestadoras do SMP com autorização de radiofrequência associada ao serviço; a página geral e a ficha dizem 'outorga do Serviço Limitado Privado'. Campo elegibilidade não foi alterado; vale conferir o Ato 10.902/2026 (SEI 16168687). Imprensa (Teletime, 24/08/2026) informa que o Conselho Diretor decidiu a prorrogação em 21/08/2026 e que a Vivo pediu a extensão; não incluído por ser só imprensa.",
+        "não verificado: anti-robô — páginas gov.br devolvem CAPTCHA em 30/11/2026 (não contornado); nenhuma fonte oficial lida nesta execução. verificação manual necessária."
       ]
     },
     "anatel-escaneres-corporais": {
@@ -28,28 +40,32 @@
       "mudou": true,
       "avisos": [
         "Prazo de 24 meses venceu em 24/10/2026 sem fonte oficial de prorrogação ou de encerramento; status 'ativo' mantido. Atenção: a solução já estava como 'concluida' (fim 2026-10-24) na base de 29/10, calculado só pelo prazo, o que a regra de INSTRUCOES.md não permite sem fonte que afirme o término; não alterei (decisão do controlador/Júlio: voltar a 'em_teste' ou manter). Se a solução voltar a em_teste, o status 'ativo' continua válido.",
-        "Término em 24/10/2026 é só calculado (24 meses do início, segundo a página oficial); sem confirmação de encerramento ou nova prorrogação; solução mantida em_teste."
+        "Término em 24/10/2026 é só calculado (24 meses do início, segundo a página oficial); sem confirmação de encerramento ou nova prorrogação; solução mantida em_teste.",
+        "não verificado: anti-robô — páginas gov.br devolvem CAPTCHA em 30/11/2026 (não contornado); nenhuma fonte oficial lida nesta execução. verificação manual necessária."
       ]
     },
     "anatel-repetidores-municipios": {
       "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Página dedicada indica Ato nº 2.062 de 27/02/2024 (instituição); a ficha diz vigência a partir de 28/03/2024 (da página geral). Não alterado."
+        "Página dedicada indica Ato nº 2.062 de 27/02/2024 (instituição); a ficha diz vigência a partir de 28/03/2024 (da página geral). Não alterado.",
+        "não verificado: anti-robô — páginas gov.br devolvem CAPTCHA em 30/11/2026 (não contornado); nenhuma fonte oficial lida nesta execução. verificação manual necessária."
       ]
     },
     "anatel-sandbox": {
-      "verificado_em": "2026-11-29",
-      "mudou": true,
+      "verificado_em": "2026-11-30",
+      "mudou": false,
       "avisos": [
-        "Nenhum edital/ato do Conselho Diretor instituindo a 1ª edição foi localizado; página oficial (modificada em 24/09/2026) diz só que as edições são aprovadas por ato do Conselho Diretor e não cita nenhuma. Status 'regulamentado' mantido."
+        "Nenhum edital/ato do Conselho Diretor instituindo a 1ª edição foi localizado; página oficial (modificada em 24/09/2026) diz só que as edições são aprovadas por ato do Conselho Diretor e não cita nenhuma. Status 'regulamentado' mantido.",
+        "verificação manual necessária: https://www.gov.br/anatel/pt-br/regulado/agenda-regulatoria/sandbox-regulatorio (CAPTCHA em 30/11/2026); só a Res. 776/2025 foi relida (informacoes.anatel.gov.br)."
       ]
     },
     "aneel-sandbox-controle-tensao": {
       "verificado_em": "2026-11-29",
       "mudou": true,
       "avisos": [
-        "Edital final/resultado do 2º mecanismo e eventual nova Resolução Autorizativa não localizados em fonte oficial (site do ONS não consultado). Documento CCEE (principal) responde 403 a curl, mas abre no WebFetch (PDF, rev. 1.0, citando REA 16.539/2025)."
+        "Edital final/resultado do 2º mecanismo e eventual nova Resolução Autorizativa não localizados em fonte oficial (site do ONS não consultado). Documento CCEE (principal) responde 403 a curl, mas abre no WebFetch (PDF, rev. 1.0, citando REA 16.539/2025).",
+        "não verificado: anti-robô — páginas gov.br devolvem CAPTCHA em 30/11/2026 (não contornado); nenhuma fonte oficial lida nesta execução. verificação manual necessária."
       ]
     },
     "aneel-sandbox-resposta-demanda": {
@@ -57,7 +73,8 @@
       "mudou": true,
       "avisos": [
         "O documento principal ainda aponta para notícia de imprensa (Cenário Energia) com título 'texto oficial não localizado'. Sugestão ao controlador: usar o relatório ONS/CCEE (oficial, cita a REA 12.600/2022) ou a notícia da ANEEL; não troquei o principal por ser decisão editorial. A vigência termina em 31/12/2026: acompanhar decisão da ANEEL sobre prorrogação.",
-        "Descoberta (fora do lote): imprensa cita Consulta Pública ANEEL nº 044/2026 sobre sandbox de 24 meses para cortes de geração solar (atualmente sem ficha na base); não verificada."
+        "Descoberta (fora do lote): imprensa cita Consulta Pública ANEEL nº 044/2026 sobre sandbox de 24 meses para cortes de geração solar (atualmente sem ficha na base); não verificada.",
+        "não verificado: anti-robô — páginas gov.br devolvem CAPTCHA em 30/11/2026 (não contornado); nenhuma fonte oficial lida nesta execução. verificação manual necessária."
       ]
     },
     "aneel-sandbox-tarifario": {
@@ -200,6 +217,15 @@
         "Semanário Oficial nº 2.734 lido (Decreto nº 4.592, de 02/07/2021); nenhum chamamento, projeto autorizado ou ato novo encontrado em busca."
       ]
     },
+    "campinas": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Fora da janela 29/10–29/11/2026 (decreto de 2023, edital de fev/2026), mas ausente da base; na carga de outubro foi excluído por falta de ato oficial. Agora confirmado nos Diários Oficiais do Município de Campinas (DOM 11/09/2023 e DOM 27/02/2026), ambos lidos.",
+        "A Lei Municipal nº 16.165/2021 (Sistema de Inovação) só é citada pelo decreto; não foi aberta. Imprensa (Correio da Manhã 12/07/2026; O Regional 23/06/2026) fala em piloto de plataforma contra violência à mulher (IBC Tecnologia, 6 meses) e num segundo edital permanente da Rede Mário Gatti (saúde); nenhum ato de autorização foi lido, por isso não há solucoes[] e o status não é 'ativo'.",
+        "O DOM de 27/02/2026 trouxe o texto do edital sem data própria; usei a data da edição como abertura."
+      ]
+    },
     "catanduvas-sc": {
       "verificado_em": "2026-11-29",
       "mudou": false,
@@ -222,7 +248,8 @@
       "avisos": [
         "Documento principal aponta para notícia (Engeplus); texto do decreto não localizado.",
         "Só a notícia da Engeplus (imprensa, 2022) foi lida; não há fonte oficial do Decreto SG 1.241/2022 na ficha e a busca de novidades (editais/testes) não pôde ser feita (limite de buscas). verificado_em não alterado.",
-        "Nenhuma fonte oficial localizada (site da prefeitura sem busca; ato não aparece no DOM/SC); ato segue apoiado no estudo do TCU e imprensa. Verificação manual necessária."
+        "Nenhuma fonte oficial localizada (site da prefeitura sem busca; ato não aparece no DOM/SC); ato segue apoiado no estudo do TCU e imprensa. Verificação manual necessária.",
+        "não verificado: rede — engeplus.com.br e portal.tcu.gov.br inacessíveis pelo ambiente (conexão recusada) em 30/11/2026; nenhuma fonte oficial lida."
       ]
     },
     "curitiba": {
@@ -255,6 +282,16 @@
       "avisos": [
         "Documento principal ainda aponta para LegisWeb (agregador). Texto oficial está no SINJ-DF (https://www.sinj.df.gov.br/sinj/Norma/887ec28534bd4d0eb2942c1f24407a3d/Lei_6653_17_08_2020.html, apareceu em busca) mas o WebFetch falhou com 'unable to verify the first certificate'; verificação manual necessária: essa URL. Sugestão: trocar o link principal para o SINJ após conferência.",
         "Nenhum decreto regulamentador ou zona criada encontrado em fonte oficial (art. 10 da lei prevê regulamentação pelo Executivo); status regulamentado mantido (já era o do ato principal tipo lei)."
+      ]
+    },
+    "fortaleza": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Fora da janela (lei de 2023, edital de abr/2025), mas ausente da base. Lei lida no DOM de 31/08/2023; edital lido no PDF do site da Citinova (DOM de 16/04/2025); página da Citinova confirma o Decreto nº 15.858/2023 (texto do decreto não aberto).",
+        "Prazo dos testes: edital fixa no máximo 120 dias, prorrogáveis; registrado como prazo_teste_meses 4 (aproximação). Imprensa (Portal IN, 18/08/2025) cita 8 empresas com termos assinados, sem nomes; não entrou em solucoes[].",
+        "Edital marcado 'encerrado' com base na página da Citinova (inscrições 16/04 a 17/06/2025). Não há edital de 2026 localizado.",
+        "Edital sem data de publicação no PDF; 16/04/2025 é a abertura das inscrições segundo a Citinova."
       ]
     },
     "foz-do-iguacu": {
@@ -291,6 +328,13 @@
       "avisos": [
         "Portal oficial (gramado.atende.net, subportal Inovação, notícias até 27/11/2026) e página 'Documentos Inovação' lidos: nenhuma notícia/edital/decreto do sandbox além do Pitch Day de 18/06/2026 (já na ficha); sem 2º ciclo, sem novo edital, sem relatórios de resultados. Itens 'Decreto nº 2210/2025' e 'Decreto nº 2558/2026' e Editais 01 e 02/2026 do subportal são da Feira Feito em Gramado, NÃO do sandbox.",
         "Número do decreto do sandbox continua não localizado em fonte oficial; '2.273/2025' não confirmado em nenhuma fonte lida. Busca de Diário Oficial esgotou o limite de buscas. Notícia do Estado/RS cita Lei Municipal 4.296/2024 (política de inovação) — não confirmada como base do sandbox."
+      ]
+    },
+    "indaiatuba": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Lei 8.576/2026 e Decreto 15.827/2026 conferidos no portal oficial de legislação da prefeitura (o menu Legislação do site da prefeitura aponta para leis.org/prefeitura/sp/indaiatuba)."
       ]
     },
     "inmetro-metrologia-legal": {
@@ -377,6 +421,14 @@
         "https://www.agems.ms.gov.br/wp-content/uploads/2026/02/Portaria-AGEMS-n°-327-de-26-de-fevereiro-de-2026.pdf (URL citada na notícia da AGEMS; não consta na ficha)"
       ]
     },
+    "mt-estadual": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Fora da janela (lei de abr/2024), mas ausente da base; na carga de outubro constava só o PL 1.237/2023. Texto da Lei nº 12.490/2024 lido no site da Assembleia Legislativa (compilação de 12/03/2025, 'Redação Original'); DO de 18/04/2024 não localizado para a lei (a edição aberta traz a Lei nº 12.489).",
+        "Regulamentação do Executivo (art. 10), edital e participantes não localizados."
+      ]
+    },
     "niteroi": {
       "verificado_em": "2026-11-29",
       "mudou": false,
@@ -433,6 +485,13 @@
         "Decreto nº 13.728, de 19/05/2026 NÃO localizado em fonte oficial (legislacao.pr.gov.br exige login para busca; DOE/AEN sem resultado). Só consta na nota da LegisWeb; descricao continua dizendo isso. Verificação manual necessária: https://www.legislacao.pr.gov.br/ (buscar decreto 13.728/2026).",
         "A página oficial da Lei 20.744/2021 mostra a marca 'Alterado' mas não lista atos modificadores; conferir manualmente.",
         "Fato novo oficial (AEN/Casa Civil PR, 28/05/2026): Decreto nº 13.723/2026 institui o Sandbox/Sesp (segurança pública) - ver precisa/notas; possível relação com a nota da LegisWeb (números 13.723 x 13.728)."
+      ]
+    },
+    "pr-sesp-seguranca": {
+      "verificado_em": "2026-11-29",
+      "mudou": true,
+      "avisos": [
+        "Número confirmado no Sistema Estadual de Legislação da Casa Civil: Decreto 13.728/2026, DOE nº 12.147 de 19/05/2026 (a AEN grafou 13.723)."
       ]
     },
     "recife": {
@@ -555,7 +614,8 @@
       "avisos": [
         "O link oficial do decreto (pmt.pi.gov.br/2023/03/21/...) agora redireciona (301) para a página inicial do novo domínio www.teresina.pi.gov.br; a notícia não foi localizada no novo site (busca interna sem resultado, URL equivalente 404). Nenhuma fonte oficial lida: verificado_em mantido e URL não alterada. Só a matéria do Piauí Negócios (jun/2023) foi relida e confirma as nove startups; nada novo em 2024-2026 encontrado.",
         "https://pmt.pi.gov.br/2023/03/21/prefeito-de-teresina-assina-decreto-de-inovacao-sandbox-regulatorio-durante-cerimonia-de-abertura-do-climathe23/",
-        "Link oficial da notícia do decreto quebrado (site antigo pmt.pi.gov.br desativado; sem cópia no Internet Archive); ato segue apoiado no estudo do TCU. Verificação manual necessária."
+        "Link oficial da notícia do decreto quebrado (site antigo pmt.pi.gov.br desativado; sem cópia no Internet Archive); ato segue apoiado no estudo do TCU. Verificação manual necessária.",
+        "não verificado: rede — pmt.pi.gov.br, piauinegocios.com.br e portal.tcu.gov.br inacessíveis pelo ambiente em 30/11/2026; nenhuma fonte oficial lida."
       ]
     },
     "teresopolis": {
@@ -583,47 +643,6 @@
         "A página de chamadas lista 7 ciclos (2022 a 2026) com PDFs que não abri (ciclos 2023 e 2024, edital de 2022); o edital do Chamamento nº 001/2026 e seu encerramento não foram localizados, por isso não criei novo item em editais[].",
         "Link citado na notícia de 2025 (portalcr2.com.br, edital completo) retornou 404; não está na ficha.",
         "Decreto nº 17.021/2022 é PDF escaneado, não foi possível reler o texto; confirmado só que o arquivo continua no site oficial."
-      ]
-    },
-    "indaiatuba": {
-      "verificado_em": "2026-11-29",
-      "mudou": true,
-      "avisos": [
-        "Lei 8.576/2026 e Decreto 15.827/2026 conferidos no portal oficial de legislação da prefeitura (o menu Legislação do site da prefeitura aponta para leis.org/prefeitura/sp/indaiatuba)."
-      ]
-    },
-    "campinas": {
-      "verificado_em": "2026-11-29",
-      "mudou": true,
-      "avisos": [
-        "Fora da janela 29/10–29/11/2026 (decreto de 2023, edital de fev/2026), mas ausente da base; na carga de outubro foi excluído por falta de ato oficial. Agora confirmado nos Diários Oficiais do Município de Campinas (DOM 11/09/2023 e DOM 27/02/2026), ambos lidos.",
-        "A Lei Municipal nº 16.165/2021 (Sistema de Inovação) só é citada pelo decreto; não foi aberta. Imprensa (Correio da Manhã 12/07/2026; O Regional 23/06/2026) fala em piloto de plataforma contra violência à mulher (IBC Tecnologia, 6 meses) e num segundo edital permanente da Rede Mário Gatti (saúde); nenhum ato de autorização foi lido, por isso não há solucoes[] e o status não é 'ativo'.",
-        "O DOM de 27/02/2026 trouxe o texto do edital sem data própria; usei a data da edição como abertura."
-      ]
-    },
-    "fortaleza": {
-      "verificado_em": "2026-11-29",
-      "mudou": true,
-      "avisos": [
-        "Fora da janela (lei de 2023, edital de abr/2025), mas ausente da base. Lei lida no DOM de 31/08/2023; edital lido no PDF do site da Citinova (DOM de 16/04/2025); página da Citinova confirma o Decreto nº 15.858/2023 (texto do decreto não aberto).",
-        "Prazo dos testes: edital fixa no máximo 120 dias, prorrogáveis; registrado como prazo_teste_meses 4 (aproximação). Imprensa (Portal IN, 18/08/2025) cita 8 empresas com termos assinados, sem nomes; não entrou em solucoes[].",
-        "Edital marcado 'encerrado' com base na página da Citinova (inscrições 16/04 a 17/06/2025). Não há edital de 2026 localizado.",
-        "Edital sem data de publicação no PDF; 16/04/2025 é a abertura das inscrições segundo a Citinova."
-      ]
-    },
-    "mt-estadual": {
-      "verificado_em": "2026-11-29",
-      "mudou": true,
-      "avisos": [
-        "Fora da janela (lei de abr/2024), mas ausente da base; na carga de outubro constava só o PL 1.237/2023. Texto da Lei nº 12.490/2024 lido no site da Assembleia Legislativa (compilação de 12/03/2025, 'Redação Original'); DO de 18/04/2024 não localizado para a lei (a edição aberta traz a Lei nº 12.489).",
-        "Regulamentação do Executivo (art. 10), edital e participantes não localizados."
-      ]
-    },
-    "pr-sesp-seguranca": {
-      "verificado_em": "2026-11-29",
-      "mudou": true,
-      "avisos": [
-        "Número confirmado no Sistema Estadual de Legislação da Casa Civil: Decreto 13.728/2026, DOE nº 12.147 de 19/05/2026 (a AEN grafou 13.723)."
       ]
     }
   }
